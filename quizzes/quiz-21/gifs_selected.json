@@ -92,14 +92,12 @@
  {
   "n": 5,
   "question_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "14aXeE3KXfG59ok8j4",
-   "user": "ibo_kai",
-   "title": "Bart Simpson Error GIF",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bDFubGFqbW00aXZyeDFiNDFxYnk5M2ttbTI0b2J5dThvNDRscndsbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/14aXeE3KXfG59ok8j4/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/14aXeE3KXfG59ok8j4/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bDFubGFqbW00aXZyeDFiNDFxYnk5M2ttbTI0b2J5dThvNDRscndsbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/14aXeE3KXfG59ok8j4/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "ZJh42VKmeQ2yY",
+   "user": "thesimpsons",
+   "title": "Television Bart GIF by The Simpsons",
+   "url": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1bDFubGFqbW00aXZyeDFiNDFxYnk5M2ttbTI0b2J5dThvNDRscndsbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZJh42VKmeQ2yY/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
@@ -949,14 +947,12 @@
    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OGFzY3o3OGZ3YjM4c2p5MXVzeTcybmZvbTliZTY5YTJ4dmV4enY0cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/swKmfEvzLbDyxyDvWX/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "kBZoWaDhgVS1RqJRWn",
-   "user": "shellysavestheday",
-   "title": "Mr Burns Looks At Camera GIF by Shelly Saves the Day",
-   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NTR4NWRnMDBrZzdmeTV1ZTJzbm5idnF0eTMyNnA1NTNnc3ZveGRtdyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kBZoWaDhgVS1RqJRWn/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/kBZoWaDhgVS1RqJRWn/giphy.mp4",
-   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NTR4NWRnMDBrZzdmeTV1ZTJzbm5idnF0eTMyNnA1NTNnc3ZveGRtdyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kBZoWaDhgVS1RqJRWn/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "8fen5LSZcHQ5O",
+   "user": "thesimpsons",
+   "title": "Plotting Mr Burns GIF by The Simpsons",
+   "url": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OGFzY3o3OGZ3YjM4c2p5MXVzeTcybmZvbTliZTY5YTJ4dmV4enY0cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8fen5LSZcHQ5O/giphy_s.gif"
   }
  },
  {
@@ -1033,12 +1029,12 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "14aXeE3KXfG59ok8j4",
-   "user": "ibo_kai",
-   "title": "Bart Simpson Error GIF",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bDFubGFqbW00aXZyeDFiNDFxYnk5M2ttbTI0b2J5dThvNDRscndsbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/14aXeE3KXfG59ok8j4/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/14aXeE3KXfG59ok8j4/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bDFubGFqbW00aXZyeDFiNDFxYnk5M2ttbTI0b2J5dThvNDRscndsbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/14aXeE3KXfG59ok8j4/giphy_s.gif"
+   "id": "26tk0xnQEK2TOt0xG",
+   "user": "thesimpsons",
+   "title": "Episode 12 School GIF by The Simpsons",
+   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bDFubGFqbW00aXZyeDFiNDFxYnk5M2ttbTI0b2J5dThvNDRscndsbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/26tk0xnQEK2TOt0xG/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/26tk0xnQEK2TOt0xG/giphy.mp4",
+   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bDFubGFqbW00aXZyeDFiNDFxYnk5M2ttbTI0b2J5dThvNDRscndsbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/26tk0xnQEK2TOt0xG/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
