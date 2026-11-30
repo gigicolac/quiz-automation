@@ -1,0 +1,613 @@
+{
+  "allow_branded": true,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "hulk smash",
+      "answer_query": "hulk",
+      "match": [
+        "hulk",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 2,
+      "question_query": "infinity gauntlet",
+      "answer_query": "thanos snap",
+      "match": [
+        "thanos",
+        "gauntlet",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 3,
+      "question_query": "ant-man shrink",
+      "answer_query": "giant man",
+      "match": [
+        "ant-man",
+        "ant man",
+        "antman",
+        "giant",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 4,
+      "question_query": "captain america shield",
+      "answer_query": "shield vibranium",
+      "match": [
+        "shield",
+        "captain america",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 5,
+      "question_query": "spider-man swing",
+      "answer_query": "spider-man web",
+      "match": [
+        "spider-man",
+        "spiderman",
+        "web",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 6,
+      "question_query": "rocket raccoon",
+      "answer_query": "rocket raccoon",
+      "match": [
+        "rocket",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 7,
+      "question_query": "iron man suit up",
+      "answer_query": "iron man flying",
+      "match": [
+        "iron man",
+        "ironman",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 8,
+      "question_query": "shield logo",
+      "answer_query": "helicarrier",
+      "match": [
+        "helicarrier",
+        "shield",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 9,
+      "question_query": "wakanda",
+      "answer_query": "black panther suit",
+      "match": [
+        "black panther",
+        "wakanda",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 10,
+      "question_query": "groot",
+      "answer_query": "baby groot dancing",
+      "match": [
+        "groot",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 11,
+      "question_query": "guardians of the galaxy",
+      "answer_query": "star-lord",
+      "match": [
+        "star-lord",
+        "star lord",
+        "starlord",
+        "guardians",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 12,
+      "question_query": "doctor strange magic",
+      "answer_query": "eye of agamotto",
+      "match": [
+        "doctor strange",
+        "agamotto",
+        "strange",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 13,
+      "question_query": "lightning storm",
+      "answer_query": "mjolnir lightning",
+      "match": [
+        "thor",
+        "mjolnir",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 14,
+      "question_query": "iron man hologram",
+      "answer_query": "jarvis",
+      "match": [
+        "jarvis",
+        "iron man",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 15,
+      "question_query": "avengers new york",
+      "answer_query": "new york city",
+      "match": [
+        "avengers",
+        "new york",
+        "chitauri",
+        "marvel",
+        "mcu"
+      ]
+    },
+    {
+      "n": 16,
+      "question_query": "black widow logo",
+      "answer_query": "black widow",
+      "match": [
+        "black widow",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 17,
+      "question_query": "bow and arrow",
+      "answer_query": "hawkeye arrow",
+      "match": [
+        "hawkeye",
+        "arrow",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 18,
+      "question_query": "avengers assemble",
+      "answer_query": "avengers logo",
+      "match": [
+        "avengers",
+        "assemble",
+        "marvel",
+        "mcu"
+      ]
+    },
+    {
+      "n": 19,
+      "question_query": "rainbow bridge",
+      "answer_query": "bifrost",
+      "match": [
+        "bifrost",
+        "asgard",
+        "thor",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 20,
+      "question_query": "evil robot",
+      "answer_query": "ultron",
+      "match": [
+        "ultron",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 21,
+      "question_query": "frozen in ice",
+      "answer_query": "captain america shield throw",
+      "match": [
+        "captain america",
+        "shield",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 22,
+      "question_query": "spider-man multiverse",
+      "answer_query": "three spider-men",
+      "match": [
+        "spider-man",
+        "spiderman",
+        "spider",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 23,
+      "question_query": "quantum realm",
+      "answer_query": "quantum tunnel",
+      "match": [
+        "quantum",
+        "ant-man",
+        "ant man",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 24,
+      "question_query": "asgard",
+      "answer_query": "asgard city",
+      "match": [
+        "asgard",
+        "thor",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 25,
+      "question_query": "flying cape",
+      "answer_query": "cloak of levitation",
+      "match": [
+        "cloak",
+        "doctor strange",
+        "strange",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 26,
+      "question_query": "infinity stones",
+      "answer_query": "mind stone",
+      "match": [
+        "mind stone",
+        "infinity stone",
+        "vision",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 27,
+      "question_query": "fighter jet",
+      "answer_query": "captain marvel",
+      "match": [
+        "captain marvel",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 28,
+      "question_query": "science lab",
+      "answer_query": "professor hulk",
+      "match": [
+        "hulk",
+        "banner",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 29,
+      "question_query": "spaceship",
+      "answer_query": "milano ship",
+      "match": [
+        "milano",
+        "guardians",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 30,
+      "question_query": "glowing cube",
+      "answer_query": "tesseract",
+      "match": [
+        "tesseract",
+        "space stone",
+        "infinity stone",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 31,
+      "question_query": "factory",
+      "answer_query": "stark industries",
+      "match": [
+        "stark",
+        "iron man",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 32,
+      "question_query": "planet space",
+      "answer_query": "ego planet",
+      "match": [
+        "ego",
+        "guardians",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 33,
+      "question_query": "time stone",
+      "answer_query": "green glowing",
+      "match": [
+        "time stone",
+        "infinity stone",
+        "doctor strange",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 34,
+      "question_query": "falcon bird",
+      "answer_query": "falcon wings",
+      "match": [
+        "falcon",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 35,
+      "question_query": "infinity war",
+      "answer_query": "turning to dust",
+      "match": [
+        "infinity war",
+        "thanos",
+        "snap",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 36,
+      "question_query": "hourglass",
+      "answer_query": "time travel",
+      "match": [
+        "endgame",
+        "time",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 37,
+      "question_query": "ant",
+      "answer_query": "ant-man helmet",
+      "match": [
+        "ant-man",
+        "ant man",
+        "antman",
+        "ant",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 38,
+      "question_query": "mountain cliff",
+      "answer_query": "soul stone",
+      "match": [
+        "soul stone",
+        "vormir",
+        "infinity stone",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 39,
+      "question_query": "shape shift",
+      "answer_query": "skrull",
+      "match": [
+        "skrull",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 40,
+      "question_query": "forge",
+      "answer_query": "stormbreaker",
+      "match": [
+        "stormbreaker",
+        "thor",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 41,
+      "question_query": "surgeon",
+      "answer_query": "doctor strange",
+      "match": [
+        "doctor strange",
+        "strange",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 42,
+      "question_query": "archery target",
+      "answer_query": "bullseye arrow",
+      "match": [
+        "hawkeye",
+        "arrow",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 43,
+      "question_query": "eye patch",
+      "answer_query": "shield logo",
+      "match": [
+        "fury",
+        "shield",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 44,
+      "question_query": "orange cat",
+      "answer_query": "goose flerken",
+      "match": [
+        "goose",
+        "flerken",
+        "cat",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 45,
+      "question_query": "avengers team",
+      "answer_query": "avengers 2012",
+      "match": [
+        "avengers",
+        "marvel",
+        "mcu"
+      ]
+    },
+    {
+      "n": 46,
+      "question_query": "golden gate",
+      "answer_query": "heimdall sword",
+      "match": [
+        "heimdall",
+        "asgard",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 47,
+      "question_query": "magic portal",
+      "answer_query": "sanctum sanctorum",
+      "match": [
+        "sanctum",
+        "doctor strange",
+        "strange",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 48,
+      "question_query": "nanotech suit",
+      "answer_query": "iron man mark 85",
+      "match": [
+        "iron man",
+        "ironman",
+        "mark",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 49,
+      "question_query": "metal mask",
+      "answer_query": "doctor doom",
+      "match": [
+        "doom",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 50,
+      "question_query": "oscar trophy",
+      "answer_query": "wakanda forever",
+      "match": [
+        "black panther",
+        "wakanda",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    }
+  ]
+}
