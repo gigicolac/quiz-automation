@@ -97,13 +97,14 @@
     {
       "n": 9,
       "question_query": "wakanda",
-      "answer_query": "black panther suit",
+      "answer_query": "black panther cartoon",
       "match": [
         "black panther",
         "wakanda",
         "marvel",
         "avengers",
-        "mcu"
+        "mcu",
+        "panther"
       ],
       "question_pick": "pNTxtmpDVOLToFpoDp"
     },
@@ -120,7 +121,7 @@
     },
     {
       "n": 11,
-      "question_query": "rocket raccoon",
+      "question_query": "cassette tape cartoon",
       "answer_query": "star-lord walkman",
       "match": [
         "guardians",
@@ -129,7 +130,9 @@
         "starlord",
         "walkman",
         "rocket",
-        "raccoon"
+        "raccoon",
+        "cassette",
+        "tape"
       ],
       "answer_pick": "ictcAoyNvA5EAzV4wi"
     },
@@ -161,13 +164,13 @@
     {
       "n": 14,
       "question_query": "hologram interface",
-      "answer_query": "jarvis interface",
+      "answer_query": "robot assistant cartoon",
       "match": [
         "hologram",
         "jarvis",
-        "interface"
-      ],
-      "answer_pick": "gKNlUliu7VlgenkGgQ"
+        "interface",
+        "robot"
+      ]
     },
     {
       "n": 15,
@@ -286,10 +289,13 @@
     {
       "n": 26,
       "question_query": "infinity stones",
-      "answer_query": "mind stone",
+      "answer_query": "yellow gem glowing",
       "match": [
         "stone",
-        "infinity"
+        "infinity",
+        "gem",
+        "glow",
+        "crystal"
       ]
     },
     {
@@ -397,11 +403,11 @@
     {
       "n": 37,
       "question_query": "ant",
-      "answer_query": "ant-man helmet",
+      "answer_query": "ant cartoon",
       "match": [
-        "ant"
-      ],
-      "answer_pick": "dlxxDp5udygpOAmfHd"
+        "ant",
+        "cartoon"
+      ]
     },
     {
       "n": 38,
@@ -469,14 +475,15 @@
     {
       "n": 43,
       "question_query": "pirate eye patch cartoon",
-      "answer_query": "shield logo",
+      "answer_query": "spy cartoon",
       "match": [
         "eye patch",
         "eyepatch",
         "fury",
-        "pirate"
+        "pirate",
+        "spy",
+        "agent"
       ],
-      "answer_pick": "YOvLkH17NF84nu8ZLs",
       "question_pick": "qhm2LMnUoYXTooklyj"
     },
     {
