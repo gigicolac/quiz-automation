@@ -46,7 +46,7 @@
     {
       "n": 5,
       "question_query": "spider-man swing",
-      "answer_query": "spider-man web",
+      "answer_query": "spider web",
       "match": [
         "spider-man",
         "spiderman",
@@ -54,7 +54,8 @@
         "marvel",
         "avengers",
         "mcu"
-      ]
+      ],
+      "question_pick": "wuU9Hvp5wF7xe"
     },
     {
       "n": 6,
@@ -69,15 +70,17 @@
     },
     {
       "n": 7,
-      "question_query": "iron man suit up",
+      "question_query": "iron man lego",
       "answer_query": "iron man flying",
       "match": [
         "iron man",
         "ironman",
         "marvel",
         "avengers",
-        "mcu"
-      ]
+        "mcu",
+        "lego"
+      ],
+      "answer_pick": "10rOH7hQgTey4"
     },
     {
       "n": 8,
@@ -116,26 +119,30 @@
     },
     {
       "n": 11,
-      "question_query": "guardians of the galaxy",
+      "question_query": "rocket raccoon",
       "answer_query": "star-lord walkman",
       "match": [
         "guardians",
         "star-lord",
         "star lord",
         "starlord",
-        "walkman"
-      ]
+        "walkman",
+        "rocket",
+        "raccoon"
+      ],
+      "answer_pick": "ictcAoyNvA5EAzV4wi"
     },
     {
       "n": 12,
-      "question_query": "doctor strange magic",
+      "question_query": "magic portal sparks",
       "answer_query": "magic amulet glow",
       "match": [
         "agamotto",
         "magic",
         "strange",
         "amulet",
-        "glow"
+        "glow",
+        "portal"
       ],
       "answer_pick": "QTgA0is1aZ3aLGBnWk"
     },
@@ -151,13 +158,14 @@
     },
     {
       "n": 14,
-      "question_query": "iron man hologram",
+      "question_query": "hologram interface",
       "answer_query": "jarvis interface",
       "match": [
         "hologram",
         "jarvis",
         "interface"
-      ]
+      ],
+      "answer_pick": "gKNlUliu7VlgenkGgQ"
     },
     {
       "n": 15,
@@ -181,22 +189,25 @@
     },
     {
       "n": 17,
-      "question_query": "bow and arrow",
+      "question_query": "bow and arrow cartoon",
       "answer_query": "arrow hitting target",
       "match": [
         "arrow",
         "bow"
-      ]
+      ],
+      "answer_pick": "TqN4Zy26L7wjtriu2u",
+      "question_pick": "QNaFiCOM7an65lCnc7"
     },
     {
       "n": 18,
-      "question_query": "avengers assemble",
+      "question_query": "megaphone cartoon",
       "answer_query": "avengers logo",
       "match": [
         "avengers",
-        "assemble"
+        "assemble",
+        "megaphone"
       ],
-      "question_pick": "6aPBWbCwAOv9krAUTZ"
+      "answer_pick": "PmFpJVVXjbZl4iRwWK"
     },
     {
       "n": 19,
@@ -246,7 +257,8 @@
       "match": [
         "quantum"
       ],
-      "question_pick": "AvCPKNLbH6FoI"
+      "question_pick": "AvCPKNLbH6FoI",
+      "answer_pick": "OZCZRFgOx9nGxd0XQf"
     },
     {
       "n": 24,
@@ -321,11 +333,13 @@
     {
       "n": 31,
       "question_query": "factory",
-      "answer_query": "stark industries",
+      "answer_query": "stark industries logo",
       "match": [
         "factory",
-        "stark"
-      ]
+        "stark",
+        "logo"
+      ],
+      "question_pick": "S5WCI4GtTTq5v8aV7d"
     },
     {
       "n": 32,
@@ -357,13 +371,15 @@
     },
     {
       "n": 35,
-      "question_query": "infinity war",
+      "question_query": "infinity gauntlet",
       "answer_query": "thanos snap dust",
       "match": [
         "infinity war",
         "thanos",
-        "dust"
-      ]
+        "dust",
+        "gauntlet"
+      ],
+      "answer_pick": "iIFS20pNoCg1EEVodC"
     },
     {
       "n": 36,
@@ -398,32 +414,38 @@
     {
       "n": 39,
       "question_query": "shape shift",
-      "answer_query": "skrull",
+      "answer_query": "green alien cartoon",
       "match": [
         "shape",
         "shift",
-        "skrull"
-      ]
+        "skrull",
+        "alien"
+      ],
+      "question_pick": "l1J9Nnq5rGDHnJXYA"
     },
     {
       "n": 40,
-      "question_query": "forge sparks",
+      "question_query": "molten metal",
       "answer_query": "viking axe",
       "match": [
         "forge",
         "stormbreaker",
-        "axe"
-      ]
+        "axe",
+        "molten",
+        "metal"
+      ],
+      "answer_pick": "ZXAy7FfBNtZDgOt4jS"
     },
     {
       "n": 41,
       "question_query": "surgery tools",
-      "answer_query": "doctor strange hands",
+      "answer_query": "brain cartoon",
       "match": [
         "surgeon",
         "surgery",
         "strange",
-        "tools"
+        "tools",
+        "brain"
       ],
       "question_pick": "8mXL57FGnOqOwiQ844"
     },
@@ -436,7 +458,9 @@
         "target",
         "bullseye",
         "arrow"
-      ]
+      ],
+      "answer_pick": "eQhB7upJfulGTSepH2",
+      "question_pick": "spG6XJgqavFmFwhR54"
     },
     {
       "n": 43,
@@ -448,7 +472,8 @@
         "fury",
         "pirate"
       ],
-      "answer_pick": "YOvLkH17NF84nu8ZLs"
+      "answer_pick": "YOvLkH17NF84nu8ZLs",
+      "question_pick": "qhm2LMnUoYXTooklyj"
     },
     {
       "n": 44,
@@ -463,10 +488,12 @@
     {
       "n": 45,
       "question_query": "avengers logo",
-      "answer_query": "avengers 2012",
+      "answer_query": "calendar pages",
       "match": [
-        "avengers"
-      ]
+        "avengers",
+        "calendar"
+      ],
+      "question_pick": "PmFpJVVXjbZl4iRwWK"
     },
     {
       "n": 46,
@@ -493,12 +520,13 @@
     {
       "n": 48,
       "question_query": "nanotech",
-      "answer_query": "iron man armor",
+      "answer_query": "iron man toy",
       "match": [
         "nanotech",
         "iron man",
         "armor",
-        "armour"
+        "armour",
+        "toy"
       ],
       "question_pick": "fjxc129Zk98KHrt31O"
     },
