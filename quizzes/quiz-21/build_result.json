@@ -1,0 +1,1040 @@
+{
+  "status": "success",
+  "release_tag": "quiz-21-preview-44",
+  "source_commit": "c73ef02be52d15f53861f36f6d74cf3ac974da1b",
+  "run_id": "46431212880",
+  "tts": "chatterbox",
+  "report": {
+    "quiz": "quiz-21",
+    "tts": "chatterbox",
+    "duration_s": 915.06,
+    "segments": [
+      {
+        "name": "intro",
+        "start": 0.0,
+        "dur": 11.1
+      },
+      {
+        "name": "rules",
+        "start": 11.1,
+        "dur": 8.1
+      },
+      {
+        "name": "q01",
+        "start": 19.2,
+        "dur": 10.6
+      },
+      {
+        "name": "a01",
+        "start": 29.8,
+        "dur": 7.33
+      },
+      {
+        "name": "q02",
+        "start": 37.13,
+        "dur": 10.6
+      },
+      {
+        "name": "a02",
+        "start": 47.73,
+        "dur": 6.7
+      },
+      {
+        "name": "q03",
+        "start": 54.43,
+        "dur": 10.6
+      },
+      {
+        "name": "a03",
+        "start": 65.03,
+        "dur": 9.27
+      },
+      {
+        "name": "q04",
+        "start": 74.3,
+        "dur": 10.6
+      },
+      {
+        "name": "a04",
+        "start": 84.9,
+        "dur": 5.7
+      },
+      {
+        "name": "q05",
+        "start": 90.6,
+        "dur": 10.6
+      },
+      {
+        "name": "a05",
+        "start": 101.2,
+        "dur": 6.67
+      },
+      {
+        "name": "q06",
+        "start": 107.87,
+        "dur": 10.6
+      },
+      {
+        "name": "a06",
+        "start": 118.47,
+        "dur": 6.23
+      },
+      {
+        "name": "q07",
+        "start": 124.7,
+        "dur": 10.6
+      },
+      {
+        "name": "a07",
+        "start": 135.3,
+        "dur": 7.07
+      },
+      {
+        "name": "q08",
+        "start": 142.37,
+        "dur": 10.6
+      },
+      {
+        "name": "a08",
+        "start": 152.97,
+        "dur": 7.33
+      },
+      {
+        "name": "q09",
+        "start": 160.3,
+        "dur": 10.6
+      },
+      {
+        "name": "a09",
+        "start": 170.9,
+        "dur": 6.87
+      },
+      {
+        "name": "q10",
+        "start": 177.77,
+        "dur": 10.6
+      },
+      {
+        "name": "a10",
+        "start": 188.37,
+        "dur": 6.97
+      },
+      {
+        "name": "q11",
+        "start": 195.33,
+        "dur": 10.6
+      },
+      {
+        "name": "a11",
+        "start": 205.93,
+        "dur": 5.27
+      },
+      {
+        "name": "q12",
+        "start": 211.2,
+        "dur": 10.6
+      },
+      {
+        "name": "a12",
+        "start": 221.8,
+        "dur": 7.37
+      },
+      {
+        "name": "q13",
+        "start": 229.17,
+        "dur": 10.6
+      },
+      {
+        "name": "a13",
+        "start": 239.77,
+        "dur": 5.37
+      },
+      {
+        "name": "q14",
+        "start": 245.13,
+        "dur": 10.6
+      },
+      {
+        "name": "a14",
+        "start": 255.73,
+        "dur": 7.2
+      },
+      {
+        "name": "q15",
+        "start": 262.93,
+        "dur": 10.6
+      },
+      {
+        "name": "a15",
+        "start": 273.53,
+        "dur": 5.67
+      },
+      {
+        "name": "q16",
+        "start": 279.2,
+        "dur": 10.6
+      },
+      {
+        "name": "a16",
+        "start": 289.8,
+        "dur": 8.63
+      },
+      {
+        "name": "q17",
+        "start": 298.43,
+        "dur": 10.6
+      },
+      {
+        "name": "a17",
+        "start": 309.03,
+        "dur": 7.47
+      },
+      {
+        "name": "q18",
+        "start": 316.5,
+        "dur": 10.6
+      },
+      {
+        "name": "a18",
+        "start": 327.1,
+        "dur": 6.1
+      },
+      {
+        "name": "q19",
+        "start": 333.2,
+        "dur": 10.6
+      },
+      {
+        "name": "a19",
+        "start": 343.8,
+        "dur": 5.07
+      },
+      {
+        "name": "q20",
+        "start": 348.86,
+        "dur": 10.6
+      },
+      {
+        "name": "a20",
+        "start": 359.46,
+        "dur": 7.13
+      },
+      {
+        "name": "q21",
+        "start": 366.6,
+        "dur": 10.6
+      },
+      {
+        "name": "a21",
+        "start": 377.2,
+        "dur": 6.7
+      },
+      {
+        "name": "q22",
+        "start": 383.9,
+        "dur": 10.6
+      },
+      {
+        "name": "a22",
+        "start": 394.5,
+        "dur": 6.03
+      },
+      {
+        "name": "q23",
+        "start": 400.53,
+        "dur": 10.6
+      },
+      {
+        "name": "a23",
+        "start": 411.13,
+        "dur": 7.67
+      },
+      {
+        "name": "q24",
+        "start": 418.8,
+        "dur": 10.6
+      },
+      {
+        "name": "a24",
+        "start": 429.4,
+        "dur": 5.67
+      },
+      {
+        "name": "q25",
+        "start": 435.06,
+        "dur": 10.6
+      },
+      {
+        "name": "a25",
+        "start": 445.66,
+        "dur": 7.87
+      },
+      {
+        "name": "q26",
+        "start": 453.53,
+        "dur": 10.6
+      },
+      {
+        "name": "a26",
+        "start": 464.13,
+        "dur": 6.87
+      },
+      {
+        "name": "q27",
+        "start": 471.0,
+        "dur": 10.6
+      },
+      {
+        "name": "a27",
+        "start": 481.6,
+        "dur": 6.67
+      },
+      {
+        "name": "q28",
+        "start": 488.26,
+        "dur": 10.6
+      },
+      {
+        "name": "a28",
+        "start": 498.86,
+        "dur": 6.57
+      },
+      {
+        "name": "q29",
+        "start": 505.43,
+        "dur": 10.6
+      },
+      {
+        "name": "a29",
+        "start": 516.03,
+        "dur": 6.33
+      },
+      {
+        "name": "q30",
+        "start": 522.36,
+        "dur": 10.6
+      },
+      {
+        "name": "a30",
+        "start": 532.96,
+        "dur": 5.27
+      },
+      {
+        "name": "q31",
+        "start": 538.23,
+        "dur": 10.6
+      },
+      {
+        "name": "a31",
+        "start": 548.83,
+        "dur": 4.43
+      },
+      {
+        "name": "q32",
+        "start": 553.26,
+        "dur": 10.6
+      },
+      {
+        "name": "a32",
+        "start": 563.86,
+        "dur": 8.9
+      },
+      {
+        "name": "q33",
+        "start": 572.76,
+        "dur": 10.6
+      },
+      {
+        "name": "a33",
+        "start": 583.36,
+        "dur": 7.7
+      },
+      {
+        "name": "q34",
+        "start": 591.06,
+        "dur": 10.6
+      },
+      {
+        "name": "a34",
+        "start": 601.66,
+        "dur": 5.27
+      },
+      {
+        "name": "q35",
+        "start": 606.93,
+        "dur": 10.6
+      },
+      {
+        "name": "a35",
+        "start": 617.53,
+        "dur": 6.63
+      },
+      {
+        "name": "q36",
+        "start": 624.16,
+        "dur": 10.6
+      },
+      {
+        "name": "a36",
+        "start": 634.76,
+        "dur": 7.0
+      },
+      {
+        "name": "q37",
+        "start": 641.76,
+        "dur": 10.6
+      },
+      {
+        "name": "a37",
+        "start": 652.36,
+        "dur": 7.77
+      },
+      {
+        "name": "q38",
+        "start": 660.13,
+        "dur": 10.6
+      },
+      {
+        "name": "a38",
+        "start": 670.73,
+        "dur": 5.17
+      },
+      {
+        "name": "q39",
+        "start": 675.9,
+        "dur": 10.6
+      },
+      {
+        "name": "a39",
+        "start": 686.5,
+        "dur": 7.57
+      },
+      {
+        "name": "q40",
+        "start": 694.06,
+        "dur": 10.6
+      },
+      {
+        "name": "a40",
+        "start": 704.66,
+        "dur": 7.9
+      },
+      {
+        "name": "q41",
+        "start": 712.56,
+        "dur": 10.6
+      },
+      {
+        "name": "a41",
+        "start": 723.16,
+        "dur": 6.7
+      },
+      {
+        "name": "q42",
+        "start": 729.86,
+        "dur": 10.6
+      },
+      {
+        "name": "a42",
+        "start": 740.46,
+        "dur": 6.73
+      },
+      {
+        "name": "q43",
+        "start": 747.19,
+        "dur": 10.6
+      },
+      {
+        "name": "a43",
+        "start": 757.79,
+        "dur": 7.53
+      },
+      {
+        "name": "q44",
+        "start": 765.33,
+        "dur": 10.6
+      },
+      {
+        "name": "a44",
+        "start": 775.93,
+        "dur": 6.6
+      },
+      {
+        "name": "q45",
+        "start": 782.53,
+        "dur": 10.6
+      },
+      {
+        "name": "a45",
+        "start": 793.13,
+        "dur": 5.97
+      },
+      {
+        "name": "q46",
+        "start": 799.09,
+        "dur": 10.6
+      },
+      {
+        "name": "a46",
+        "start": 809.69,
+        "dur": 6.13
+      },
+      {
+        "name": "q47",
+        "start": 815.83,
+        "dur": 10.6
+      },
+      {
+        "name": "a47",
+        "start": 826.43,
+        "dur": 8.0
+      },
+      {
+        "name": "q48",
+        "start": 834.43,
+        "dur": 10.6
+      },
+      {
+        "name": "a48",
+        "start": 845.03,
+        "dur": 7.47
+      },
+      {
+        "name": "q49",
+        "start": 852.49,
+        "dur": 10.6
+      },
+      {
+        "name": "a49",
+        "start": 863.09,
+        "dur": 7.83
+      },
+      {
+        "name": "q50",
+        "start": 870.93,
+        "dur": 10.6
+      },
+      {
+        "name": "a50",
+        "start": 881.53,
+        "dur": 7.57
+      },
+      {
+        "name": "outro",
+        "start": 889.09,
+        "dur": 25.97
+      }
+    ],
+    "slide_pages": [
+      {
+        "kind": "Q",
+        "start": 0.0,
+        "end": 11.07
+      },
+      {
+        "kind": "A",
+        "start": 11.07,
+        "end": 13.93
+      },
+      {
+        "kind": "Q",
+        "start": 13.93,
+        "end": 24.97
+      },
+      {
+        "kind": "A",
+        "start": 24.97,
+        "end": 29.97
+      },
+      {
+        "kind": "Q",
+        "start": 29.97,
+        "end": 41.0
+      },
+      {
+        "kind": "A",
+        "start": 41.0,
+        "end": 44.87
+      },
+      {
+        "kind": "Q",
+        "start": 44.87,
+        "end": 55.9
+      },
+      {
+        "kind": "A",
+        "start": 55.9,
+        "end": 57.93
+      },
+      {
+        "kind": "Q",
+        "start": 57.93,
+        "end": 68.97
+      },
+      {
+        "kind": "A",
+        "start": 68.97,
+        "end": 70.97
+      },
+      {
+        "kind": "Q",
+        "start": 70.97,
+        "end": 82.0
+      },
+      {
+        "kind": "A",
+        "start": 82.0,
+        "end": 85.03
+      },
+      {
+        "kind": "Q",
+        "start": 85.03,
+        "end": 96.07
+      },
+      {
+        "kind": "A",
+        "start": 96.07,
+        "end": 99.73
+      },
+      {
+        "kind": "Q",
+        "start": 99.73,
+        "end": 110.77
+      },
+      {
+        "kind": "A",
+        "start": 110.77,
+        "end": 113.77
+      },
+      {
+        "kind": "Q",
+        "start": 113.77,
+        "end": 124.8
+      },
+      {
+        "kind": "A",
+        "start": 124.8,
+        "end": 131.83
+      },
+      {
+        "kind": "Q",
+        "start": 131.83,
+        "end": 142.87
+      },
+      {
+        "kind": "A",
+        "start": 142.87,
+        "end": 151.6
+      },
+      {
+        "kind": "Q",
+        "start": 151.6,
+        "end": 162.63
+      },
+      {
+        "kind": "A",
+        "start": 162.63,
+        "end": 166.53
+      },
+      {
+        "kind": "Q",
+        "start": 166.53,
+        "end": 177.57
+      },
+      {
+        "kind": "A",
+        "start": 177.57,
+        "end": 179.83
+      },
+      {
+        "kind": "Q",
+        "start": 179.83,
+        "end": 190.87
+      },
+      {
+        "kind": "A",
+        "start": 190.87,
+        "end": 195.8
+      },
+      {
+        "kind": "Q",
+        "start": 195.8,
+        "end": 206.83
+      },
+      {
+        "kind": "A",
+        "start": 206.83,
+        "end": 209.4
+      },
+      {
+        "kind": "Q",
+        "start": 209.4,
+        "end": 220.43
+      },
+      {
+        "kind": "A",
+        "start": 220.43,
+        "end": 225.47
+      },
+      {
+        "kind": "Q",
+        "start": 225.47,
+        "end": 236.5
+      },
+      {
+        "kind": "A",
+        "start": 236.5,
+        "end": 240.37
+      },
+      {
+        "kind": "Q",
+        "start": 240.37,
+        "end": 251.4
+      },
+      {
+        "kind": "A",
+        "start": 251.4,
+        "end": 254.97
+      },
+      {
+        "kind": "Q",
+        "start": 254.97,
+        "end": 266.0
+      },
+      {
+        "kind": "A",
+        "start": 266.0,
+        "end": 269.3
+      },
+      {
+        "kind": "Q",
+        "start": 269.3,
+        "end": 280.33
+      },
+      {
+        "kind": "A",
+        "start": 280.33,
+        "end": 283.4
+      },
+      {
+        "kind": "Q",
+        "start": 283.4,
+        "end": 294.43
+      },
+      {
+        "kind": "A",
+        "start": 294.43,
+        "end": 296.73
+      },
+      {
+        "kind": "Q",
+        "start": 296.73,
+        "end": 307.77
+      },
+      {
+        "kind": "A",
+        "start": 307.77,
+        "end": 310.3
+      },
+      {
+        "kind": "Q",
+        "start": 310.3,
+        "end": 321.33
+      },
+      {
+        "kind": "A",
+        "start": 321.33,
+        "end": 323.33
+      },
+      {
+        "kind": "Q",
+        "start": 323.33,
+        "end": 334.37
+      },
+      {
+        "kind": "A",
+        "start": 334.37,
+        "end": 335.67
+      },
+      {
+        "kind": "Q",
+        "start": 335.67,
+        "end": 346.7
+      },
+      {
+        "kind": "A",
+        "start": 346.7,
+        "end": 350.07
+      },
+      {
+        "kind": "Q",
+        "start": 350.07,
+        "end": 361.1
+      },
+      {
+        "kind": "A",
+        "start": 361.1,
+        "end": 367.57
+      },
+      {
+        "kind": "Q",
+        "start": 367.57,
+        "end": 378.6
+      },
+      {
+        "kind": "A",
+        "start": 378.6,
+        "end": 380.7
+      },
+      {
+        "kind": "Q",
+        "start": 380.7,
+        "end": 391.73
+      },
+      {
+        "kind": "A",
+        "start": 391.73,
+        "end": 394.4
+      },
+      {
+        "kind": "Q",
+        "start": 394.4,
+        "end": 405.43
+      },
+      {
+        "kind": "A",
+        "start": 405.43,
+        "end": 417.1
+      },
+      {
+        "kind": "Q",
+        "start": 417.1,
+        "end": 428.13
+      },
+      {
+        "kind": "A",
+        "start": 428.13,
+        "end": 430.73
+      },
+      {
+        "kind": "Q",
+        "start": 430.73,
+        "end": 441.77
+      },
+      {
+        "kind": "A",
+        "start": 441.77,
+        "end": 445.37
+      },
+      {
+        "kind": "Q",
+        "start": 445.37,
+        "end": 456.4
+      },
+      {
+        "kind": "A",
+        "start": 456.4,
+        "end": 461.6
+      },
+      {
+        "kind": "Q",
+        "start": 461.6,
+        "end": 472.63
+      },
+      {
+        "kind": "A",
+        "start": 472.63,
+        "end": 476.4
+      },
+      {
+        "kind": "Q",
+        "start": 476.4,
+        "end": 487.43
+      },
+      {
+        "kind": "A",
+        "start": 487.43,
+        "end": 490.33
+      },
+      {
+        "kind": "Q",
+        "start": 490.33,
+        "end": 501.37
+      },
+      {
+        "kind": "A",
+        "start": 501.37,
+        "end": 504.03
+      },
+      {
+        "kind": "Q",
+        "start": 504.03,
+        "end": 515.07
+      },
+      {
+        "kind": "A",
+        "start": 515.07,
+        "end": 519.37
+      },
+      {
+        "kind": "Q",
+        "start": 519.37,
+        "end": 530.4
+      },
+      {
+        "kind": "A",
+        "start": 530.4,
+        "end": 533.83
+      },
+      {
+        "kind": "Q",
+        "start": 533.83,
+        "end": 544.87
+      },
+      {
+        "kind": "A",
+        "start": 544.87,
+        "end": 550.07
+      },
+      {
+        "kind": "Q",
+        "start": 550.07,
+        "end": 561.1
+      },
+      {
+        "kind": "A",
+        "start": 561.1,
+        "end": 563.23
+      },
+      {
+        "kind": "Q",
+        "start": 563.23,
+        "end": 574.27
+      },
+      {
+        "kind": "A",
+        "start": 574.27,
+        "end": 578.17
+      },
+      {
+        "kind": "Q",
+        "start": 578.17,
+        "end": 589.2
+      },
+      {
+        "kind": "A",
+        "start": 589.2,
+        "end": 595.67
+      },
+      {
+        "kind": "Q",
+        "start": 595.67,
+        "end": 606.7
+      },
+      {
+        "kind": "A",
+        "start": 606.7,
+        "end": 609.0
+      },
+      {
+        "kind": "Q",
+        "start": 609.0,
+        "end": 620.03
+      },
+      {
+        "kind": "A",
+        "start": 620.03,
+        "end": 622.37
+      },
+      {
+        "kind": "Q",
+        "start": 622.37,
+        "end": 633.4
+      },
+      {
+        "kind": "A",
+        "start": 633.4,
+        "end": 636.73
+      },
+      {
+        "kind": "Q",
+        "start": 636.73,
+        "end": 647.77
+      },
+      {
+        "kind": "A",
+        "start": 647.77,
+        "end": 652.2
+      },
+      {
+        "kind": "Q",
+        "start": 652.2,
+        "end": 663.23
+      },
+      {
+        "kind": "A",
+        "start": 663.23,
+        "end": 667.37
+      },
+      {
+        "kind": "Q",
+        "start": 667.37,
+        "end": 678.4
+      },
+      {
+        "kind": "A",
+        "start": 678.4,
+        "end": 683.93
+      },
+      {
+        "kind": "Q",
+        "start": 683.93,
+        "end": 694.97
+      },
+      {
+        "kind": "A",
+        "start": 694.97,
+        "end": 697.5
+      },
+      {
+        "kind": "Q",
+        "start": 697.5,
+        "end": 708.53
+      },
+      {
+        "kind": "A",
+        "start": 708.53,
+        "end": 712.87
+      },
+      {
+        "kind": "Q",
+        "start": 712.87,
+        "end": 723.9
+      },
+      {
+        "kind": "A",
+        "start": 723.9,
+        "end": 728.37
+      },
+      {
+        "kind": "Q",
+        "start": 728.37,
+        "end": 739.4
+      },
+      {
+        "kind": "A",
+        "start": 739.4,
+        "end": 744.13
+      }
+    ],
+    "levels_db": {
+      "voice_rms": -20.0,
+      "music_rms": -35.5,
+      "mix_peak": -0.3
+    },
+    "warnings": [
+      "outro2: starts 0.2 s late (previous line ran long)"
+    ]
+  },
+  "log_tail": "]\rSampling:   1%|          | 10/1000 [00:01<03:14,  5.10it/s]\rSampling:   1%|          | 11/1000 [00:02<03:15,  5.07it/s]\rSampling:   1%|          | 12/1000 [00:02<03:14,  5.08it/s]\rSampling:   1%|▏         | 13/1000 [00:02<03:17,  5.00it/s]\rSampling:   1%|▏         | 14/1000 [00:02<03:17,  4.98it/s]\rSampling:   2%|▏         | 15/1000 [00:02<03:17,  4.99it/s]\rSampling:   2%|▏         | 16/1000 [00:03<03:15,  5.02it/s]\rSampling:   2%|▏         | 17/1000 [00:03<03:15,  5.03it/s]\rSampling:   2%|▏         | 18/1000 [00:03<03:16,  4.99it/s]\rSampling:   2%|▏         | 19/1000 [00:03<03:15,  5.01it/s]\rSampling:   2%|▏         | 20/1000 [00:03<03:14,  5.03it/s]\rSampling:   2%|▏         | 21/1000 [00:04<03:13,  5.07it/s]\rSampling:   2%|▏         | 22/1000 [00:04<03:12,  5.08it/s]\rSampling:   2%|▏         | 23/1000 [00:04<03:11,  5.09it/s]\rSampling:   2%|▏         | 24/1000 [00:04<03:13,  5.06it/s]\rSampling:   2%|▎         | 25/1000 [00:04<03:11,  5.08it/s]\rSampling:   3%|▎         | 26/1000 [00:05<03:11,  5.07it/s]\rSampling:   3%|▎         | 27/1000 [00:05<03:11,  5.08it/s]\rSampling:   3%|▎         | 28/1000 [00:05<03:11,  5.07it/s]\rSampling:   3%|▎         | 29/1000 [00:05<03:12,  5.03it/s]\rSampling:   3%|▎         | 30/1000 [00:05<03:12,  5.04it/s]\rSampling:   3%|▎         | 31/1000 [00:06<03:13,  5.00it/s]\rSampling:   3%|▎         | 32/1000 [00:06<03:11,  5.05it/s]\rSampling:   3%|▎         | 33/1000 [00:06<03:10,  5.07it/s]\rSampling:   3%|▎         | 34/1000 [00:06<03:10,  5.08it/s]\rSampling:   4%|▎         | 35/1000 [00:06<03:09,  5.10it/s]\rSampling:   4%|▎         | 36/1000 [00:07<03:09,  5.08it/s]\rSampling:   4%|▎         | 37/1000 [00:07<03:09,  5.09it/s]\rSampling:   4%|▍         | 38/1000 [00:07<03:09,  5.08it/s]\rSampling:   4%|▍         | 39/1000 [00:07<03:09,  5.07it/s]\rSampling:   4%|▍         | 40/1000 [00:07<03:09,  5.06it/s]\rSampling:   4%|▍         | 41/1000 [00:08<03:10,  5.04it/s]\rSampling:   4%|▍         | 42/1000 [00:08<03:10,  5.03it/s]\rSampling:   4%|▍         | 43/1000 [00:08<03:10,  5.03it/s]\rSampling:   4%|▍         | 44/1000 [00:08<03:09,  5.05it/s]\rSampling:   4%|▍         | 45/1000 [00:08<03:08,  5.06it/s]\rSampling:   5%|▍         | 46/1000 [00:09<03:08,  5.07it/s]\rSampling:   5%|▍         | 47/1000 [00:09<03:11,  4.98it/s]\rSampling:   5%|▍         | 48/1000 [00:09<03:12,  4.94it/s]\rSampling:   5%|▍         | 49/1000 [00:09<03:13,  4.90it/s]\rSampling:   5%|▌         | 50/1000 [00:09<03:12,  4.94it/s]\rSampling:   5%|▌         | 51/1000 [00:10<03:11,  4.96it/s]\rSampling:   5%|▌         | 52/1000 [00:10<03:11,  4.96it/s]\rSampling:   5%|▌         | 53/1000 [00:10<03:12,  4.93it/s]\rSampling:   5%|▌         | 54/1000 [00:10<03:13,  4.88it/s]\rSampling:   6%|▌         | 55/1000 [00:10<03:13,  4.89it/s]\rSampling:   6%|▌         | 55/1000 [00:10<03:08,  5.03it/s]\n  voice 105/106 outro3: If you enjoyed it, give this video a like and hit subscribe \n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n\rSampling:   0%|          | 0/1000 [00:00<?, ?it/s]\rSampling:   0%|          | 1/1000 [00:00<03:19,  5.01it/s]\rSampling:   0%|          | 2/1000 [00:00<03:23,  4.91it/s]\rSampling:   0%|          | 3/1000 [00:00<03:20,  4.98it/s]\rSampling:   0%|          | 4/1000 [00:00<03:17,  5.05it/s]\rSampling:   0%|          | 5/1000 [00:00<03:14,  5.10it/s]\rSampling:   1%|          | 6/1000 [00:01<03:18,  5.01it/s]\rSampling:   1%|          | 7/1000 [00:01<03:24,  4.86it/s]\rSampling:   1%|          | 8/1000 [00:01<03:25,  4.82it/s]\rSampling:   1%|          | 9/1000 [00:01<03:25,  4.83it/s]\rSampling:   1%|          | 10/1000 [00:02<03:24,  4.85it/s]\rSampling:   1%|          | 11/1000 [00:02<03:22,  4.89it/s]\rSampling:   1%|          | 12/1000 [00:02<03:20,  4.94it/s]\rSampling:   1%|▏         | 13/1000 [00:02<03:19,  4.96it/s]\rSampling:   1%|▏         | 14/1000 [00:02<03:18,  4.97it/s]\rSampling:   2%|▏         | 15/1000 [00:03<03:18,  4.97it/s]\rSampling:   2%|▏         | 16/1000 [00:03<03:17,  4.97it/s]\rSampling:   2%|▏         | 17/1000 [00:03<03:17,  4.99it/s]\rSampling:   2%|▏         | 18/1000 [00:03<03:18,  4.95it/s]\rSampling:   2%|▏         | 19/1000 [00:03<03:20,  4.88it/s]\rSampling:   2%|▏         | 20/1000 [00:04<03:21,  4.86it/s]\rSampling:   2%|▏         | 21/1000 [00:04<03:22,  4.85it/s]\rSampling:   2%|▏         | 22/1000 [00:04<03:21,  4.85it/s]\rSampling:   2%|▏         | 23/1000 [00:04<03:18,  4.93it/s]\rSampling:   2%|▏         | 24/1000 [00:04<03:19,  4.88it/s]\rSampling:   2%|▎         | 25/1000 [00:05<03:17,  4.93it/s]\rSampling:   3%|▎         | 26/1000 [00:05<03:16,  4.96it/s]\rSampling:   3%|▎         | 27/1000 [00:05<03:15,  4.97it/s]\rSampling:   3%|▎         | 28/1000 [00:05<03:17,  4.92it/s]\rSampling:   3%|▎         | 29/1000 [00:05<03:17,  4.91it/s]\rSampling:   3%|▎         | 30/1000 [00:06<03:18,  4.89it/s]\rSampling:   3%|▎         | 31/1000 [00:06<03:17,  4.91it/s]\rSampling:   3%|▎         | 32/1000 [00:06<03:17,  4.90it/s]\rSampling:   3%|▎         | 33/1000 [00:06<03:16,  4.92it/s]\rSampling:   3%|▎         | 34/1000 [00:06<03:15,  4.93it/s]\rSampling:   4%|▎         | 35/1000 [00:07<03:14,  4.96it/s]\rSampling:   4%|▎         | 36/1000 [00:07<03:13,  4.99it/s]\rSampling:   4%|▎         | 37/1000 [00:07<03:12,  5.01it/s]\rSampling:   4%|▍         | 38/1000 [00:07<03:12,  4.99it/s]\rSampling:   4%|▍         | 39/1000 [00:07<03:15,  4.92it/s]\rSampling:   4%|▍         | 40/1000 [00:08<03:17,  4.86it/s]\rSampling:   4%|▍         | 41/1000 [00:08<03:14,  4.92it/s]\rSampling:   4%|▍         | 42/1000 [00:08<03:14,  4.93it/s]\rSampling:   4%|▍         | 43/1000 [00:08<03:12,  4.98it/s]\rSampling:   4%|▍         | 44/1000 [00:08<03:10,  5.01it/s]\rSampling:   4%|▍         | 45/1000 [00:09<03:10,  5.01it/s]\rSampling:   5%|▍         | 46/1000 [00:09<03:10,  5.00it/s]\rSampling:   5%|▍         | 47/1000 [00:09<03:11,  4.97it/s]\rSampling:   5%|▍         | 48/1000 [00:09<03:18,  4.81it/s]\rSampling:   5%|▍         | 49/1000 [00:09<03:17,  4.81it/s]\rSampling:   5%|▌         | 50/1000 [00:10<03:17,  4.80it/s]\rSampling:   5%|▌         | 51/1000 [00:10<03:18,  4.78it/s]\rSampling:   5%|▌         | 52/1000 [00:10<03:16,  4.82it/s]\rSampling:   5%|▌         | 53/1000 [00:10<03:13,  4.89it/s]\rSampling:   5%|▌         | 54/1000 [00:10<03:10,  4.98it/s]\rSampling:   6%|▌         | 55/1000 [00:11<03:09,  4.99it/s]\rSampling:   6%|▌         | 56/1000 [00:11<03:09,  4.97it/s]\rSampling:   6%|▌         | 57/1000 [00:11<03:13,  4.87it/s]\rSampling:   6%|▌         | 58/1000 [00:11<03:11,  4.93it/s]\rSampling:   6%|▌         | 59/1000 [00:11<03:09,  4.98it/s]\rSampling:   6%|▌         | 60/1000 [00:12<03:07,  5.00it/s]\rSampling:   6%|▌         | 61/1000 [00:12<03:08,  4.98it/s]\rSampling:   6%|▌         | 62/1000 [00:12<03:12,  4.88it/s]\rSampling:   6%|▋         | 63/1000 [00:12<03:12,  4.87it/s]\rSampling:   6%|▋         | 64/1000 [00:12<03:10,  4.91it/s]\rSampling:   6%|▋         | 65/1000 [00:13<03:09,  4.95it/s]\rSampling:   7%|▋         | 66/1000 [00:13<03:09,  4.92it/s]\rSampling:   7%|▋         | 67/1000 [00:13<03:09,  4.93it/s]\rSampling:   7%|▋         | 68/1000 [00:13<03:13,  4.82it/s]\rSampling:   7%|▋         | 69/1000 [00:14<03:12,  4.83it/s]\rSampling:   7%|▋         | 70/1000 [00:14<03:10,  4.87it/s]\rSampling:   7%|▋         | 71/1000 [00:14<03:09,  4.90it/s]\rSampling:   7%|▋         | 72/1000 [00:14<03:07,  4.94it/s]\rSampling:   7%|▋         | 73/1000 [00:14<03:08,  4.91it/s]\rSampling:   7%|▋         | 74/1000 [00:15<03:07,  4.94it/s]\rSampling:   8%|▊         | 75/1000 [00:15<03:05,  4.99it/s]\rSampling:   8%|▊         | 76/1000 [00:15<03:03,  5.03it/s]\rSampling:   8%|▊         | 77/1000 [00:15<03:02,  5.06it/s]\rSampling:   8%|▊         | 78/1000 [00:15<03:01,  5.07it/s]\rSampling:   8%|▊         | 79/1000 [00:16<03:03,  5.03it/s]\rSampling:   8%|▊         | 80/1000 [00:16<03:04,  4.98it/s]\rSampling:   8%|▊         | 81/1000 [00:16<03:04,  4.99it/s]\rSampling:   8%|▊         | 82/1000 [00:16<03:03,  5.00it/s]\rSampling:   8%|▊         | 83/1000 [00:16<03:05,  4.95it/s]\rSampling:   8%|▊         | 84/1000 [00:17<03:05,  4.94it/s]\rSampling:   8%|▊         | 85/1000 [00:17<03:05,  4.95it/s]\rSampling:   9%|▊         | 86/1000 [00:17<03:04,  4.94it/s]\rSampling:   9%|▊         | 87/1000 [00:17<03:02,  5.00it/s]\rSampling:   9%|▉         | 88/1000 [00:17<03:01,  5.02it/s]\rSampling:   9%|▉         | 89/1000 [00:18<03:01,  5.02it/s]\rSampling:   9%|▉         | 90/1000 [00:18<03:03,  4.96it/s]\rSampling:   9%|▉         | 91/1000 [00:18<03:04,  4.93it/s]\rSampling:   9%|▉         | 92/1000 [00:18<03:02,  4.97it/s]\rSampling:   9%|▉         | 93/1000 [00:18<03:00,  5.02it/s]\rSampling:   9%|▉         | 94/1000 [00:19<02:59,  5.05it/s]\rSampling:  10%|▉         | 95/1000 [00:19<02:59,  5.05it/s]\rSampling:  10%|▉         | 96/1000 [00:19<03:00,  5.00it/s]\rSampling:  10%|▉         | 97/1000 [00:19<02:59,  5.03it/s]\rSampling:  10%|▉         | 98/1000 [00:19<02:59,  5.03it/s]\rSampling:  10%|▉         | 99/1000 [00:20<03:00,  5.00it/s]\rSampling:  10%|█         | 100/1000 [00:20<02:59,  5.01it/s]\rSampling:  10%|█         | 101/1000 [00:20<03:01,  4.96it/s]\rSampling:  10%|█         | 102/1000 [00:20<03:00,  4.97it/s]\rSampling:  10%|█         | 103/1000 [00:20<02:59,  5.01it/s]\rSampling:  10%|█         | 104/1000 [00:21<02:59,  5.00it/s]\rSampling:  10%|█         | 105/1000 [00:21<02:58,  5.01it/s]\rSampling:  11%|█         | 106/1000 [00:21<02:58,  5.02it/s]\rSampling:  11%|█         | 107/1000 [00:21<02:58,  4.99it/s]\rSampling:  11%|█         | 108/1000 [00:21<02:57,  5.03it/s]\rSampling:  11%|█         | 109/1000 [00:22<02:56,  5.04it/s]\rSampling:  11%|█         | 110/1000 [00:22<02:56,  5.03it/s]\rSampling:  11%|█         | 111/1000 [00:22<02:59,  4.95it/s]\rSampling:  11%|█         | 112/1000 [00:22<02:58,  4.96it/s]\rSampling:  11%|█▏        | 113/1000 [00:22<02:58,  4.97it/s]\rSampling:  11%|█▏        | 114/1000 [00:23<02:57,  4.99it/s]\rSampling:  12%|█▏        | 115/1000 [00:23<02:56,  5.02it/s]\rSampling:  12%|█▏        | 116/1000 [00:23<02:57,  4.98it/s]\rSampling:  12%|█▏        | 117/1000 [00:23<02:57,  4.98it/s]\rSampling:  12%|█▏        | 118/1000 [00:23<02:57,  4.97it/s]\rSampling:  12%|█▏        | 119/1000 [00:24<02:58,  4.94it/s]\rSampling:  12%|█▏        | 120/1000 [00:24<02:58,  4.92it/s]\rSampling:  12%|█▏        | 121/1000 [00:24<02:57,  4.94it/s]\rSampling:  12%|█▏        | 122/1000 [00:24<02:56,  4.98it/s]\rSampling:  12%|█▏        | 123/1000 [00:24<02:57,  4.94it/s]\rSampling:  12%|█▏        | 124/1000 [00:25<02:56,  4.96it/s]\rSampling:  12%|█▎        | 125/1000 [00:25<02:55,  4.97it/s]\rSampling:  13%|█▎        | 126/1000 [00:25<02:56,  4.96it/s]\rSampling:  13%|█▎        | 127/1000 [00:25<02:55,  4.96it/s]\rSampling:  13%|█▎        | 128/1000 [00:25<02:54,  5.00it/s]\rSampling:  13%|█▎        | 129/1000 [00:26<02:55,  4.96it/s]\rSampling:  13%|█▎        | 130/1000 [00:26<02:54,  4.97it/s]\rSampling:  13%|█▎        | 131/1000 [00:26<02:55,  4.96it/s]\rSampling:  13%|█▎        | 132/1000 [00:26<02:55,  4.93it/s]\rSampling:  13%|█▎        | 133/1000 [00:26<02:55,  4.95it/s]\rSampling:  13%|█▎        | 134/1000 [00:27<02:54,  4.97it/s]\rSampling:  14%|█▎        | 135/1000 [00:27<02:54,  4.95it/s]\rSampling:  14%|█▎        | 136/1000 [00:27<02:55,  4.93it/s]\rSampling:  14%|█▎        | 137/1000 [00:27<02:56,  4.90it/s]\rSampling:  14%|█▍        | 138/1000 [00:27<02:56,  4.88it/s]\rSampling:  14%|█▍        | 139/1000 [00:28<02:54,  4.93it/s]\rSampling:  14%|█▍        | 140/1000 [00:28<02:54,  4.94it/s]\rSampling:  14%|█▍        | 141/1000 [00:28<02:52,  4.97it/s]\rSampling:  14%|█▍        | 141/1000 [00:28<02:53,  4.95it/s]\n  voice 106/106 outro4: Want one more quiz? Check out one of our other videos!\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n\rSampling:   0%|          | 0/1000 [00:00<?, ?it/s]\rSampling:   0%|          | 1/1000 [00:00<03:24,  4.89it/s]\rSampling:   0%|          | 2/1000 [00:00<03:22,  4.92it/s]\rSampling:   0%|          | 3/1000 [00:00<03:21,  4.94it/s]\rSampling:   0%|          | 4/1000 [00:00<03:22,  4.92it/s]\rSampling:   0%|          | 5/1000 [00:01<03:21,  4.94it/s]\rSampling:   1%|          | 6/1000 [00:01<03:20,  4.96it/s]\rSampling:   1%|          | 7/1000 [00:01<03:18,  5.00it/s]\rSampling:   1%|          | 8/1000 [00:01<03:18,  5.01it/s]\rSampling:   1%|          | 9/1000 [00:01<03:20,  4.93it/s]\rSampling:   1%|          | 10/1000 [00:02<03:25,  4.82it/s]\rSampling:   1%|          | 11/1000 [00:02<03:21,  4.90it/s]\rSampling:   1%|          | 12/1000 [00:02<03:20,  4.93it/s]\rSampling:   1%|▏         | 13/1000 [00:02<03:20,  4.93it/s]\rSampling:   1%|▏         | 14/1000 [00:02<03:19,  4.94it/s]\rSampling:   2%|▏         | 15/1000 [00:03<03:19,  4.93it/s]\rSampling:   2%|▏         | 16/1000 [00:03<03:21,  4.89it/s]\rSampling:   2%|▏         | 17/1000 [00:03<03:24,  4.81it/s]\rSampling:   2%|▏         | 18/1000 [00:03<03:27,  4.73it/s]\rSampling:   2%|▏         | 19/1000 [00:03<03:28,  4.70it/s]\rSampling:   2%|▏         | 20/1000 [00:04<03:25,  4.76it/s]\rSampling:   2%|▏         | 21/1000 [00:04<03:25,  4.77it/s]\rSampling:   2%|▏         | 22/1000 [00:04<03:24,  4.78it/s]\rSampling:   2%|▏         | 23/1000 [00:04<03:22,  4.82it/s]\rSampling:   2%|▏         | 24/1000 [00:04<03:22,  4.82it/s]\rSampling:   2%|▎         | 25/1000 [00:05<03:23,  4.80it/s]\rSampling:   3%|▎         | 26/1000 [00:05<03:26,  4.72it/s]\rSampling:   3%|▎         | 27/1000 [00:05<03:23,  4.77it/s]\rSampling:   3%|▎         | 28/1000 [00:05<03:22,  4.81it/s]\rSampling:   3%|▎         | 29/1000 [00:05<03:19,  4.86it/s]\rSampling:   3%|▎         | 30/1000 [00:06<03:20,  4.85it/s]\rSampling:   3%|▎         | 31/1000 [00:06<03:19,  4.86it/s]\rSampling:   3%|▎         | 32/1000 [00:06<03:18,  4.87it/s]\rSampling:   3%|▎         | 33/1000 [00:06<03:16,  4.92it/s]\rSampling:   3%|▎         | 34/1000 [00:06<03:14,  4.97it/s]\rSampling:   4%|▎         | 35/1000 [00:07<03:14,  4.95it/s]\rSampling:   4%|▎         | 36/1000 [00:07<03:12,  5.00it/s]\rSampling:   4%|▎         | 37/1000 [00:07<03:12,  5.00it/s]\rSampling:   4%|▍         | 38/1000 [00:07<03:13,  4.97it/s]\rSampling:   4%|▍         | 39/1000 [00:07<03:12,  5.00it/s]\rSampling:   4%|▍         | 40/1000 [00:08<03:11,  5.01it/s]\rSampling:   4%|▍         | 41/1000 [00:08<03:13,  4.96it/s]\rSampling:   4%|▍         | 42/1000 [00:08<03:15,  4.91it/s]\rSampling:   4%|▍         | 43/1000 [00:08<03:15,  4.90it/s]\rSampling:   4%|▍         | 44/1000 [00:09<03:14,  4.91it/s]\rSampling:   4%|▍         | 45/1000 [00:09<03:15,  4.87it/s]\rSampling:   5%|▍         | 46/1000 [00:09<03:15,  4.87it/s]\rSampling:   5%|▍         | 47/1000 [00:09<03:13,  4.92it/s]\rSampling:   5%|▍         | 48/1000 [00:09<03:16,  4.84it/s]\rSampling:   5%|▍         | 49/1000 [00:10<03:15,  4.87it/s]\rSampling:   5%|▌         | 50/1000 [00:10<03:14,  4.89it/s]\rSampling:   5%|▌         | 51/1000 [00:10<03:12,  4.92it/s]\rSampling:   5%|▌         | 52/1000 [00:10<03:12,  4.93it/s]\rSampling:   5%|▌         | 53/1000 [00:10<03:12,  4.91it/s]\rSampling:   5%|▌         | 54/1000 [00:11<03:16,  4.80it/s]\rSampling:   6%|▌         | 55/1000 [00:11<03:16,  4.81it/s]\rSampling:   6%|▌         | 56/1000 [00:11<03:17,  4.77it/s]\rSampling:   6%|▌         | 57/1000 [00:11<03:17,  4.77it/s]\rSampling:   6%|▌         | 58/1000 [00:11<03:15,  4.81it/s]\rSampling:   6%|▌         | 59/1000 [00:12<03:14,  4.85it/s]\rSampling:   6%|▌         | 60/1000 [00:12<03:12,  4.89it/s]\rSampling:   6%|▌         | 61/1000 [00:12<03:11,  4.92it/s]\rSampling:   6%|▌         | 62/1000 [00:12<03:10,  4.92it/s]\rSampling:   6%|▋         | 63/1000 [00:12<03:10,  4.92it/s]\rSampling:   6%|▋         | 64/1000 [00:13<03:07,  4.98it/s]\rSampling:   6%|▋         | 65/1000 [00:13<03:07,  4.99it/s]\rSampling:   7%|▋         | 66/1000 [00:13<03:06,  5.00it/s]\rSampling:   7%|▋         | 67/1000 [00:13<03:09,  4.92it/s]\rSampling:   7%|▋         | 68/1000 [00:13<03:12,  4.85it/s]\rSampling:   7%|▋         | 69/1000 [00:14<03:11,  4.86it/s]\rSampling:   7%|▋         | 70/1000 [00:14<03:14,  4.78it/s]\rSampling:   7%|▋         | 71/1000 [00:14<03:13,  4.81it/s]\rSampling:   7%|▋         | 72/1000 [00:14<03:11,  4.85it/s]\rSampling:   7%|▋         | 73/1000 [00:14<03:09,  4.88it/s]\rSampling:   7%|▋         | 74/1000 [00:15<03:08,  4.91it/s]\rSampling:   8%|▊         | 75/1000 [00:15<03:07,  4.92it/s]\rSampling:   8%|▊         | 76/1000 [00:15<03:08,  4.91it/s]\rSampling:   8%|▊         | 77/1000 [00:15<03:08,  4.90it/s]\rSampling:   8%|▊         | 78/1000 [00:15<03:07,  4.91it/s]\rSampling:   8%|▊         | 79/1000 [00:16<03:05,  4.96it/s]\rSampling:   8%|▊         | 80/1000 [00:16<03:05,  4.96it/s]\rSampling:   8%|▊         | 81/1000 [00:16<03:04,  4.98it/s]\rSampling:   8%|▊         | 82/1000 [00:16<03:03,  4.99it/s]\rSampling:   8%|▊         | 83/1000 [00:16<03:03,  5.00it/s]\rSampling:   8%|▊         | 84/1000 [00:17<03:05,  4.93it/s]\rSampling:   8%|▊         | 85/1000 [00:17<03:06,  4.91it/s]\rSampling:   9%|▊         | 86/1000 [00:17<03:10,  4.81it/s]\rSampling:   9%|▊         | 87/1000 [00:17<03:09,  4.82it/s]\rSampling:   9%|▉         | 88/1000 [00:18<03:09,  4.82it/s]\rSampling:   9%|▉         | 89/1000 [00:18<03:07,  4.87it/s]\rSampling:   9%|▉         | 90/1000 [00:18<03:07,  4.86it/s]\rSampling:   9%|▉         | 91/1000 [00:18<03:09,  4.79it/s]\rSampling:   9%|▉         | 92/1000 [00:18<03:11,  4.75it/s]\rSampling:   9%|▉         | 93/1000 [00:19<03:15,  4.64it/s]\rSampling:   9%|▉         | 94/1000 [00:19<03:18,  4.56it/s]\rSampling:  10%|▉         | 95/1000 [00:19<03:16,  4.61it/s]\rSampling:  10%|▉         | 96/1000 [00:19<03:12,  4.70it/s]\rSampling:  10%|▉         | 97/1000 [00:19<03:11,  4.71it/s]\rSampling:  10%|▉         | 98/1000 [00:20<03:07,  4.80it/s]\rSampling:  10%|▉         | 99/1000 [00:20<03:07,  4.80it/s]\rSampling:  10%|█         | 100/1000 [00:20<03:07,  4.79it/s]\rSampling:  10%|█         | 101/1000 [00:20<03:09,  4.74it/s]\rSampling:  10%|█         | 102/1000 [00:20<03:13,  4.63it/s]\rSampling:  10%|█         | 103/1000 [00:21<03:15,  4.59it/s]\rSampling:  10%|█         | 104/1000 [00:21<03:15,  4.58it/s]\rSampling:  10%|█         | 105/1000 [00:21<03:16,  4.56it/s]\rSampling:  11%|█         | 106/1000 [00:21<03:13,  4.63it/s]\rSampling:  11%|█         | 107/1000 [00:22<03:21,  4.44it/s]\rSampling:  11%|█         | 107/1000 [00:22<03:04,  4.84it/s]\nSlides: 100 pages found\nDone: /home/runner/work/_temp/out/quiz-21.mp4 (15.3 min), 1 warning(s)\n  ! outro2: starts 0.2 s late (previous line ran long)\n== __run_10\nhttps://github.com/gigicolac/quiz-automation/releases/tag/untagged-8e7af8b8ae22efe0860e\n== __run_11\n-rw-r--r--+ 1 root root 113328 Nov 30 16:07 /usr/share/fonts/truetype/google-fonts/NunitoSans-Bold.ttf\n-rw-r--r--+ 1 root root 549824 Nov 30 16:07 /usr/share/fonts/truetype/google-fonts/Tinos-Italic.ttf\nthumbnail-a.jpg: 2560x1440, JPEG quality 95, 1.13 MB, band red\nthumbnail-b.jpg: 2560x1440, JPEG quality 95, 1.13 MB, band red\nstudio-thumbnails: quiz-21 published\n"
+}
