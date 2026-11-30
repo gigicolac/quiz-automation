@@ -1,0 +1,345 @@
+{
+ "id": "quiz-19",
+ "number": 19,
+ "series": "General Knowledge",
+ "category": "General Knowledge",
+ "topic": "General knowledge (with a famous landmarks picture run)",
+ "difficulty": "medium",
+ "title": "How Well Do You REALLY Know General Knowledge? 🧠 50 Questions Everyone Should Know | Quiz #19",
+ "title_b_variant": "Do You REALLY Know {series}? Most People Can't Score 40/{count} 🧠 | Quiz #{number}",
+ "description_hook": "🧠 From the Great Wall to the ruby slippers: 50 general knowledge questions everyone should know. How many can you get right?",
+ "thumbnail_tagline": "Everyone should know these",
+ "tags": [
+  "general knowledge quiz",
+  "general knowledge questions",
+  "general knowledge questions and answers",
+  "general knowledge quiz not multiple choice",
+  "general knowledge trivia",
+  "50 questions everyone should know",
+  "trivia quiz",
+  "landmarks quiz",
+  "famous landmarks",
+  "movie quiz",
+  "how well do you know",
+  "pub quiz questions",
+  "quiz for adults"
+ ],
+ "tags_research": "30 Nov 2026: vidIQ has 4 credits (a search costs 5; renews 14 Dec), TubeAlfred has 0 credits and the Google/YouTube suggest endpoint is blocked from the cloud shell, so no search-volume check this week. Kept the GK series tags and the autocomplete terms found on 23 Nov ('not multiple choice', 'hard' left out as this is medium), and added the topic terms 'landmarks quiz', 'famous landmarks' and 'movie quiz' (8 movie questions). Re-check when vidIQ renews.",
+ "status": "questions_written",
+ "review": {
+  "questions": {
+   "decision": "auto-approved",
+   "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 30 Nov 2026 (weekly run). Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led landmarks; Q1 near-certain (Great Wall of China, with the 'not visible from space' myth), Q2 famous with a fun reveal (Sydney Opera House, 14 years to build), Q3 a 'did you know?' twist (Pisa's tower leaned while still being built). Most recognisable picture at Q10 (The Lion King). 8 movie questions spread through (Q6, 10, 14, 18, 22, 30, 40, 48). Landmark picture run at Q1, 2, 3, 7, 11, 17, 23, 29, 35, 38. Weekly report 30 Nov applied: medium kept, a well-known picture question first, hook test continues (thumbnail B 'Can you score 40+?'). GIF searches avoid real people's faces; movie rows use animated characters or objects."
+  }
+ },
+ "questions": [
+  {
+   "n": 1,
+   "question": "In which country would you find the Great Wall?",
+   "answer": "China! 🇨🇳",
+   "reveal": "Despite the famous myth, you can't see it from space with the naked eye."
+  },
+  {
+   "n": 2,
+   "question": "Which famous Australian building looks like giant sails?",
+   "answer": "The Sydney Opera House! ⛵",
+   "reveal": "It took 14 years to build and opened in 1973."
+  },
+  {
+   "n": 3,
+   "question": "In which Italian city does a famous tower lean?",
+   "answer": "Pisa! 🗼",
+   "reveal": "It started leaning while it was still being built, in the 1170s."
+  },
+  {
+   "n": 4,
+   "question": "What do caterpillars turn into?",
+   "answer": "Butterflies! 🦋",
+   "reveal": "Inside the chrysalis, a caterpillar breaks down almost completely before rebuilding."
+  },
+  {
+   "n": 5,
+   "question": "What is the largest continent?",
+   "answer": "Asia! 🌏",
+   "reveal": "Asia is home to about 6 in every 10 people on Earth."
+  },
+  {
+   "n": 6,
+   "question": "Which film features a snow queen named Elsa?",
+   "answer": "Frozen! ❄️",
+   "reveal": "Its song 'Let It Go' won the Oscar for Best Original Song.",
+   "movie": true
+  },
+  {
+   "n": 7,
+   "question": "In which country would you find the Taj Mahal?",
+   "answer": "India! 🕌",
+   "reveal": "Emperor Shah Jahan built it in memory of his wife, Mumtaz Mahal."
+  },
+  {
+   "n": 8,
+   "question": "How many legs does an insect have?",
+   "answer": "Six! 🐜",
+   "reveal": "Spiders have eight, which is why they aren't insects."
+  },
+  {
+   "n": 9,
+   "question": "Which planet has a giant storm called the Great Red Spot?",
+   "answer": "Jupiter! 🪐",
+   "reveal": "The storm is bigger than the whole Earth."
+  },
+  {
+   "n": 10,
+   "question": "Which movie features a lion cub named Simba?",
+   "answer": "The Lion King! 🦁",
+   "reveal": "'Simba' means 'lion' in Swahili.",
+   "movie": true
+  },
+  {
+   "n": 11,
+   "question": "What is the giant statue with open arms above Rio de Janeiro?",
+   "answer": "Christ the Redeemer! ⛰️",
+   "reveal": "Lightning strikes it several times a year."
+  },
+  {
+   "n": 12,
+   "question": "Which gas do plants take in from the air?",
+   "answer": "Carbon dioxide! 🌿",
+   "reveal": "In return they give out oxygen, which is lucky for us."
+  },
+  {
+   "n": 13,
+   "question": "Which country is shaped like a boot?",
+   "answer": "Italy! 👢",
+   "reveal": "The island of Sicily looks like a ball at the boot's toe."
+  },
+  {
+   "n": 14,
+   "question": "Which film features a blue genie who grants three wishes?",
+   "answer": "Aladdin! 🧞",
+   "reveal": "Disney's 1992 Aladdin was the highest-grossing film of that year.",
+   "movie": true
+  },
+  {
+   "n": 15,
+   "question": "What is the capital city of Spain?",
+   "answer": "Madrid! 🇪🇸",
+   "reveal": "It sits almost exactly in the middle of the country."
+  },
+  {
+   "n": 16,
+   "question": "What do you call a baby kangaroo?",
+   "answer": "A joey! 🦘",
+   "reveal": "A newborn joey is about the size of a jellybean."
+  },
+  {
+   "n": 17,
+   "question": "In which US city is the Golden Gate Bridge?",
+   "answer": "San Francisco! 🌉",
+   "reveal": "Its famous colour is called 'International Orange'."
+  },
+  {
+   "n": 18,
+   "question": "In which film does a little robot clean up an empty Earth?",
+   "answer": "WALL-E! 🤖",
+   "reveal": "WALL-E stands for Waste Allocation Load Lifter: Earth-Class.",
+   "movie": true
+  },
+  {
+   "n": 19,
+   "question": "What is the largest organ of the human body?",
+   "answer": "The skin! 🧴",
+   "reveal": "You shed around 30,000 to 40,000 skin cells every minute."
+  },
+  {
+   "n": 20,
+   "question": "Which country's flag is a red circle on white?",
+   "answer": "Japan! 🇯🇵",
+   "reveal": "The flag is called Hinomaru, meaning 'circle of the sun'."
+  },
+  {
+   "n": 21,
+   "question": "How many years are in a millennium?",
+   "answer": "1,000! 📅",
+   "reveal": "Strictly speaking, the new millennium began in 2001, not 2000."
+  },
+  {
+   "n": 22,
+   "question": "Which wizarding school does Harry Potter attend?",
+   "answer": "Hogwarts! 🏰",
+   "reveal": "Its motto means 'Never tickle a sleeping dragon'.",
+   "movie": true
+  },
+  {
+   "n": 23,
+   "question": "In which country would you find the ancient city of Petra?",
+   "answer": "Jordan! 🏜️",
+   "reveal": "Petra's buildings were carved straight into rose-pink sandstone cliffs."
+  },
+  {
+   "n": 24,
+   "question": "At what temperature in Fahrenheit does water freeze?",
+   "answer": "32 degrees! ❄️",
+   "reveal": "That's the same as 0 degrees Celsius."
+  },
+  {
+   "n": 25,
+   "question": "Which instrument has 88 keys?",
+   "answer": "The piano! 🎹",
+   "reveal": "That's 52 white keys and 36 black keys."
+  },
+  {
+   "n": 26,
+   "question": "How many players from each team are on a basketball court?",
+   "answer": "Five! 🏀",
+   "reveal": "Basketball was invented in 1891, using peach baskets as hoops."
+  },
+  {
+   "n": 27,
+   "question": "What is the capital city of Egypt?",
+   "answer": "Cairo! 🐫",
+   "reveal": "The Great Pyramids stand just outside the city, at Giza."
+  },
+  {
+   "n": 28,
+   "question": "Which bird can't fly but is the fastest runner on two legs?",
+   "answer": "The ostrich! 🏃",
+   "reveal": "Ostriches can sprint at around 70 km/h."
+  },
+  {
+   "n": 29,
+   "question": "In which city is the Burj Khalifa, the world's tallest building?",
+   "answer": "Dubai! 🏙️",
+   "reveal": "It stands about 828 metres tall."
+  },
+  {
+   "n": 30,
+   "question": "In The Wizard of Oz, what colour are Dorothy's magic slippers?",
+   "answer": "Ruby red! 👠",
+   "reveal": "In the original book they were silver.",
+   "movie": true
+  },
+  {
+   "n": 31,
+   "question": "How many sides does an octagon have?",
+   "answer": "Eight! 🛑",
+   "reveal": "That's why stop signs are octagons."
+  },
+  {
+   "n": 32,
+   "question": "What is the largest island in the world?",
+   "answer": "Greenland! 🧊",
+   "reveal": "Australia is bigger, but it counts as a continent."
+  },
+  {
+   "n": 33,
+   "question": "What do you call a scientist who studies rocks?",
+   "answer": "A geologist! 🪨",
+   "reveal": "'Geology' comes from the Greek for 'earth' and 'study'."
+  },
+  {
+   "n": 34,
+   "question": "Which famous bike race is held in France every July?",
+   "answer": "The Tour de France! 🚴",
+   "reveal": "The overall leader wears a yellow jersey."
+  },
+  {
+   "n": 35,
+   "question": "Which Paris museum is home to the Mona Lisa?",
+   "answer": "The Louvre! 🖼️",
+   "reveal": "The glass pyramid at its entrance opened in 1989."
+  },
+  {
+   "n": 36,
+   "question": "Which country has the most islands in the world?",
+   "answer": "Sweden! 🏝️",
+   "reveal": "Sweden has more than 260,000 islands."
+  },
+  {
+   "n": 37,
+   "question": "What is the longest river in Africa?",
+   "answer": "The Nile! 🌊",
+   "reveal": "It flows through 11 countries."
+  },
+  {
+   "n": 38,
+   "question": "In which city is the ancient Acropolis?",
+   "answer": "Athens! 🏛️",
+   "reveal": "The Parthenon on top was finished in 432 BC."
+  },
+  {
+   "n": 39,
+   "question": "Which planet spins the opposite way to most others?",
+   "answer": "Venus! 🔄",
+   "reveal": "On Venus, the Sun rises in the west."
+  },
+  {
+   "n": 40,
+   "question": "Which 2009 film is the highest-grossing film of all time?",
+   "answer": "Avatar! 🌍",
+   "reveal": "It has earned about $2.9 billion around the world.",
+   "movie": true
+  },
+  {
+   "n": 41,
+   "question": "What is the currency of Japan?",
+   "answer": "The yen! 💴",
+   "reveal": "'Yen' means 'round object' in Japanese."
+  },
+  {
+   "n": 42,
+   "question": "Which famous wall in Germany fell in 1989?",
+   "answer": "The Berlin Wall! 🧱",
+   "reveal": "Germany was reunited less than a year later, in 1990."
+  },
+  {
+   "n": 43,
+   "question": "What is the deepest ocean trench on Earth?",
+   "answer": "The Mariana Trench! 🌊",
+   "reveal": "Its deepest point is about 11 kilometres down."
+  },
+  {
+   "n": 44,
+   "question": "What is the capital city of Turkey?",
+   "answer": "Ankara! 🇹🇷",
+   "reveal": "Many people guess Istanbul, which is the biggest city."
+  },
+  {
+   "n": 45,
+   "question": "What is the tallest waterfall in the world?",
+   "answer": "Angel Falls! 💧",
+   "reveal": "It's in Venezuela and is almost 1 kilometre tall."
+  },
+  {
+   "n": 46,
+   "question": "Which element has the chemical symbol Fe?",
+   "answer": "Iron! 🔩",
+   "reveal": "Fe comes from 'ferrum', the Latin word for iron."
+  },
+  {
+   "n": 47,
+   "question": "Which city was once called New Amsterdam?",
+   "answer": "New York! 🗽",
+   "reveal": "The English renamed it in 1664."
+  },
+  {
+   "n": 48,
+   "question": "In which film does a giant shark terrorise Amity Island?",
+   "answer": "Jaws! 🦈",
+   "reveal": "The film crew nicknamed the mechanical shark 'Bruce'.",
+   "movie": true
+  },
+  {
+   "n": 49,
+   "question": "What is the largest moon in our solar system?",
+   "answer": "Ganymede! 🌙",
+   "reveal": "It's even bigger than the planet Mercury."
+  },
+  {
+   "n": 50,
+   "question": "What is the world's longest mountain range on land?",
+   "answer": "The Andes! ⛰️",
+   "reveal": "It runs about 7,000 kilometres down South America."
+  }
+ ]
+}

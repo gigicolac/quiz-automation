@@ -1,0 +1,305 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "great wall of china",
+      "answer_query": "great wall china",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "sydney harbour",
+      "answer_query": "sydney opera house",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "leaning tower",
+      "answer_query": "leaning tower of pisa",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "caterpillar",
+      "answer_query": "butterfly",
+      "match": []
+    },
+    {
+      "n": 5,
+      "question_query": "world map",
+      "answer_query": "asia map",
+      "match": []
+    },
+    {
+      "n": 6,
+      "question_query": "snow queen ice magic",
+      "answer_query": "frozen elsa",
+      "match": []
+    },
+    {
+      "n": 7,
+      "question_query": "taj mahal",
+      "answer_query": "india flag",
+      "match": []
+    },
+    {
+      "n": 8,
+      "question_query": "ant walking",
+      "answer_query": "beetle",
+      "match": []
+    },
+    {
+      "n": 9,
+      "question_query": "planet storm",
+      "answer_query": "jupiter",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "lion cub",
+      "answer_query": "lion king simba",
+      "match": []
+    },
+    {
+      "n": 11,
+      "question_query": "rio de janeiro",
+      "answer_query": "christ the redeemer",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "plant growing",
+      "answer_query": "leaves sunlight",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "boot",
+      "answer_query": "italy map",
+      "match": []
+    },
+    {
+      "n": 14,
+      "question_query": "magic lamp",
+      "answer_query": "genie lamp cartoon",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "spain flag",
+      "answer_query": "madrid",
+      "match": []
+    },
+    {
+      "n": 16,
+      "question_query": "kangaroo",
+      "answer_query": "baby kangaroo pouch",
+      "match": []
+    },
+    {
+      "n": 17,
+      "question_query": "golden gate bridge",
+      "answer_query": "san francisco",
+      "match": []
+    },
+    {
+      "n": 18,
+      "question_query": "robot cleaning",
+      "answer_query": "wall-e",
+      "match": []
+    },
+    {
+      "n": 19,
+      "question_query": "human body",
+      "answer_query": "skin",
+      "match": []
+    },
+    {
+      "n": 20,
+      "question_query": "flag waving",
+      "answer_query": "japan flag",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "calendar",
+      "answer_query": "fireworks",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "wizard castle",
+      "answer_query": "hogwarts castle",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "petra jordan",
+      "answer_query": "jordan desert",
+      "match": []
+    },
+    {
+      "n": 24,
+      "question_query": "thermometer",
+      "answer_query": "ice freezing",
+      "match": []
+    },
+    {
+      "n": 25,
+      "question_query": "piano keys",
+      "answer_query": "piano",
+      "match": []
+    },
+    {
+      "n": 26,
+      "question_query": "basketball hoop",
+      "answer_query": "basketball swish",
+      "match": []
+    },
+    {
+      "n": 27,
+      "question_query": "egypt",
+      "answer_query": "pyramids giza",
+      "match": []
+    },
+    {
+      "n": 28,
+      "question_query": "bird running",
+      "answer_query": "ostrich",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "skyscraper",
+      "answer_query": "burj khalifa",
+      "match": []
+    },
+    {
+      "n": 30,
+      "question_query": "yellow brick road",
+      "answer_query": "ruby slippers",
+      "match": []
+    },
+    {
+      "n": 31,
+      "question_query": "octagon",
+      "answer_query": "stop sign",
+      "match": []
+    },
+    {
+      "n": 32,
+      "question_query": "island aerial",
+      "answer_query": "greenland ice",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "rocks",
+      "answer_query": "geology crystals",
+      "match": []
+    },
+    {
+      "n": 34,
+      "question_query": "cycling race",
+      "answer_query": "tour de france",
+      "match": []
+    },
+    {
+      "n": 35,
+      "question_query": "museum",
+      "answer_query": "louvre pyramid",
+      "match": []
+    },
+    {
+      "n": 36,
+      "question_query": "islands",
+      "answer_query": "sweden",
+      "match": []
+    },
+    {
+      "n": 37,
+      "question_query": "river",
+      "answer_query": "nile river",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "ancient ruins",
+      "answer_query": "parthenon athens",
+      "match": []
+    },
+    {
+      "n": 39,
+      "question_query": "planet spinning",
+      "answer_query": "venus planet",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "box office money",
+      "answer_query": "pandora floating mountains",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "coins",
+      "answer_query": "japanese yen",
+      "match": []
+    },
+    {
+      "n": 42,
+      "question_query": "brick wall",
+      "answer_query": "berlin wall",
+      "match": []
+    },
+    {
+      "n": 43,
+      "question_query": "deep sea",
+      "answer_query": "deep ocean",
+      "match": []
+    },
+    {
+      "n": 44,
+      "question_query": "turkey flag",
+      "answer_query": "ankara",
+      "match": []
+    },
+    {
+      "n": 45,
+      "question_query": "waterfall",
+      "answer_query": "angel falls",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "periodic table",
+      "answer_query": "iron metal",
+      "match": []
+    },
+    {
+      "n": 47,
+      "question_query": "old ship sailing",
+      "answer_query": "new york city",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "shark fin",
+      "answer_query": "great white shark",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "moon",
+      "answer_query": "ganymede jupiter moon",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "mountains",
+      "answer_query": "andes mountains",
+      "match": []
+    }
+  ]
+}
