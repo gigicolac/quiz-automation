@@ -326,12 +326,12 @@
   "answer_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "Vk0foG0izDUXu",
-   "user": "",
-   "title": "Argentine Flag Argentina GIF",
-   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXNhMjBwdDJ0bHR0aWo1ZHQ0bG1neGVjY3RhODV5anB1M3ZvODlkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Vk0foG0izDUXu/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/Vk0foG0izDUXu/giphy.mp4",
-   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXNhMjBwdDJ0bHR0aWo1ZHQ0bG1neGVjY3RhODV5anB1M3ZvODlkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Vk0foG0izDUXu/giphy_s.gif"
+   "id": "IiZ0oRKhKgLWbf7V6D",
+   "user": "unitripstravel",
+   "title": "Trip Map GIF by Unitrips Travel",
+   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXNhMjBwdDJ0bHR0aWo1ZHQ0bG1neGVjY3RhODV5anB1M3ZvODlkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IiZ0oRKhKgLWbf7V6D/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/IiZ0oRKhKgLWbf7V6D/giphy.mp4",
+   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXNhMjBwdDJ0bHR0aWo1ZHQ0bG1neGVjY3RhODV5anB1M3ZvODlkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IiZ0oRKhKgLWbf7V6D/giphy_s.gif"
   }
  },
  {
@@ -412,6 +412,16 @@
    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NTdqZmp1aWYyNWJjdHg1MmF3ZDIzdGR3NHdvaTE2bmh2ZHI0OGlvbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oEdv3ua6sShGVy51K/giphy.mp4",
    "clean_mp4": "https://media.giphy.com/media/3oEdv3ua6sShGVy51K/giphy.mp4",
    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NTdqZmp1aWYyNWJjdHg1MmF3ZDIzdGR3NHdvaTE2bmh2ZHI0OGlvbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oEdv3ua6sShGVy51K/giphy_s.gif"
+  },
+  "answer_gif": {
+   "source": "giphy",
+   "type": "gif",
+   "id": "G3nZb3O3nUFqa30AhZ",
+   "user": "pbsdigitalstudios",
+   "title": "Human Skin GIF by PBS Digital Studios",
+   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1djJvNmRpM3pmaWZiOGRpbWI4ZTJqc3Vib21kbGx3NmJmNHV1djA4bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/G3nZb3O3nUFqa30AhZ/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/G3nZb3O3nUFqa30AhZ/giphy.mp4",
+   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1djJvNmRpM3pmaWZiOGRpbWI4ZTJqc3Vib21kbGx3NmJmNHV1djA4bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/G3nZb3O3nUFqa30AhZ/giphy_s.gif"
   }
  },
  {
@@ -725,14 +735,12 @@
  {
   "n": 34,
   "question_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "lC2XsSaXSQHJHLL31s",
-   "user": "windrichsoergel",
-   "title": "Sport Summer GIF by Windrich & S\u00f6rgel",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OGJkbjBoYXJzZjAyM3B2bnc4N243eWcwdmIwOG5pMGxzcGJ5cHJycCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lC2XsSaXSQHJHLL31s/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/lC2XsSaXSQHJHLL31s/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OGJkbjBoYXJzZjAyM3B2bnc4N243eWcwdmIwOG5pMGxzcGJ5cHJycCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lC2XsSaXSQHJHLL31s/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "xUOxeZxULyf8BTIweI",
+   "user": "aap",
+   "title": "Animation Bike GIF by aap",
+   "url": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OGJkbjBoYXJzZjAyM3B2bnc4N243eWcwdmIwOG5pMGxzcGJ5cHJycCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUOxeZxULyf8BTIweI/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
