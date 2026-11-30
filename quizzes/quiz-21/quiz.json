@@ -1,341 +1,341 @@
 {
-  "id": "quiz-21",
-  "number": 21,
-  "series": "The Simpsons",
-  "category": "TV",
-  "topic": "The Simpsons",
-  "difficulty": "medium",
-  "title": "How Well Do You REALLY Know The Simpsons? 🍩 50 Simpsons Trivia Questions | The Simpsons Quiz #21",
-  "title_b_variant": "Do You REALLY Know {series}? Most People Can't Score 40/{count} 🧠 | Quiz #{number}",
-  "description_hook": "🍩 From Evergreen Terrace to the nuclear power plant: 50 Simpsons questions that'll sort the superfans from the channel-surfers.",
-  "thumbnail_tagline": "Only REAL fans would know",
-  "tags": [
-    "simpsons quiz",
-    "the simpsons quiz",
-    "simpsons trivia",
-    "the simpsons trivia",
-    "simpsons trivia questions",
-    "how well do you know the simpsons",
-    "homer simpson",
-    "bart simpson",
-    "cartoon quiz",
-    "tv quiz",
-    "tv show quiz",
-    "fandom quiz"
-  ],
-  "tags_research": "30 Nov 2026: vidIQ has 4 credits (a search costs 5; renews 14 Dec), TubeAlfred has 0 credits and the Google/YouTube suggest endpoint is blocked from the cloud shell, so tags are the topic's standard search terms plus 'cartoon quiz' (vidIQ ~18k searches/month, researched 16 Nov for Quiz #14) and the TV series tags. TV is 1st in performance_rank (Quiz #14 Cartoons, most views). Not checked against search volume; re-check when vidIQ renews.",
-  "status": "questions_written",
-  "review": {
-    "questions": {
-      "decision": "auto-approved",
-      "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 30 Nov 2026 (weekly run). Medium, what a real fan knows; hardest Q36-50. Avoids the Simpsons questions already in Quiz #14 (Springfield, Lisa's saxophone, Ned Flanders, Santa's Little Helper). Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led; Q1 near-certain (Homer), Q2 famous with a fun reveal (Marge's blue hair, family named after the creator's family), Q3 a 'did you know?' twist (the first full episode was a Christmas special, a seasonal hook: #18 Christmas had our best CTR). Most recognisable picture at Q10 (Homer's doughnuts). One movie question (Q20, The Simpsons Movie). All pictures are cartoon clips; Q36 (Matt Groening) uses a drawing search so no real face."
-    },
-    "video_rework": {
-      "date": "2026-12-01",
-      "by": "Claude (automated progress check)",
-      "note": "Not approved. Full GIF check of Build video run 46431212880 (release quiz-21-preview-44; report otherwise fine: 4K 3840x2160, 915.1 s, 50+50 segments plus intro, rules and outro, voice -20.0 dB, music -35.5 dB, peak -0.3 dB, one 0.2 s outro timing note) found A42 shows a real woman's face (a YouTuber saying 'Excellent'), and Q05 and Q46 both used a fan-art 'Bart Simpson Error' edit with Hebrew text that doesn't match either question. Replacement picks by title (Giphy is blocked from the cloud shell): Q05 'Television Bart GIF by The Simpsons', Q46 'Episode 12 School GIF by The Simpsons', A42 'Plotting Mr Burns GIF by The Simpsons'. All other 97 slots were cartoon Simpsons/Flintstones scenes, a cat, a pony, a snowplough or objects, with no real faces. Rebuild with `gh workflow run build-video.yml --ref claude/quiz-21 -f quiz=quiz-21` once no other Build video run is in progress (quiz-20's rebuild started 1 Dec 03:42 Sydney), then do the full GIF check again."
-    }
+ "id": "quiz-21",
+ "number": 21,
+ "series": "The Simpsons",
+ "category": "TV",
+ "topic": "The Simpsons",
+ "difficulty": "medium",
+ "title": "How Well Do You REALLY Know The Simpsons? 🍩 50 Simpsons Trivia Questions | The Simpsons Quiz #21",
+ "title_b_variant": "Do You REALLY Know {series}? Most People Can't Score 40/{count} 🧠 | Quiz #{number}",
+ "description_hook": "🍩 From Evergreen Terrace to the nuclear power plant: 50 Simpsons questions that'll sort the superfans from the channel-surfers.",
+ "thumbnail_tagline": "Only REAL fans would know",
+ "tags": [
+  "simpsons quiz",
+  "the simpsons quiz",
+  "simpsons trivia",
+  "the simpsons trivia",
+  "simpsons trivia questions",
+  "how well do you know the simpsons",
+  "homer simpson",
+  "bart simpson",
+  "cartoon quiz",
+  "tv quiz",
+  "tv show quiz",
+  "fandom quiz"
+ ],
+ "tags_research": "30 Nov 2026: vidIQ has 4 credits (a search costs 5; renews 14 Dec), TubeAlfred has 0 credits and the Google/YouTube suggest endpoint is blocked from the cloud shell, so tags are the topic's standard search terms plus 'cartoon quiz' (vidIQ ~18k searches/month, researched 16 Nov for Quiz #14) and the TV series tags. TV is 1st in performance_rank (Quiz #14 Cartoons, most views). Not checked against search volume; re-check when vidIQ renews.",
+ "status": "questions_written",
+ "review": {
+  "questions": {
+   "decision": "auto-approved",
+   "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 30 Nov 2026 (weekly run). Medium, what a real fan knows; hardest Q36-50. Avoids the Simpsons questions already in Quiz #14 (Springfield, Lisa's saxophone, Ned Flanders, Santa's Little Helper). Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led; Q1 near-certain (Homer), Q2 famous with a fun reveal (Marge's blue hair, family named after the creator's family), Q3 a 'did you know?' twist (the first full episode was a Christmas special, a seasonal hook: #18 Christmas had our best CTR). Most recognisable picture at Q10 (Homer's doughnuts). One movie question (Q20, The Simpsons Movie). All pictures are cartoon clips; Q36 (Matt Groening) uses a drawing search so no real face."
   },
-  "questions": [
-    {
-      "n": 1,
-      "question": "What is the name of Bart Simpson's dad?",
-      "answer": "Homer! 👨",
-      "reveal": "Homer is named after creator Matt Groening's own father."
-    },
-    {
-      "n": 2,
-      "question": "What colour is Marge Simpson's tall hair?",
-      "answer": "Blue! 💙",
-      "reveal": "Marge, Lisa and Maggie are named after Groening's mum and sisters."
-    },
-    {
-      "n": 3,
-      "question": "The very first Simpsons episode was about which holiday?",
-      "answer": "Christmas! 🎄",
-      "reveal": "'Simpsons Roasting on an Open Fire' first aired on 17 December 1989."
-    },
-    {
-      "n": 4,
-      "question": "What is the name of the Simpsons' baby?",
-      "answer": "Maggie! 👶",
-      "reveal": "Maggie's first word was 'Daddy'."
-    },
-    {
-      "n": 5,
-      "question": "What does Bart ride in the opening credits?",
-      "answer": "A skateboard! 🛹",
-      "reveal": "Fun fact: 'Bart' is an anagram of 'brat'."
-    },
-    {
-      "n": 6,
-      "question": "Where does Homer work?",
-      "answer": "The nuclear power plant! ☢️",
-      "reveal": "He's the safety inspector, of all things."
-    },
-    {
-      "n": 7,
-      "question": "Who is Homer's grumpy, very rich boss?",
-      "answer": "Mr Burns! 💰",
-      "reveal": "He owns the Springfield Nuclear Power Plant."
-    },
-    {
-      "n": 8,
-      "question": "What colour is the Simpsons' skin?",
-      "answer": "Yellow! 💛",
-      "reveal": "Groening chose yellow so channel-surfers would stop and notice them."
-    },
-    {
-      "n": 9,
-      "question": "What is the name of Bart's best friend with glasses?",
-      "answer": "Milhouse! 👓",
-      "reveal": "His full name is Milhouse Mussolini Van Houten."
-    },
-    {
-      "n": 10,
-      "question": "What food does Homer love most?",
-      "answer": "Doughnuts! 🍩",
-      "reveal": "His classic is pink frosted with sprinkles."
-    },
-    {
-      "n": 11,
-      "question": "Who drives the Springfield Elementary school bus?",
-      "answer": "Otto! 🚌",
-      "reveal": "His full name is Otto Mann."
-    },
-    {
-      "n": 12,
-      "question": "Which clown hosts Bart's favourite TV show?",
-      "answer": "Krusty the Clown! 🤡",
-      "reveal": "Bart's bedroom is full of Krusty merchandise."
-    },
-    {
-      "n": 13,
-      "question": "Who is the principal of Springfield Elementary?",
-      "answer": "Principal Skinner! 🏫",
-      "reveal": "His first name is Seymour."
-    },
-    {
-      "n": 14,
-      "question": "What is the name of the Simpsons' cat?",
-      "answer": "Snowball II! 🐈",
-      "reveal": "The family has since had Snowballs III, IV and V."
-    },
-    {
-      "n": 15,
-      "question": "Which cartoon cat and mouse does Bart love to watch?",
-      "answer": "Itchy & Scratchy! 🐭",
-      "reveal": "They're a spoof of Tom and Jerry."
-    },
-    {
-      "n": 16,
-      "question": "What does Homer shout when something goes wrong?",
-      "answer": "D'oh! 😫",
-      "reveal": "'D'oh!' made it into the Oxford English Dictionary in 2001."
-    },
-    {
-      "n": 17,
-      "question": "What are the names of Marge's twin sisters?",
-      "answer": "Patty and Selma! 👯",
-      "reveal": "They're both big fans of the TV hero MacGyver."
-    },
-    {
-      "n": 18,
-      "question": "What is Grampa Simpson's first name?",
-      "answer": "Abraham! 👴",
-      "reveal": "He lives at the Springfield Retirement Castle."
-    },
-    {
-      "n": 19,
-      "question": "Which school bully laughs 'Ha-ha!'?",
-      "answer": "Nelson! 😆",
-      "reveal": "His full name is Nelson Muntz."
-    },
-    {
-      "n": 20,
-      "question": "In which year did The Simpsons Movie come out?",
-      "answer": "2007! 🎬",
-      "reveal": "It gave us Spider-Pig, Homer's pet pig."
-    },
-    {
-      "n": 21,
-      "question": "Who is Springfield's police chief?",
-      "answer": "Chief Wiggum! 🚓",
-      "reveal": "His son Ralph is famous for his funny one-liners."
-    },
-    {
-      "n": 22,
-      "question": "Which character's catchphrase is 'Worst. Episode. Ever.'?",
-      "answer": "Comic Book Guy! 📚",
-      "reveal": "He runs the Android's Dungeon comic shop."
-    },
-    {
-      "n": 23,
-      "question": "Which Spanish phrase does Bart say when surprised?",
-      "answer": "¡Ay, caramba! 😲",
-      "reveal": "His other famous line is 'Eat my shorts!'"
-    },
-    {
-      "n": 24,
-      "question": "What is Maggie always sucking on?",
-      "answer": "A dummy! 🍼",
-      "reveal": "In America it's called a pacifier."
-    },
-    {
-      "n": 25,
-      "question": "Who reads the news on Springfield's Channel 6?",
-      "answer": "Kent Brockman! 📺",
-      "reveal": "He's been Springfield's top newsreader since the early seasons."
-    },
-    {
-      "n": 26,
-      "question": "How many fingers do Simpsons characters have on each hand?",
-      "answer": "Four! ✋",
-      "reveal": "When God appears on the show, he has five."
-    },
-    {
-      "n": 27,
-      "question": "What kind of diet does Lisa follow?",
-      "answer": "Vegetarian! 🥦",
-      "reveal": "She became one in an episode with guest star Paul McCartney."
-    },
-    {
-      "n": 28,
-      "question": "Which villain with spiky hair keeps trying to get Bart?",
-      "answer": "Sideshow Bob! 🌴",
-      "reveal": "He was Krusty's sidekick before turning bad."
-    },
-    {
-      "n": 29,
-      "question": "What is the name of Springfield's rival town?",
-      "answer": "Shelbyville! 🏙️",
-      "reveal": "It was founded by Shelbyville Manhattan."
-    },
-    {
-      "n": 30,
-      "question": "What colour is Marge's dress?",
-      "answer": "Green! 💚",
-      "reveal": "She wears it with a red pearl necklace."
-    },
-    {
-      "n": 31,
-      "question": "Who is Mr Burns's loyal assistant?",
-      "answer": "Smithers! 🧑‍💼",
-      "reveal": "His first name is Waylon."
-    },
-    {
-      "n": 32,
-      "question": "Which TV network has aired The Simpsons since 1989?",
-      "answer": "Fox! 📺",
-      "reveal": "The family started as short clips on The Tracey Ullman Show in 1987."
-    },
-    {
-      "n": 33,
-      "question": "What is Homer's middle initial?",
-      "answer": "J! 🔤",
-      "reveal": "It's a nod to the cartoon moose Bullwinkle J. Moose."
-    },
-    {
-      "n": 34,
-      "question": "What is the name of Bart's teacher?",
-      "answer": "Mrs Krabappel! 🍎",
-      "reveal": "Her first name is Edna."
-    },
-    {
-      "n": 35,
-      "question": "On which street do the Simpsons live?",
-      "answer": "Evergreen Terrace! 🏠",
-      "reveal": "Their house number is 742."
-    },
-    {
-      "n": 36,
-      "question": "Who created The Simpsons?",
-      "answer": "Matt Groening! ✏️",
-      "reveal": "He sketched the family in minutes while waiting outside a producer's office."
-    },
-    {
-      "n": 37,
-      "question": "What is the name of Homer's long-lost half-brother?",
-      "answer": "Herb Powell! 🚗",
-      "reveal": "Homer designed a disastrous car for him called 'The Homer'."
-    },
-    {
-      "n": 38,
-      "question": "What is Ned Flanders' shop for left-handed people called?",
-      "answer": "The Leftorium! ✋",
-      "reveal": "It's in the Springfield Mall."
-    },
-    {
-      "n": 39,
-      "question": "Which Springfield scientist makes funny 'glavin!' noises?",
-      "answer": "Professor Frink! 🧪",
-      "reveal": "He's a brilliant inventor whose gadgets often go wrong."
-    },
-    {
-      "n": 40,
-      "question": "In which episode does the family visit Australia?",
-      "answer": "Bart vs. Australia! 🦘",
-      "reveal": "Bart's punishment there is a 'booting' with a giant boot."
-    },
-    {
-      "n": 41,
-      "question": "What are the Simpsons' Halloween episodes called?",
-      "answer": "Treehouse of Horror! 🎃",
-      "reveal": "They're not part of the show's regular story."
-    },
-    {
-      "n": 42,
-      "question": "What is Mr Burns's first name?",
-      "answer": "Charles! 🧓",
-      "reveal": "He's famous for saying 'Excellent' while tapping his fingers."
-    },
-    {
-      "n": 43,
-      "question": "What is Springfield's bowling alley called?",
-      "answer": "Barney's Bowlarama! 🎳",
-      "reveal": "Homer once gave Marge a bowling ball with his own name on it."
-    },
-    {
-      "n": 44,
-      "question": "What was Marge's surname before she married Homer?",
-      "answer": "Bouvier! 💍",
-      "reveal": "Her sisters Patty and Selma are Bouviers too."
-    },
-    {
-      "n": 45,
-      "question": "What is the joke at the end of the opening credits called?",
-      "answer": "The couch gag! 🛋️",
-      "reveal": "It changes in almost every episode."
-    },
-    {
-      "n": 46,
-      "question": "What is Bart's middle name?",
-      "answer": "JoJo! 🔤",
-      "reveal": "His full name is Bartholomew JoJo Simpson."
-    },
-    {
-      "n": 47,
-      "question": "In 'Deep Space Homer', what job does Homer get?",
-      "answer": "Astronaut! 🚀",
-      "reveal": "He saves the mission by accident, with an inanimate carbon rod."
-    },
-    {
-      "n": 48,
-      "question": "What is the name of Lisa's pony?",
-      "answer": "Princess! 🐴",
-      "reveal": "Homer took a night job at the Kwik-E-Mart to pay for her."
-    },
-    {
-      "n": 49,
-      "question": "The Simpsons is America's longest-running what?",
-      "answer": "Scripted primetime show! 📺",
-      "reveal": "It has aired more than 750 episodes."
-    },
-    {
-      "n": 50,
-      "question": "In 'Mr. Plow', what does Homer drive?",
-      "answer": "A snowplough! ❄️",
-      "reveal": "His jingle goes 'Call Mr. Plow, that's my name'."
-    }
-  ]
+  "video_rework": {
+   "date": "2026-12-01",
+   "by": "Claude (automated progress check)",
+   "note": "Not approved. Full GIF check of Build video run 46431212880 (release quiz-21-preview-44; report otherwise fine: 4K 3840x2160, 915.1 s, 50+50 segments plus intro, rules and outro, voice -20.0 dB, music -35.5 dB, peak -0.3 dB, one 0.2 s outro timing note) found A42 shows a real woman's face (a YouTuber saying 'Excellent'), and Q05 and Q46 both used a fan-art 'Bart Simpson Error' edit with Hebrew text that doesn't match either question. Replacement picks by title (Giphy is blocked from the cloud shell): Q05 'Television Bart GIF by The Simpsons', Q46 'Episode 12 School GIF by The Simpsons', A42 'Plotting Mr Burns GIF by The Simpsons'. All other 97 slots were cartoon Simpsons/Flintstones scenes, a cat, a pony, a snowplough or objects, with no real faces. Rebuild with `gh workflow run build-video.yml --ref claude/quiz-21 -f quiz=quiz-21` once no other Build video run is in progress (quiz-20's rebuild started 1 Dec 03:42 Sydney), then do the full GIF check again."
+  }
+ },
+ "questions": [
+  {
+   "n": 1,
+   "question": "What is the name of Bart Simpson's dad?",
+   "answer": "Homer! 👨",
+   "reveal": "Homer is named after creator Matt Groening's own father."
+  },
+  {
+   "n": 2,
+   "question": "What colour is Marge Simpson's tall hair?",
+   "answer": "Blue! 💙",
+   "reveal": "Marge, Lisa and Maggie are named after Groening's mum and sisters."
+  },
+  {
+   "n": 3,
+   "question": "The very first Simpsons episode was about which holiday?",
+   "answer": "Christmas! 🎄",
+   "reveal": "'Simpsons Roasting on an Open Fire' first aired on 17 December 1989."
+  },
+  {
+   "n": 4,
+   "question": "What is the name of the Simpsons' baby?",
+   "answer": "Maggie! 👶",
+   "reveal": "Maggie's first word was 'Daddy'."
+  },
+  {
+   "n": 5,
+   "question": "What does Bart ride in the opening credits?",
+   "answer": "A skateboard! 🛹",
+   "reveal": "Fun fact: 'Bart' is an anagram of 'brat'."
+  },
+  {
+   "n": 6,
+   "question": "Where does Homer work?",
+   "answer": "The nuclear power plant! ☢️",
+   "reveal": "He's the safety inspector, of all things."
+  },
+  {
+   "n": 7,
+   "question": "Who is Homer's grumpy, very rich boss?",
+   "answer": "Mr Burns! 💰",
+   "reveal": "He owns the Springfield Nuclear Power Plant."
+  },
+  {
+   "n": 8,
+   "question": "What colour is the Simpsons' skin?",
+   "answer": "Yellow! 💛",
+   "reveal": "Groening chose yellow so channel-surfers would stop and notice them."
+  },
+  {
+   "n": 9,
+   "question": "What is the name of Bart's best friend with glasses?",
+   "answer": "Milhouse! 👓",
+   "reveal": "His full name is Milhouse Mussolini Van Houten."
+  },
+  {
+   "n": 10,
+   "question": "What food does Homer love most?",
+   "answer": "Doughnuts! 🍩",
+   "reveal": "His classic is pink frosted with sprinkles."
+  },
+  {
+   "n": 11,
+   "question": "Who drives the Springfield Elementary school bus?",
+   "answer": "Otto! 🚌",
+   "reveal": "His full name is Otto Mann."
+  },
+  {
+   "n": 12,
+   "question": "Which clown hosts Bart's favourite TV show?",
+   "answer": "Krusty the Clown! 🤡",
+   "reveal": "Bart's bedroom is full of Krusty merchandise."
+  },
+  {
+   "n": 13,
+   "question": "Who is the principal of Springfield Elementary?",
+   "answer": "Principal Skinner! 🏫",
+   "reveal": "His first name is Seymour."
+  },
+  {
+   "n": 14,
+   "question": "What is the name of the Simpsons' cat?",
+   "answer": "Snowball II! 🐈",
+   "reveal": "The family has since had Snowballs III, IV and V."
+  },
+  {
+   "n": 15,
+   "question": "Which cartoon cat and mouse does Bart love to watch?",
+   "answer": "Itchy & Scratchy! 🐭",
+   "reveal": "They're a spoof of Tom and Jerry."
+  },
+  {
+   "n": 16,
+   "question": "What does Homer shout when something goes wrong?",
+   "answer": "D'oh! 😫",
+   "reveal": "'D'oh!' made it into the Oxford English Dictionary in 2001."
+  },
+  {
+   "n": 17,
+   "question": "What are the names of Marge's twin sisters?",
+   "answer": "Patty and Selma! 👯",
+   "reveal": "They're both big fans of the TV hero MacGyver."
+  },
+  {
+   "n": 18,
+   "question": "What is Grampa Simpson's first name?",
+   "answer": "Abraham! 👴",
+   "reveal": "He lives at the Springfield Retirement Castle."
+  },
+  {
+   "n": 19,
+   "question": "Which school bully laughs 'Ha-ha!'?",
+   "answer": "Nelson! 😆",
+   "reveal": "His full name is Nelson Muntz."
+  },
+  {
+   "n": 20,
+   "question": "In which year did The Simpsons Movie come out?",
+   "answer": "2007! 🎬",
+   "reveal": "It gave us Spider-Pig, Homer's pet pig."
+  },
+  {
+   "n": 21,
+   "question": "Who is Springfield's police chief?",
+   "answer": "Chief Wiggum! 🚓",
+   "reveal": "His son Ralph is famous for his funny one-liners."
+  },
+  {
+   "n": 22,
+   "question": "Which character's catchphrase is 'Worst. Episode. Ever.'?",
+   "answer": "Comic Book Guy! 📚",
+   "reveal": "He runs the Android's Dungeon comic shop."
+  },
+  {
+   "n": 23,
+   "question": "Which Spanish phrase does Bart say when surprised?",
+   "answer": "¡Ay, caramba! 😲",
+   "reveal": "His other famous line is 'Eat my shorts!'"
+  },
+  {
+   "n": 24,
+   "question": "What is Maggie always sucking on?",
+   "answer": "A dummy! 🍼",
+   "reveal": "In America it's called a pacifier."
+  },
+  {
+   "n": 25,
+   "question": "Who reads the news on Springfield's Channel 6?",
+   "answer": "Kent Brockman! 📺",
+   "reveal": "He's been Springfield's top newsreader since the early seasons."
+  },
+  {
+   "n": 26,
+   "question": "How many fingers do Simpsons characters have on each hand?",
+   "answer": "Four! ✋",
+   "reveal": "When God appears on the show, he has five."
+  },
+  {
+   "n": 27,
+   "question": "What kind of diet does Lisa follow?",
+   "answer": "Vegetarian! 🥦",
+   "reveal": "She became one in an episode with guest star Paul McCartney."
+  },
+  {
+   "n": 28,
+   "question": "Which villain with spiky hair keeps trying to get Bart?",
+   "answer": "Sideshow Bob! 🌴",
+   "reveal": "He was Krusty's sidekick before turning bad."
+  },
+  {
+   "n": 29,
+   "question": "What is the name of Springfield's rival town?",
+   "answer": "Shelbyville! 🏙️",
+   "reveal": "It was founded by Shelbyville Manhattan."
+  },
+  {
+   "n": 30,
+   "question": "What colour is Marge's dress?",
+   "answer": "Green! 💚",
+   "reveal": "She wears it with a red pearl necklace."
+  },
+  {
+   "n": 31,
+   "question": "Who is Mr Burns's loyal assistant?",
+   "answer": "Smithers! 🧑‍💼",
+   "reveal": "His first name is Waylon."
+  },
+  {
+   "n": 32,
+   "question": "Which TV network has aired The Simpsons since 1989?",
+   "answer": "Fox! 📺",
+   "reveal": "The family started as short clips on The Tracey Ullman Show in 1987."
+  },
+  {
+   "n": 33,
+   "question": "What is Homer's middle initial?",
+   "answer": "J! 🔤",
+   "reveal": "It's a nod to the cartoon moose Bullwinkle J. Moose."
+  },
+  {
+   "n": 34,
+   "question": "What is the name of Bart's teacher?",
+   "answer": "Mrs Krabappel! 🍎",
+   "reveal": "Her first name is Edna."
+  },
+  {
+   "n": 35,
+   "question": "On which street do the Simpsons live?",
+   "answer": "Evergreen Terrace! 🏠",
+   "reveal": "Their house number is 742."
+  },
+  {
+   "n": 36,
+   "question": "Who created The Simpsons?",
+   "answer": "Matt Groening! ✏️",
+   "reveal": "He sketched the family in minutes while waiting outside a producer's office."
+  },
+  {
+   "n": 37,
+   "question": "What is the name of Homer's long-lost half-brother?",
+   "answer": "Herb Powell! 🚗",
+   "reveal": "Homer designed a disastrous car for him called 'The Homer'."
+  },
+  {
+   "n": 38,
+   "question": "What is Ned Flanders' shop for left-handed people called?",
+   "answer": "The Leftorium! ✋",
+   "reveal": "It's in the Springfield Mall."
+  },
+  {
+   "n": 39,
+   "question": "Which Springfield scientist makes funny 'glavin!' noises?",
+   "answer": "Professor Frink! 🧪",
+   "reveal": "He's a brilliant inventor whose gadgets often go wrong."
+  },
+  {
+   "n": 40,
+   "question": "In which episode does the family visit Australia?",
+   "answer": "Bart vs. Australia! 🦘",
+   "reveal": "Bart's punishment there is a 'booting' with a giant boot."
+  },
+  {
+   "n": 41,
+   "question": "What are the Simpsons' Halloween episodes called?",
+   "answer": "Treehouse of Horror! 🎃",
+   "reveal": "They're not part of the show's regular story."
+  },
+  {
+   "n": 42,
+   "question": "What is Mr Burns's first name?",
+   "answer": "Charles! 🧓",
+   "reveal": "He's famous for saying 'Excellent' while tapping his fingers."
+  },
+  {
+   "n": 43,
+   "question": "What is Springfield's bowling alley called?",
+   "answer": "Barney's Bowlarama! 🎳",
+   "reveal": "Homer once gave Marge a bowling ball with his own name on it."
+  },
+  {
+   "n": 44,
+   "question": "What was Marge's surname before she married Homer?",
+   "answer": "Bouvier! 💍",
+   "reveal": "Her sisters Patty and Selma are Bouviers too."
+  },
+  {
+   "n": 45,
+   "question": "What is the joke at the end of the opening credits called?",
+   "answer": "The couch gag! 🛋️",
+   "reveal": "It changes in almost every episode."
+  },
+  {
+   "n": 46,
+   "question": "What is Bart's middle name?",
+   "answer": "JoJo! 🔤",
+   "reveal": "His full name is Bartholomew JoJo Simpson."
+  },
+  {
+   "n": 47,
+   "question": "In 'Deep Space Homer', what job does Homer get?",
+   "answer": "Astronaut! 🚀",
+   "reveal": "He saves the mission by accident, with an inanimate carbon rod."
+  },
+  {
+   "n": 48,
+   "question": "What is the name of Lisa's pony?",
+   "answer": "Princess! 🐴",
+   "reveal": "Homer took a night job at the Kwik-E-Mart to pay for her."
+  },
+  {
+   "n": 49,
+   "question": "The Simpsons is America's longest-running what?",
+   "answer": "Scripted primetime show! 📺",
+   "reveal": "It has aired more than 750 episodes."
+  },
+  {
+   "n": 50,
+   "question": "In 'Mr. Plow', what does Homer drive?",
+   "answer": "A snowplough! ❄️",
+   "reveal": "His jingle goes 'Call Mr. Plow, that's my name'."
+  }
+ ]
 }
