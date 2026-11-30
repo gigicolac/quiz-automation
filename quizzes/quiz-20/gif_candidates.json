@@ -700,87 +700,87 @@
     "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1eDN6Mnc5Nmg5cG5rN3FocTM3bm9nMXRrajB4azh4MmRyaWp3aGQ3MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ufDRRUvyrZZkj9qrmJ/giphy_s.gif"
    }
   ],
-  "answer_query": "spider-man web",
+  "answer_query": "spider web",
   "answer_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "aUPfvs5MOXpxm",
+    "id": "qc5fbrb4qpupRA9r4o",
+    "user": "cbdmd",
+    "title": "Spider Web Halloween GIF by cbdMD",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qc5fbrb4qpupRA9r4o/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/qc5fbrb4qpupRA9r4o/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qc5fbrb4qpupRA9r4o/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "l4EoQG5d0rOc0w0De",
+    "user": "heyarnold",
+    "title": "Nicksplat Caught In A Spider Web GIF by Hey Arnold",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l4EoQG5d0rOc0w0De/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/l4EoQG5d0rOc0w0De/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l4EoQG5d0rOc0w0De/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "8ynkRjMNBnK5mTDi12",
+    "user": "magdalynnhill",
+    "title": "Spider Web Halloween GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8ynkRjMNBnK5mTDi12/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/8ynkRjMNBnK5mTDi12/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8ynkRjMNBnK5mTDi12/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "l0IsIyniXqvKPdKuY",
+    "user": "giphycam",
+    "title": "Spider Web Halloween GIF by GIPHY CAM",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0IsIyniXqvKPdKuY/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/l0IsIyniXqvKPdKuY/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0IsIyniXqvKPdKuY/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "l4pT8p6AkNEorZvSE",
+    "user": "scoobydoo",
+    "title": "Spider Web Halloween GIF by Scooby-Doo",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l4pT8p6AkNEorZvSE/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/l4pT8p6AkNEorZvSE/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l4pT8p6AkNEorZvSE/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "pEaLWIbW4HUNBVJ7rl",
+    "user": "dojacat",
+    "title": "Say So Spider Web GIF by Doja Cat",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pEaLWIbW4HUNBVJ7rl/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/pEaLWIbW4HUNBVJ7rl/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pEaLWIbW4HUNBVJ7rl/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "ih8qJNQSiuPCg",
     "user": "",
-    "title": "Spider Man GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aUPfvs5MOXpxm/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/aUPfvs5MOXpxm/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aUPfvs5MOXpxm/giphy_s.gif"
+    "title": "Spider Web Job GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ih8qJNQSiuPCg/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/ih8qJNQSiuPCg/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ih8qJNQSiuPCg/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "Fqda4Eufhvbxu",
-    "user": "",
-    "title": "Spider Man Vintage GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Fqda4Eufhvbxu/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/Fqda4Eufhvbxu/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Fqda4Eufhvbxu/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "y84a7LsHaa0soTn0je",
-    "user": "evelyncrf5",
-    "title": "Spider-Man GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/y84a7LsHaa0soTn0je/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/y84a7LsHaa0soTn0je/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/y84a7LsHaa0soTn0je/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "luzMXn798OBrAEig6i",
-    "user": "kinneya",
-    "title": "Spider-Man Marvel GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/luzMXn798OBrAEig6i/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/luzMXn798OBrAEig6i/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/luzMXn798OBrAEig6i/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "l46Cnk4ZRTlfeI32o",
-    "user": "boomunderground",
-    "title": "Waving Spider-Man GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l46Cnk4ZRTlfeI32o/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/l46Cnk4ZRTlfeI32o/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l46Cnk4ZRTlfeI32o/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "wuU9Hvp5wF7xe",
-    "user": "",
-    "title": "Spider Man Spiderman Swinging GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wuU9Hvp5wF7xe/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/wuU9Hvp5wF7xe/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wuU9Hvp5wF7xe/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "786qVQHXMJhnO",
-    "user": "",
-    "title": "Spider Man Marvel GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/786qVQHXMJhnO/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/786qVQHXMJhnO/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/786qVQHXMJhnO/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "xUySTHvHN42pptXRcI",
-    "user": "",
-    "title": "Spider Man GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUySTHvHN42pptXRcI/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/xUySTHvHN42pptXRcI/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmk0NnQ5aTZzYmhhMzZvYnY2NTl0Z2hpY202YjVzdGxzNTJpOGdpcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUySTHvHN42pptXRcI/giphy_s.gif"
+    "id": "BTHZkGUDKvbtDkvV97",
+    "user": "lechatn0ir",
+    "title": "Spider Web Loop GIF",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/BTHZkGUDKvbtDkvV97/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/BTHZkGUDKvbtDkvV97/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nmgzd2QwNHU4ZjcyaDk2am5hN25jNDBlZW83cmN1bzBqYWF3ajd1bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/BTHZkGUDKvbtDkvV97/giphy_s.gif"
    }
   ]
  },
@@ -955,57 +955,37 @@
  },
  {
   "n": 7,
-  "question_query": "iron man suit up",
+  "question_query": "iron man lego",
   "question_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "xUPGcJDLqdgyf3wUOQ",
-    "user": "hboindia",
-    "title": "Iron Man Suit Up GIF by HBO India",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUPGcJDLqdgyf3wUOQ/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/xUPGcJDLqdgyf3wUOQ/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUPGcJDLqdgyf3wUOQ/giphy_s.gif"
+    "id": "PwTAziKVi66FduE6Mk",
+    "user": "kinneya",
+    "title": "Iron Man Dancing GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PwTAziKVi66FduE6Mk/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/PwTAziKVi66FduE6Mk/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PwTAziKVi66FduE6Mk/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "euaSarWpRXDkM1Gozd",
-    "user": "atitalents",
-    "title": "Iron Man Suit Up GIF by iTGiphys",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/euaSarWpRXDkM1Gozd/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/euaSarWpRXDkM1Gozd/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/euaSarWpRXDkM1Gozd/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "VFB3cJJne7b5m",
+    "id": "iKVHupDYbFi6s",
     "user": "",
-    "title": "Iron Man Robot Suit GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VFB3cJJne7b5m/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/VFB3cJJne7b5m/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VFB3cJJne7b5m/giphy_s.gif"
+    "title": "Iron Man Cartoons Comics GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iKVHupDYbFi6s/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/iKVHupDYbFi6s/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iKVHupDYbFi6s/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "UJ5I7921pAOEU",
+    "id": "lySzu7q4P49u8",
     "user": "",
-    "title": "Iron Man Tony Stark Suit Up GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UJ5I7921pAOEU/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/UJ5I7921pAOEU/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UJ5I7921pAOEU/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "VjT6Xa56ib1Qs",
-    "user": "",
-    "title": "Man Suit GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VjT6Xa56ib1Qs/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/VjT6Xa56ib1Qs/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VjT6Xa56ib1Qs/giphy_s.gif"
+    "title": "Iron Man Landing GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lySzu7q4P49u8/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/lySzu7q4P49u8/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lySzu7q4P49u8/giphy_s.gif"
    },
    {
     "source": "giphy",
@@ -1013,29 +993,49 @@
     "id": "lXo8uSnIkaB9e",
     "user": "",
     "title": "Iron Man Marvel GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy.mp4",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy.mp4",
     "clean_mp4": "https://media.giphy.com/media/lXo8uSnIkaB9e/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy_s.gif"
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "MUlmRFnTQxwJ2",
-    "user": "",
-    "title": "Iron Man Film GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MUlmRFnTQxwJ2/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/MUlmRFnTQxwJ2/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MUlmRFnTQxwJ2/giphy_s.gif"
+    "id": "3ohryA5Rmjt9aQBhWo",
+    "user": "hboindia",
+    "title": "Iron Man GIF by HBO India",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohryA5Rmjt9aQBhWo/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/3ohryA5Rmjt9aQBhWo/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohryA5Rmjt9aQBhWo/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "RQMkfKODe8Okw",
+    "id": "MulsHQoVJVtQc",
     "user": "",
-    "title": "Iron Man Eye Roll GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RQMkfKODe8Okw/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/RQMkfKODe8Okw/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ynp1anVocGs1MWhmazBjanVweDYzZHM0eWQyNWFqOGN5aGs4Y3p3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RQMkfKODe8Okw/giphy_s.gif"
+    "title": "Iron Man Avengers GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MulsHQoVJVtQc/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/MulsHQoVJVtQc/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MulsHQoVJVtQc/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "lZuWpzyGoEuqCRg3lZ",
+    "user": "soueunavida",
+    "title": "Iron Man Avengers GIF by Sou Eu Na Vida",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lZuWpzyGoEuqCRg3lZ/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/lZuWpzyGoEuqCRg3lZ/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lZuWpzyGoEuqCRg3lZ/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "c0NwRD0Vi5Cta",
+    "user": "",
+    "title": "Iron Man Aim GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/c0NwRD0Vi5Cta/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/c0NwRD0Vi5Cta/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/c0NwRD0Vi5Cta/giphy_s.gif"
    }
   ],
   "answer_query": "iron man flying",
@@ -1631,47 +1631,47 @@
  },
  {
   "n": 11,
-  "question_query": "guardians of the galaxy",
+  "question_query": "rocket raccoon",
   "question_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "rne3oSd7DsBDa",
+    "id": "WSC0dW3uLXbMs",
     "user": "",
-    "title": "Guardians Of The Galaxy Marvel GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rne3oSd7DsBDa/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/rne3oSd7DsBDa/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rne3oSd7DsBDa/giphy_s.gif"
+    "title": "Rocket Raccoon Baby GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WSC0dW3uLXbMs/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/WSC0dW3uLXbMs/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WSC0dW3uLXbMs/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "qVg7IjoDC4oiW5Esf4",
-    "user": "vusalazizov",
-    "title": "Guardians Of The Galaxy Marvel GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qVg7IjoDC4oiW5Esf4/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/qVg7IjoDC4oiW5Esf4/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qVg7IjoDC4oiW5Esf4/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "4Pl1ufzO0BVu",
+    "id": "u8rS2ci3xJGU",
     "user": "",
-    "title": "Guardians Of The Galaxy Marvel GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4Pl1ufzO0BVu/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/4Pl1ufzO0BVu/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4Pl1ufzO0BVu/giphy_s.gif"
+    "title": "Rocket Raccoon Wink GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/u8rS2ci3xJGU/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/u8rS2ci3xJGU/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/u8rS2ci3xJGU/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "bGs4B7rTE2PWn8f3Mb",
-    "user": "marvelstudios",
-    "title": "Guardians Of The Galaxy GIF by Marvel Studios",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bGs4B7rTE2PWn8f3Mb/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/bGs4B7rTE2PWn8f3Mb/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bGs4B7rTE2PWn8f3Mb/giphy_s.gif"
+    "id": "qcUJtUh4gmQpi",
+    "user": "agentm",
+    "title": "Growling Rocket Raccoon GIF by Agent M Loves Gifs",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qcUJtUh4gmQpi/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/qcUJtUh4gmQpi/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qcUJtUh4gmQpi/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "C8BMJqUVCiwsq0M2m3",
+    "user": "",
+    "title": "Rocket Raccoon Marvel GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C8BMJqUVCiwsq0M2m3/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/C8BMJqUVCiwsq0M2m3/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C8BMJqUVCiwsq0M2m3/giphy_s.gif"
    },
    {
     "source": "giphy",
@@ -1679,39 +1679,39 @@
     "id": "3oKIPzVXlzxhAWamNW",
     "user": "marvel",
     "title": "Guardians Of The Galaxy Rocket GIF by Marvel",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oKIPzVXlzxhAWamNW/giphy.mp4",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oKIPzVXlzxhAWamNW/giphy.mp4",
     "clean_mp4": "https://media.giphy.com/media/3oKIPzVXlzxhAWamNW/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oKIPzVXlzxhAWamNW/giphy_s.gif"
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oKIPzVXlzxhAWamNW/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "xUySTHUHnt3o0Nk1t6",
+    "id": "Lv2VM2eWeEkbC",
     "user": "",
-    "title": "Guardians Of The Galaxy Lol GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUySTHUHnt3o0Nk1t6/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/xUySTHUHnt3o0Nk1t6/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUySTHUHnt3o0Nk1t6/giphy_s.gif"
+    "title": "Rocket Galaxy GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Lv2VM2eWeEkbC/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/Lv2VM2eWeEkbC/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Lv2VM2eWeEkbC/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "3og0IHGlpFpHxLotlC",
+    "id": "IjOyliAeSe5NG4Kwdq",
+    "user": "respectivecollective",
+    "title": "Guardians Of The Galaxy Rocket GIF by Respective",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IjOyliAeSe5NG4Kwdq/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/IjOyliAeSe5NG4Kwdq/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IjOyliAeSe5NG4Kwdq/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "Kme2ynXBHkfA5rqdT3",
     "user": "marvelstudios",
-    "title": "Guardians Of The Galaxy 2 GIF by Marvel Studios",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3og0IHGlpFpHxLotlC/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/3og0IHGlpFpHxLotlC/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3og0IHGlpFpHxLotlC/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "WjppJiCmGSgpKlY4M9",
-    "user": "eidosmontreal",
-    "title": "Happy Guardians Of The Galaxy GIF by Eidos-Montr\u00e9al",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WjppJiCmGSgpKlY4M9/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/WjppJiCmGSgpKlY4M9/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzB6NDBoczcwc2FrbHZ5Ym5nOG9icHc0ejhqa2pxbGh4cGdkZml5cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WjppJiCmGSgpKlY4M9/giphy_s.gif"
+    "title": "Guardians Of The Galaxy Rocket GIF by Marvel Studios",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Kme2ynXBHkfA5rqdT3/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/Kme2ynXBHkfA5rqdT3/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmYxcmNsOWZhbTR0NWhzNDhlN3FrNHNqb25hcWg3amFsMnR6dHgzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Kme2ynXBHkfA5rqdT3/giphy_s.gif"
    }
   ],
   "answer_query": "star-lord walkman",
@@ -1730,87 +1730,87 @@
  },
  {
   "n": 12,
-  "question_query": "doctor strange magic",
+  "question_query": "magic portal sparks",
   "question_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "3orif7N2qBUUJ2hUK4",
-    "user": "",
-    "title": "doctor strange marvel GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3orif7N2qBUUJ2hUK4/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/3orif7N2qBUUJ2hUK4/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3orif7N2qBUUJ2hUK4/giphy_s.gif"
+    "id": "witSVUwMk0mDVk9XMy",
+    "user": "sami-ava",
+    "title": "In The Zone Energy GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/witSVUwMk0mDVk9XMy/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/witSVUwMk0mDVk9XMy/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/witSVUwMk0mDVk9XMy/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "ZWh630dmy6gfxQIwGm",
-    "user": "tophermcgee3",
-    "title": "Doctor Strange Avengers GIF by slicedbread",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZWh630dmy6gfxQIwGm/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/ZWh630dmy6gfxQIwGm/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZWh630dmy6gfxQIwGm/giphy_s.gif"
+    "id": "ZAd4aP1972g0yqnlN9",
+    "user": "xbox",
+    "title": "Create Video Game GIF by XBOX",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZAd4aP1972g0yqnlN9/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/ZAd4aP1972g0yqnlN9/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZAd4aP1972g0yqnlN9/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "WPtzThAErhBG5oXLeS",
-    "user": "",
-    "title": "Doctor Strange GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WPtzThAErhBG5oXLeS/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/WPtzThAErhBG5oXLeS/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WPtzThAErhBG5oXLeS/giphy_s.gif"
+    "id": "oSvJE09j3Nc7Cy9o7z",
+    "user": "universalpictures",
+    "title": "Illumination Entertainment Animation GIF by Universal Pictures",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oSvJE09j3Nc7Cy9o7z/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/oSvJE09j3Nc7Cy9o7z/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oSvJE09j3Nc7Cy9o7z/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "69ErTtW65BCUaZlrut",
-    "user": "",
-    "title": "Doctor Strange Marvel GIF by MOODMAN",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/69ErTtW65BCUaZlrut/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/69ErTtW65BCUaZlrut/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/69ErTtW65BCUaZlrut/giphy_s.gif"
+    "id": "xUNd9EMaEQf5uWhy5G",
+    "user": "nickrewind",
+    "title": "Journey Of Allen Strange Nicksplat GIF by NickRewind",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUNd9EMaEQf5uWhy5G/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/xUNd9EMaEQf5uWhy5G/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUNd9EMaEQf5uWhy5G/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "YXo9n6i5MMyI6wJfpP",
-    "user": "marvelstudios",
-    "title": "Doctor Strange GIF by Marvel Studios",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YXo9n6i5MMyI6wJfpP/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/YXo9n6i5MMyI6wJfpP/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YXo9n6i5MMyI6wJfpP/giphy_s.gif"
+    "id": "Nhs5nfsXsy7sLxyFJW",
+    "user": "squadbusters",
+    "title": "Summon Glowing Eyes GIF by Squad Busters",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Nhs5nfsXsy7sLxyFJW/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/Nhs5nfsXsy7sLxyFJW/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Nhs5nfsXsy7sLxyFJW/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "3o6Zt3XF7QywMoCG08",
-    "user": "themanyagency",
-    "title": "Doctor Strange GIF by The Many",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o6Zt3XF7QywMoCG08/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/3o6Zt3XF7QywMoCG08/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o6Zt3XF7QywMoCG08/giphy_s.gif"
+    "id": "UVDM38ZQK6R3dn361T",
+    "user": "devolverdigital",
+    "title": "Video Game Deaths Door GIF by Devolver Digital",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UVDM38ZQK6R3dn361T/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/UVDM38ZQK6R3dn361T/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UVDM38ZQK6R3dn361T/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "kItp7SxtBjqMkNJMrU",
-    "user": "marvelstudios",
-    "title": "Doctor Strange America Chavez GIF by Marvel Studios",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kItp7SxtBjqMkNJMrU/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/kItp7SxtBjqMkNJMrU/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kItp7SxtBjqMkNJMrU/giphy_s.gif"
+    "id": "LPK31ZQKGXtVkwjOLL",
+    "user": "jadu_ar",
+    "title": "7-11 Fight GIF by Jadu AR",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LPK31ZQKGXtVkwjOLL/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/LPK31ZQKGXtVkwjOLL/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LPK31ZQKGXtVkwjOLL/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "d29QbvMk2vSOOKu9oR",
-    "user": "tide",
-    "title": "You Got This Doctor Strange GIF by Tide",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d29QbvMk2vSOOKu9oR/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/d29QbvMk2vSOOKu9oR/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d29QbvMk2vSOOKu9oR/giphy_s.gif"
+    "id": "xCaCgK535QBPOxgmjS",
+    "user": "youmotioncom",
+    "title": "Animation Glowing GIF by youmotion",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xCaCgK535QBPOxgmjS/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/xCaCgK535QBPOxgmjS/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xCaCgK535QBPOxgmjS/giphy_s.gif"
    }
   ],
   "answer_query": "magic amulet glow",
@@ -2068,37 +2068,27 @@
  },
  {
   "n": 14,
-  "question_query": "iron man hologram",
+  "question_query": "hologram interface",
   "question_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "SLBr5yLzocSYw",
+    "id": "C1TzuM92TrRYc",
     "user": "",
-    "title": "Iron Man Hologram GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/SLBr5yLzocSYw/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/SLBr5yLzocSYw/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/SLBr5yLzocSYw/giphy_s.gif"
+    "title": "Hologram Holographic Display GIF by Mic",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C1TzuM92TrRYc/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/C1TzuM92TrRYc/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C1TzuM92TrRYc/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "NDzVwpclOqiprMcfLZ",
-    "user": "wectiee",
-    "title": "Iron Man Stare GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NDzVwpclOqiprMcfLZ/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/NDzVwpclOqiprMcfLZ/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NDzVwpclOqiprMcfLZ/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "hHxTQkcjmHUTC",
-    "user": "",
-    "title": "Iron Man Maestro GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hHxTQkcjmHUTC/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/hHxTQkcjmHUTC/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hHxTQkcjmHUTC/giphy_s.gif"
+    "id": "AebBOLN881D26g9qhi",
+    "user": "indierocktopus",
+    "title": "User Interface Crystal GIF by IndieRocktopus",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AebBOLN881D26g9qhi/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/AebBOLN881D26g9qhi/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AebBOLN881D26g9qhi/giphy_s.gif"
    },
    {
     "source": "giphy",
@@ -2106,49 +2096,59 @@
     "id": "Bg0mdxmTVzjWZHtGat",
     "user": "blahpla",
     "title": "Iron Man Marvel GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Bg0mdxmTVzjWZHtGat/giphy.mp4",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Bg0mdxmTVzjWZHtGat/giphy.mp4",
     "clean_mp4": "https://media.giphy.com/media/Bg0mdxmTVzjWZHtGat/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Bg0mdxmTVzjWZHtGat/giphy_s.gif"
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Bg0mdxmTVzjWZHtGat/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "JEwkWtaS0g4gf4Mki2",
-    "user": "frommemetoyou",
-    "title": "Iron Man Jarvis GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JEwkWtaS0g4gf4Mki2/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/JEwkWtaS0g4gf4Mki2/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JEwkWtaS0g4gf4Mki2/giphy_s.gif"
+    "id": "QxYPUcKDfOdFu4u2i3",
+    "user": "indierocktopus",
+    "title": "Loop 3D GIF by IndieRocktopus",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QxYPUcKDfOdFu4u2i3/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/QxYPUcKDfOdFu4u2i3/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QxYPUcKDfOdFu4u2i3/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "lXo8uSnIkaB9e",
-    "user": "",
-    "title": "Iron Man Marvel GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/lXo8uSnIkaB9e/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy_s.gif"
+    "id": "U5OgQSxhzjR1t4McGc",
+    "user": "mocion",
+    "title": "Sci-Fi Loop GIF by CLUSTER 4000",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/U5OgQSxhzjR1t4McGc/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/U5OgQSxhzjR1t4McGc/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/U5OgQSxhzjR1t4McGc/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "MUlmRFnTQxwJ2",
-    "user": "",
-    "title": "Iron Man Film GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MUlmRFnTQxwJ2/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/MUlmRFnTQxwJ2/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MUlmRFnTQxwJ2/giphy_s.gif"
+    "id": "kg01Ny6EWB0uESxmyB",
+    "user": "indierocktopus",
+    "title": "Loop Glow GIF by IndieRocktopus",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kg01Ny6EWB0uESxmyB/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/kg01Ny6EWB0uESxmyB/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kg01Ny6EWB0uESxmyB/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "lySzu7q4P49u8",
-    "user": "",
-    "title": "Iron Man Landing GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lySzu7q4P49u8/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/lySzu7q4P49u8/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWh5dDRob3RyejJmN3pnMGZheWlpZDFlNXEwMnJqNWR4bGY0Ynh1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lySzu7q4P49u8/giphy_s.gif"
+    "id": "wR8srJu54JVxv2PlfF",
+    "user": "indierocktopus",
+    "title": "Neon Videogame GIF by IndieRocktopus",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wR8srJu54JVxv2PlfF/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/wR8srJu54JVxv2PlfF/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wR8srJu54JVxv2PlfF/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "wTn8ZvlIyRZmAorgyn",
+    "user": "indierocktopus",
+    "title": "Loop Ui GIF by IndieRocktopus",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wTn8ZvlIyRZmAorgyn/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/wTn8ZvlIyRZmAorgyn/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3U3OHJpZHQ3dWM0ajk1bnExM2M1bnVydzY2eWtscWY5dzAxbTNjcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wTn8ZvlIyRZmAorgyn/giphy_s.gif"
    }
   ],
   "answer_query": "jarvis interface",
@@ -2575,37 +2575,47 @@
  },
  {
   "n": 17,
-  "question_query": "bow and arrow",
+  "question_query": "bow and arrow cartoon",
   "question_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "yMGev5qpDZXb2",
+    "id": "12HYc9bjvktHHO",
     "user": "",
-    "title": "Angry Bow And Arrow GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yMGev5qpDZXb2/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/yMGev5qpDZXb2/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yMGev5qpDZXb2/giphy_s.gif"
+    "title": "Bow And Arrow GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/12HYc9bjvktHHO/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/12HYc9bjvktHHO/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/12HYc9bjvktHHO/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "QNaFiCOM7an65lCnc7",
-    "user": "catchindeers",
-    "title": "Bow And Arrow Shot GIF by CATCHIN' DEERS",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QNaFiCOM7an65lCnc7/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/QNaFiCOM7an65lCnc7/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QNaFiCOM7an65lCnc7/giphy_s.gif"
+    "id": "qbZfqwgQuwamx3IYri",
+    "user": "wizardsdnd",
+    "title": "Bow And Arrow Dnd GIF by Dungeons & Dragons",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qbZfqwgQuwamx3IYri/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/qbZfqwgQuwamx3IYri/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qbZfqwgQuwamx3IYri/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "j24d1aNAKkUgvckTGr",
-    "user": "ict_mrp",
-    "title": "Bow And Arrow Pow GIF by @ICT_MrP",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/j24d1aNAKkUgvckTGr/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/j24d1aNAKkUgvckTGr/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/j24d1aNAKkUgvckTGr/giphy_s.gif"
+    "id": "l0MYyYNs4fcdRBKGk",
+    "user": "mattgilligan",
+    "title": "Arrow Bow GIF by Matt Gilligan",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0MYyYNs4fcdRBKGk/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/l0MYyYNs4fcdRBKGk/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0MYyYNs4fcdRBKGk/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "aXDGGewGXcISThXgNB",
+    "user": "g3m1n1s4g4",
+    "title": "Bow And Arrow GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aXDGGewGXcISThXgNB/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/aXDGGewGXcISThXgNB/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aXDGGewGXcISThXgNB/giphy_s.gif"
    },
    {
     "source": "giphy",
@@ -2613,49 +2623,39 @@
     "id": "I9DonHZgiyQ3b1lZiK",
     "user": "barbara_pozzi",
     "title": "Bow And Arrow GIF by Barbara Pozzi",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/I9DonHZgiyQ3b1lZiK/giphy.mp4",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/I9DonHZgiyQ3b1lZiK/giphy.mp4",
     "clean_mp4": "https://media.giphy.com/media/I9DonHZgiyQ3b1lZiK/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/I9DonHZgiyQ3b1lZiK/giphy_s.gif"
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/I9DonHZgiyQ3b1lZiK/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "IrxA6EjrUy1ANs7PtD",
-    "user": "outlander",
-    "title": "Aiming Bow And Arrow GIF by Outlander",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IrxA6EjrUy1ANs7PtD/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/IrxA6EjrUy1ANs7PtD/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IrxA6EjrUy1ANs7PtD/giphy_s.gif"
+    "id": "o771nMz5i4mKxY2YeH",
+    "user": "swr-kindernetz",
+    "title": "Bow And Arrow Animation GIF by ARD Kinder und Familie",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/o771nMz5i4mKxY2YeH/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/o771nMz5i4mKxY2YeH/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/o771nMz5i4mKxY2YeH/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "12HYc9bjvktHHO",
-    "user": "",
-    "title": "Bow And Arrow GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/12HYc9bjvktHHO/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/12HYc9bjvktHHO/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/12HYc9bjvktHHO/giphy_s.gif"
+    "id": "0n6C5MUTvw948bMBnk",
+    "user": "thisismashed",
+    "title": "Bow And Arrow Hello GIF by Mashed",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/0n6C5MUTvw948bMBnk/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/0n6C5MUTvw948bMBnk/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/0n6C5MUTvw948bMBnk/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "UuCs8VGUNGNAvt7Zbv",
-    "user": "rageguy",
-    "title": "Bow And Arrow Lol GIF by Rageguy",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UuCs8VGUNGNAvt7Zbv/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/UuCs8VGUNGNAvt7Zbv/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UuCs8VGUNGNAvt7Zbv/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "95Sw1zZYOhLYGXu8dj",
-    "user": "hoosemoose",
-    "title": "Bow And Arrow Birthday GIF by Hoose Moose",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/95Sw1zZYOhLYGXu8dj/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/95Sw1zZYOhLYGXu8dj/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/95Sw1zZYOhLYGXu8dj/giphy_s.gif"
+    "id": "7jy8yuEnO6Bgy9R7GW",
+    "user": "thisismashed",
+    "title": "Nervous Bow And Arrow GIF by Mashed",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7jy8yuEnO6Bgy9R7GW/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/7jy8yuEnO6Bgy9R7GW/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7jy8yuEnO6Bgy9R7GW/giphy_s.gif"
    }
   ],
   "answer_query": "arrow hitting target",
@@ -2744,87 +2744,87 @@
  },
  {
   "n": 18,
-  "question_query": "avengers assemble",
+  "question_query": "megaphone cartoon",
   "question_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "6aPBWbCwAOv9krAUTZ",
-    "user": "pottencialseguradora",
-    "title": "Avengers Assemble GIF by Pottencial Seguradora S.A.",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6aPBWbCwAOv9krAUTZ/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/6aPBWbCwAOv9krAUTZ/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6aPBWbCwAOv9krAUTZ/giphy_s.gif"
+    "id": "WRustQ9Gsbvvf1JVy6",
+    "user": "stubhub",
+    "title": "Cartoon Megaphone GIF by StubHub",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WRustQ9Gsbvvf1JVy6/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/WRustQ9Gsbvvf1JVy6/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WRustQ9Gsbvvf1JVy6/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "oY7nLzsGZk0PmSg53K",
-    "user": "pottencialseguradora",
-    "title": "Avengers Assemble GIF by Pottencial Seguradora S.A.",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oY7nLzsGZk0PmSg53K/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/oY7nLzsGZk0PmSg53K/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oY7nLzsGZk0PmSg53K/giphy_s.gif"
+    "id": "JdbDFjJSDt5B8IgJpW",
+    "user": "b_jaquez",
+    "title": "Yelling Cartoon GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JdbDFjJSDt5B8IgJpW/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/JdbDFjJSDt5B8IgJpW/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JdbDFjJSDt5B8IgJpW/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "VIul6kR8mDHzXoVMLv",
-    "user": "marvelstudios",
-    "title": "Avengers Assemble Girl Power GIF by Marvel Studios",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VIul6kR8mDHzXoVMLv/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/VIul6kR8mDHzXoVMLv/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VIul6kR8mDHzXoVMLv/giphy_s.gif"
+    "id": "GZvokWKvJ1mtpMWZTN",
+    "user": "wisemoverealestate",
+    "title": "Cartoon Announcement GIF by WiseMove Real Estate",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GZvokWKvJ1mtpMWZTN/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/GZvokWKvJ1mtpMWZTN/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GZvokWKvJ1mtpMWZTN/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "6268H2Uc3mAQsLMIe3",
-    "user": "",
-    "title": "Avengers Assemble Marvel GIF by MOODMAN",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6268H2Uc3mAQsLMIe3/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/6268H2Uc3mAQsLMIe3/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6268H2Uc3mAQsLMIe3/giphy_s.gif"
+    "id": "Vl5WoEWS5G21oFFdo2",
+    "user": "atami",
+    "title": "News Ad GIF by ATAMI",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Vl5WoEWS5G21oFFdo2/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/Vl5WoEWS5G21oFFdo2/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Vl5WoEWS5G21oFFdo2/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "kwdUohHQSdLU3hhZ9s",
-    "user": "foilarmsandhog",
-    "title": "Avengers Assemble Fah GIF by Foil Arms and Hog",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kwdUohHQSdLU3hhZ9s/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/kwdUohHQSdLU3hhZ9s/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kwdUohHQSdLU3hhZ9s/giphy_s.gif"
+    "id": "FqJmvcgrcN6qhEq2L7",
+    "user": "rockmoehre",
+    "title": "Frame By Frame Animated Illustration GIF by Rockm\u00f6hre",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FqJmvcgrcN6qhEq2L7/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/FqJmvcgrcN6qhEq2L7/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FqJmvcgrcN6qhEq2L7/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "cErCPIeK9VhJJpDS4M",
-    "user": "respectivecollective",
-    "title": "Film Assemble GIF by Respective",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cErCPIeK9VhJJpDS4M/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/cErCPIeK9VhJJpDS4M/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cErCPIeK9VhJJpDS4M/giphy_s.gif"
+    "id": "YF6ruFN9tmEElUAB6q",
+    "user": "dgb_bund",
+    "title": "Strike Shout GIF by Deutscher Gewerkschaftsbund (DGB)",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YF6ruFN9tmEElUAB6q/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/YF6ruFN9tmEElUAB6q/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YF6ruFN9tmEElUAB6q/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "PpeGK6edBWAxi",
-    "user": "",
-    "title": "The Avengers GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PpeGK6edBWAxi/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/PpeGK6edBWAxi/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PpeGK6edBWAxi/giphy_s.gif"
+    "id": "ul1HGuEooQyCwkiRmB",
+    "user": "dgb_bund",
+    "title": "Protest Message GIF by Deutscher Gewerkschaftsbund (DGB)",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ul1HGuEooQyCwkiRmB/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/ul1HGuEooQyCwkiRmB/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ul1HGuEooQyCwkiRmB/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "gIZrnTAf6VjdKlfKtO",
-    "user": "hyperrpg",
-    "title": "Assemble Captain America GIF by Hyper RPG",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gIZrnTAf6VjdKlfKtO/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/gIZrnTAf6VjdKlfKtO/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2ttM2ZnaG5pdGg3a2hqYjFhbDExdnRqOGR6emNjZHlwMXdwa3pqNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gIZrnTAf6VjdKlfKtO/giphy_s.gif"
+    "id": "l0Iy2xE6qvWxClVHq",
+    "user": "traficozmg",
+    "title": "Aviso GIF by traficozmg",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0Iy2xE6qvWxClVHq/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/l0Iy2xE6qvWxClVHq/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0Iy2xE6qvWxClVHq/giphy_s.gif"
    }
   ],
   "answer_query": "avengers logo",
@@ -4974,89 +4974,8 @@
     "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1djhvZWxpYWlxcmNoOHM1MThjZHJyaDR3b2I5dWFzdGQ4bzF0dGRqdyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2JhoWgzwsvUigcXC/giphy_s.gif"
    }
   ],
-  "answer_query": "stark industries",
-  "answer_candidates": [
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "kYurVMWlsc7OWWg3jb",
-    "user": "likelihoodseattle",
-    "title": "Tony Stark Hologram GIF by LIKELIHOOD",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kYurVMWlsc7OWWg3jb/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/kYurVMWlsc7OWWg3jb/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kYurVMWlsc7OWWg3jb/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "7RJ5fUG4FoCitsDj6I",
-    "user": "mt_er",
-    "title": "Tony Stark Iron Man GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7RJ5fUG4FoCitsDj6I/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/7RJ5fUG4FoCitsDj6I/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7RJ5fUG4FoCitsDj6I/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "NSq34AeZ2v2N5Iv5P5",
-    "user": "cozylord",
-    "title": "Tony Stark Freak GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NSq34AeZ2v2N5Iv5P5/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/NSq34AeZ2v2N5Iv5P5/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NSq34AeZ2v2N5Iv5P5/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "NDzVwpclOqiprMcfLZ",
-    "user": "wectiee",
-    "title": "Iron Man Stare GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NDzVwpclOqiprMcfLZ/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/NDzVwpclOqiprMcfLZ/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NDzVwpclOqiprMcfLZ/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "lXo8uSnIkaB9e",
-    "user": "",
-    "title": "Iron Man Marvel GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/lXo8uSnIkaB9e/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "Ieeqqoy0W9UWY",
-    "user": "",
-    "title": "Iron Man Marvel GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ieeqqoy0W9UWY/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/Ieeqqoy0W9UWY/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ieeqqoy0W9UWY/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "SLBr5yLzocSYw",
-    "user": "",
-    "title": "Iron Man Hologram GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/SLBr5yLzocSYw/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/SLBr5yLzocSYw/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/SLBr5yLzocSYw/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "XGPKPB6fdI6B6qRUCK",
-    "user": "alamodrafthouse",
-    "title": "Iron Man Looking At Hand GIF by Alamo Drafthouse",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XGPKPB6fdI6B6qRUCK/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/XGPKPB6fdI6B6qRUCK/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHZqbm9ydnpkMzV1Y2I2OXBlb25kcDg5bXVoZXVoZnNhNnpjOGNmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XGPKPB6fdI6B6qRUCK/giphy_s.gif"
-   }
-  ]
+  "answer_query": "stark industries logo",
+  "answer_candidates": []
  },
  {
   "n": 32,
@@ -5497,57 +5416,37 @@
  },
  {
   "n": 35,
-  "question_query": "infinity war",
+  "question_query": "infinity gauntlet",
   "question_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "NLy8qqrVcP4IMg2QFY",
-    "user": "bsgpro",
-    "title": "Shocked Infinity War GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NLy8qqrVcP4IMg2QFY/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/NLy8qqrVcP4IMg2QFY/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NLy8qqrVcP4IMg2QFY/giphy_s.gif"
+    "id": "RX9GBOA1yj3pw46Bqo",
+    "user": "decidingnebula",
+    "title": "Reverse Infinity War GIF",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RX9GBOA1yj3pw46Bqo/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/RX9GBOA1yj3pw46Bqo/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RX9GBOA1yj3pw46Bqo/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "LOoaJ2lbqmduxOaZpS",
-    "user": "",
-    "title": "Avengers Infinity War GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LOoaJ2lbqmduxOaZpS/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/LOoaJ2lbqmduxOaZpS/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LOoaJ2lbqmduxOaZpS/giphy_s.gif"
+    "id": "3oxHQjRHcp4w9oi24M",
+    "user": "marvelstudios",
+    "title": "Infinity War Avengers GIF by Marvel Studios",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oxHQjRHcp4w9oi24M/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/3oxHQjRHcp4w9oi24M/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oxHQjRHcp4w9oi24M/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "P4M0XaiBdmgDxwvBfa",
-    "user": "frommemetoyou",
-    "title": "Fade Away Infinity War GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/P4M0XaiBdmgDxwvBfa/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/P4M0XaiBdmgDxwvBfa/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/P4M0XaiBdmgDxwvBfa/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "xT0xeneyP7vrrZOA9y",
-    "user": "",
-    "title": "Infinity War Avengers GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xT0xeneyP7vrrZOA9y/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/xT0xeneyP7vrrZOA9y/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xT0xeneyP7vrrZOA9y/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "3o6fIS1YVhsYXUAnf2",
-    "user": "",
-    "title": "Infinity War Avengers GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o6fIS1YVhsYXUAnf2/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/3o6fIS1YVhsYXUAnf2/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o6fIS1YVhsYXUAnf2/giphy_s.gif"
+    "id": "MuCAiDiU062coVwEWv",
+    "user": "jenchibi",
+    "title": "Poder Infinity War GIF by JenChibi",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MuCAiDiU062coVwEWv/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/MuCAiDiU062coVwEWv/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MuCAiDiU062coVwEWv/giphy_s.gif"
    },
    {
     "source": "giphy",
@@ -5555,29 +5454,49 @@
     "id": "xUOxeZn47mrdabqDNC",
     "user": "marvelstudios",
     "title": "Infinity War Avengers GIF by Marvel Studios",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUOxeZn47mrdabqDNC/giphy.mp4",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUOxeZn47mrdabqDNC/giphy.mp4",
     "clean_mp4": "https://media.giphy.com/media/xUOxeZn47mrdabqDNC/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUOxeZn47mrdabqDNC/giphy_s.gif"
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUOxeZn47mrdabqDNC/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "8vzv0bfK5uFtNiq6pz",
-    "user": "marvelchampions",
-    "title": "Infinity Gauntlet GIF by Marvel Contest of Champions",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8vzv0bfK5uFtNiq6pz/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/8vzv0bfK5uFtNiq6pz/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8vzv0bfK5uFtNiq6pz/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "XzkGfRsUweB9ouLEsE",
+    "id": "w7m60udHlroaEY8Y0h",
     "user": "",
-    "title": "I Dont Feel So Good Tom Holland GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XzkGfRsUweB9ouLEsE/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/XzkGfRsUweB9ouLEsE/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWIxMTVwZGdnZXVldDJ5N29wbHRzZzNrZTY1bTZtYW0zbDJhZXp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XzkGfRsUweB9ouLEsE/giphy_s.gif"
+    "title": "Back To Me Thanos Infinity War GIF by MOODMAN",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/w7m60udHlroaEY8Y0h/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/w7m60udHlroaEY8Y0h/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/w7m60udHlroaEY8Y0h/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "39DgbczxByiPQ3Eweq",
+    "user": "",
+    "title": "Infinity War Avengers GIF",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/39DgbczxByiPQ3Eweq/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/39DgbczxByiPQ3Eweq/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/39DgbczxByiPQ3Eweq/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "xUOxfgwY8Tvj1DY5y0",
+    "user": "marvelstudios",
+    "title": "Infinity War Avengers GIF by Marvel Studios",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUOxfgwY8Tvj1DY5y0/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/xUOxfgwY8Tvj1DY5y0/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUOxfgwY8Tvj1DY5y0/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "NLy8qqrVcP4IMg2QFY",
+    "user": "bsgpro",
+    "title": "Shocked Infinity War GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NLy8qqrVcP4IMg2QFY/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/NLy8qqrVcP4IMg2QFY/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NLy8qqrVcP4IMg2QFY/giphy_s.gif"
    }
   ],
   "answer_query": "thanos snap dust",
@@ -6196,173 +6115,173 @@
     "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1d3UyazhlbDk1bmphYmZhY3ZvNzNyYzE1MGR4czRuZDk3dTNiYjhhZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2SV11Ih85ZUdKTR3TL/giphy_s.gif"
    }
   ],
-  "answer_query": "skrull",
+  "answer_query": "green alien cartoon",
   "answer_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "C1gWCxsgrV6e51CWMp",
-    "user": "marvelstudios",
-    "title": "Super Skrull Disney GIF by Marvel Studios",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C1gWCxsgrV6e51CWMp/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/C1gWCxsgrV6e51CWMp/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C1gWCxsgrV6e51CWMp/giphy_s.gif"
+    "id": "d7gRoznCER2Gi6mahv",
+    "user": "luciferr7",
+    "title": "Green Alien Dance GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d7gRoznCER2Gi6mahv/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/d7gRoznCER2Gi6mahv/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d7gRoznCER2Gi6mahv/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "EtcgQziQHxAp8iKI96",
-    "user": "animextor",
-    "title": "Dragon Ball GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/EtcgQziQHxAp8iKI96/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/EtcgQziQHxAp8iKI96/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/EtcgQziQHxAp8iKI96/giphy_s.gif"
+    "id": "9xvcLNmXh1hocwRq3u",
+    "user": "ultrarecords",
+    "title": "Dancing Alien Ultra Music GIF by Ultra Records",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9xvcLNmXh1hocwRq3u/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/9xvcLNmXh1hocwRq3u/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9xvcLNmXh1hocwRq3u/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "zolXtQdrJupW6sT5Gg",
-    "user": "marvelstudios",
-    "title": "Wipe Nick Fury GIF by Marvel Studios",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zolXtQdrJupW6sT5Gg/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/zolXtQdrJupW6sT5Gg/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zolXtQdrJupW6sT5Gg/giphy_s.gif"
+    "id": "YGIpIZjgxL68w",
+    "user": "",
+    "title": "Alien Dancing GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YGIpIZjgxL68w/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/YGIpIZjgxL68w/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YGIpIZjgxL68w/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "PPJdyZu5NdAJ2JDWz6",
-    "user": "marvelchampions",
-    "title": "Crunch Cosmic Powers GIF by Marvel Contest of Champions",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PPJdyZu5NdAJ2JDWz6/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/PPJdyZu5NdAJ2JDWz6/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PPJdyZu5NdAJ2JDWz6/giphy_s.gif"
+    "id": "lc12kpeQFhNmVb7YLq",
+    "user": "meityform",
+    "title": "Art Dancing Alien GIF by meityform",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lc12kpeQFhNmVb7YLq/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/lc12kpeQFhNmVb7YLq/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lc12kpeQFhNmVb7YLq/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "bg0A9zFtIh2d06UUvY",
-    "user": "marvelstudios",
-    "title": "Nick Fury Disney GIF by Marvel Studios",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bg0A9zFtIh2d06UUvY/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/bg0A9zFtIh2d06UUvY/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bg0A9zFtIh2d06UUvY/giphy_s.gif"
+    "id": "f5ErRyYrPHbaXx79E7",
+    "user": "roloroll",
+    "title": "Alien Guy GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/f5ErRyYrPHbaXx79E7/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/f5ErRyYrPHbaXx79E7/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/f5ErRyYrPHbaXx79E7/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "c6vqPUowdpLoEmTWl0",
-    "user": "frixstok",
-    "title": "Captain Ginyu GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/c6vqPUowdpLoEmTWl0/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/c6vqPUowdpLoEmTWl0/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/c6vqPUowdpLoEmTWl0/giphy_s.gif"
+    "id": "UVWBpCu4O6rL91kJ3L",
+    "user": "yisussaavedra",
+    "title": "Dance Animated Alien GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UVWBpCu4O6rL91kJ3L/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/UVWBpCu4O6rL91kJ3L/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UVWBpCu4O6rL91kJ3L/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "nLw17K4fzYFn7oLh8F",
-    "user": "marvelstudios",
-    "title": "Nick Fury Disney GIF by Marvel Studios",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nLw17K4fzYFn7oLh8F/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/nLw17K4fzYFn7oLh8F/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nLw17K4fzYFn7oLh8F/giphy_s.gif"
+    "id": "7Jgpt8xaADPnWf9ChV",
+    "user": "ultrarecords",
+    "title": "Dancing Alien Ultra Music GIF by Ultra Records",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7Jgpt8xaADPnWf9ChV/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/7Jgpt8xaADPnWf9ChV/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7Jgpt8xaADPnWf9ChV/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "rjvpfDw8FnvZqXCVFn",
-    "user": "marvelstudios",
-    "title": "Shocked Let Me Think GIF by Marvel Studios",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rjvpfDw8FnvZqXCVFn/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/rjvpfDw8FnvZqXCVFn/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXl6emRpZ2Z2ZWhoM3Z6aWhrbm9sMmwwb2VieXlqdHE4aXdjam9ncyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rjvpfDw8FnvZqXCVFn/giphy_s.gif"
+    "id": "XQ1ycQ8MiM3UAqCsFQ",
+    "user": "lakshitpandeyyy",
+    "title": "Salman Khan Aliens GIF",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XQ1ycQ8MiM3UAqCsFQ/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/XQ1ycQ8MiM3UAqCsFQ/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGNiY2syOTlhb2NiYjk0M3ZpOHU1cmN4MjhvaXo4ZXczZWFuM3A3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XQ1ycQ8MiM3UAqCsFQ/giphy_s.gif"
    }
   ]
  },
  {
   "n": 40,
-  "question_query": "forge sparks",
+  "question_query": "molten metal",
   "question_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "uiPJ33aVIyql4xMjK1",
-    "user": "thebeardstruggle",
-    "title": "The Forge Metal GIF by THE BEARD STRUGGLE",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/uiPJ33aVIyql4xMjK1/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/uiPJ33aVIyql4xMjK1/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/uiPJ33aVIyql4xMjK1/giphy_s.gif"
+    "id": "57jyfHL1GQquQ",
+    "user": "heparfrance",
+    "title": "Bronze Molten Metal GIF by H\u00e9par France",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/57jyfHL1GQquQ/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/57jyfHL1GQquQ/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/57jyfHL1GQquQ/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "YpUdhpadvjhcC1DfsB",
-    "user": "toughbuilt",
-    "title": "Hammer Sparks GIF by ToughBuilt",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YpUdhpadvjhcC1DfsB/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/YpUdhpadvjhcC1DfsB/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YpUdhpadvjhcC1DfsB/giphy_s.gif"
+    "id": "nDZmwKpFywJPaP6zrM",
+    "user": "pbsdigitalstudios",
+    "title": "Molten Metal GIF by PBS Digital Studios",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nDZmwKpFywJPaP6zrM/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/nDZmwKpFywJPaP6zrM/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nDZmwKpFywJPaP6zrM/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "4YWu3o8672mzDQCnG4",
-    "user": "historyuk",
-    "title": "Sparks GIF by Sky HISTORY UK",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4YWu3o8672mzDQCnG4/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/4YWu3o8672mzDQCnG4/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4YWu3o8672mzDQCnG4/giphy_s.gif"
+    "id": "xMyrUaSH2TDFF9kXok",
+    "user": "betefognozzle",
+    "title": "Liquid Metal GIF by BETE Fog Nozzle",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xMyrUaSH2TDFF9kXok/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/xMyrUaSH2TDFF9kXok/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xMyrUaSH2TDFF9kXok/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "4t1DDcEvqk4V2",
-    "user": "canneslions",
-    "title": "Metal Sparks GIF by Cannes Lions",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4t1DDcEvqk4V2/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/4t1DDcEvqk4V2/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4t1DDcEvqk4V2/giphy_s.gif"
+    "id": "C07DqT6nDlSoVSadUm",
+    "user": "montanwerke",
+    "title": "Upcycling Hot Metal GIF by montanwerkebrixlegg",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C07DqT6nDlSoVSadUm/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/C07DqT6nDlSoVSadUm/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C07DqT6nDlSoVSadUm/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "3o7bub6xXz0zmMZHtS",
-    "user": "historyuk",
-    "title": "Sparks Metalworking GIF by Sky HISTORY UK",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o7bub6xXz0zmMZHtS/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/3o7bub6xXz0zmMZHtS/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o7bub6xXz0zmMZHtS/giphy_s.gif"
+    "id": "nYPsfIx9X4pkk",
+    "user": "digg",
+    "title": "Metal Cutting GIF by Digg",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nYPsfIx9X4pkk/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/nYPsfIx9X4pkk/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nYPsfIx9X4pkk/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "wOcr18d54z8L1YvdcU",
-    "user": "defytvnetwork",
-    "title": "Iron Soldering GIF by DefyTV",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wOcr18d54z8L1YvdcU/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/wOcr18d54z8L1YvdcU/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wOcr18d54z8L1YvdcU/giphy_s.gif"
+    "id": "CFQBZhTP7Tb0BFAPwC",
+    "user": "montanwerke",
+    "title": "Product Upcycling GIF by montanwerkebrixlegg",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CFQBZhTP7Tb0BFAPwC/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/CFQBZhTP7Tb0BFAPwC/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CFQBZhTP7Tb0BFAPwC/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "JpkdSTYFcQaQAB6utX",
-    "user": "canalhistoria",
-    "title": "Blacksmith Working GIF by HISTORIA",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JpkdSTYFcQaQAB6utX/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/JpkdSTYFcQaQAB6utX/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JpkdSTYFcQaQAB6utX/giphy_s.gif"
+    "id": "KgaesNV4JzzjxrxA1p",
+    "user": "montanwerke",
+    "title": "Heat Copper GIF by montanwerkebrixlegg",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KgaesNV4JzzjxrxA1p/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/KgaesNV4JzzjxrxA1p/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KgaesNV4JzzjxrxA1p/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "aVMzrvIapJtLNU6js1",
-    "user": "silverdollarcity",
-    "title": "Hit It Take That GIF by Silver Dollar City",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aVMzrvIapJtLNU6js1/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/aVMzrvIapJtLNU6js1/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXJpd2J2endmcDV5NTVrZzNuMTZqbGp1aHMzaGNtcWo5N3Rjb2htbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aVMzrvIapJtLNU6js1/giphy_s.gif"
+    "id": "xcBl0KVK657hWLLWW4",
+    "user": "stvka",
+    "title": "Space Booster Landing GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xcBl0KVK657hWLLWW4/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/xcBl0KVK657hWLLWW4/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MjNidnQ0cmsxOTE5OXY0dWxsdHgzaTZva3NrYnJ6czI4bXoyZmc5diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xcBl0KVK657hWLLWW4/giphy_s.gif"
    }
   ],
   "answer_query": "viking axe",
@@ -6534,87 +6453,87 @@
     "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MW1nZGdtaXNuZjFlcGExNWk5MWN4OGt5NWJxY2NpMHdhMmF5NmJvMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NSsApLZ22xEFYbb0iR/giphy_s.gif"
    }
   ],
-  "answer_query": "doctor strange hands",
+  "answer_query": "brain cartoon",
   "answer_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "f8Mug53JBLYiY",
+    "id": "mDRJfx5medrIYPMbj1",
+    "user": "ergunberat27teto",
+    "title": "Cartoon Brain GIF",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mDRJfx5medrIYPMbj1/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/mDRJfx5medrIYPMbj1/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mDRJfx5medrIYPMbj1/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "KdLSaPAzk0Jze9DqbV",
+    "user": "a_m_i_n",
+    "title": "Brain Think GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KdLSaPAzk0Jze9DqbV/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/KdLSaPAzk0Jze9DqbV/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KdLSaPAzk0Jze9DqbV/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "2bYewTk7K2No1NvcuK",
     "user": "",
-    "title": "Doctor Strange Hands GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/f8Mug53JBLYiY/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/f8Mug53JBLYiY/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/f8Mug53JBLYiY/giphy_s.gif"
+    "title": "Thinking Brain GIF by MOODMAN",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2bYewTk7K2No1NvcuK/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/2bYewTk7K2No1NvcuK/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2bYewTk7K2No1NvcuK/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "bWzOMoeRXFDvb0YHtX",
-    "user": "imgur",
-    "title": "Doctor Strange Hands GIF by Imgur",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bWzOMoeRXFDvb0YHtX/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/bWzOMoeRXFDvb0YHtX/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bWzOMoeRXFDvb0YHtX/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "ZWh630dmy6gfxQIwGm",
-    "user": "tophermcgee3",
-    "title": "Doctor Strange Avengers GIF by slicedbread",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZWh630dmy6gfxQIwGm/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/ZWh630dmy6gfxQIwGm/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZWh630dmy6gfxQIwGm/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "WPtzThAErhBG5oXLeS",
+    "id": "38tjCITcNUmWc",
     "user": "",
-    "title": "Doctor Strange GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WPtzThAErhBG5oXLeS/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/WPtzThAErhBG5oXLeS/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WPtzThAErhBG5oXLeS/giphy_s.gif"
+    "title": "Brain Mri GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/38tjCITcNUmWc/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/38tjCITcNUmWc/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/38tjCITcNUmWc/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "hCGnbOOKNfVLaI8JOY",
-    "user": "acarriganart",
-    "title": "Does He Know Doctor Strange GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hCGnbOOKNfVLaI8JOY/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/hCGnbOOKNfVLaI8JOY/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hCGnbOOKNfVLaI8JOY/giphy_s.gif"
+    "id": "45P4JzHDT4XzqF7rkh",
+    "user": "outboxer000",
+    "title": "Brain Are You Stupid GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/45P4JzHDT4XzqF7rkh/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/45P4JzHDT4XzqF7rkh/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/45P4JzHDT4XzqF7rkh/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "3orif7N2qBUUJ2hUK4",
-    "user": "",
-    "title": "doctor strange marvel GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3orif7N2qBUUJ2hUK4/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/3orif7N2qBUUJ2hUK4/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3orif7N2qBUUJ2hUK4/giphy_s.gif"
+    "id": "OtCrErmFlnm4W9uGhQ",
+    "user": "bleachigoats",
+    "title": "Brain Jjk GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OtCrErmFlnm4W9uGhQ/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/OtCrErmFlnm4W9uGhQ/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OtCrErmFlnm4W9uGhQ/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "d29QbvMk2vSOOKu9oR",
-    "user": "tide",
-    "title": "You Got This Doctor Strange GIF by Tide",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d29QbvMk2vSOOKu9oR/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/d29QbvMk2vSOOKu9oR/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d29QbvMk2vSOOKu9oR/giphy_s.gif"
+    "id": "l41m04gr7tRet7Uas",
+    "user": "uofcalifornia",
+    "title": "Brain Uc GIF by University of California",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l41m04gr7tRet7Uas/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/l41m04gr7tRet7Uas/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l41m04gr7tRet7Uas/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "69ErTtW65BCUaZlrut",
-    "user": "",
-    "title": "Doctor Strange Marvel GIF by MOODMAN",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/69ErTtW65BCUaZlrut/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/69ErTtW65BCUaZlrut/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzFqdzlvYTA2ZHluajZmajl0dzAxd2dlZWRpM2QyYnRpcGN5bDIwcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/69ErTtW65BCUaZlrut/giphy_s.gif"
+    "id": "jsl2Ff0wfCrS1JSZJY",
+    "user": "oneshotca",
+    "title": "Sun Brain GIF by OneShotCA",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jsl2Ff0wfCrS1JSZJY/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/jsl2Ff0wfCrS1JSZJY/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2lnajBjYWV4b3E3Z3d4NGh6NzdxZWFmaG9ybXQxbmFpZnR5bHZhNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jsl2Ff0wfCrS1JSZJY/giphy_s.gif"
    }
   ]
  },
@@ -7210,87 +7129,87 @@
     "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nzh5cnVubjk5dmlnd2RtNXIyMXV3d2puaXg5MXhrZ3h1aGxxZ2d4NCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vBjLa5DQwwxbi/giphy_s.gif"
    }
   ],
-  "answer_query": "avengers 2012",
+  "answer_query": "calendar pages",
   "answer_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "PpeGK6edBWAxi",
-    "user": "",
-    "title": "The Avengers GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PpeGK6edBWAxi/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/PpeGK6edBWAxi/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PpeGK6edBWAxi/giphy_s.gif"
+    "id": "Pnfnk8pjnwlxER5Sde",
+    "user": "nutracheck",
+    "title": "Desk Calendar GIF by Nutracheck",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Pnfnk8pjnwlxER5Sde/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/Pnfnk8pjnwlxER5Sde/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Pnfnk8pjnwlxER5Sde/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "dv01JuAyGK11zZKRv5",
-    "user": "marvelstudios",
-    "title": "Chris Evans Avengers GIF by Marvel Studios",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dv01JuAyGK11zZKRv5/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/dv01JuAyGK11zZKRv5/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dv01JuAyGK11zZKRv5/giphy_s.gif"
+    "id": "xTiQywlOn0gKyz0l56",
+    "user": "danielasherer",
+    "title": "Time Calendar GIF by Daniela Sherer",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xTiQywlOn0gKyz0l56/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/xTiQywlOn0gKyz0l56/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xTiQywlOn0gKyz0l56/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "YzU8NQXqtIKqc",
-    "user": "",
-    "title": "The Avengers Marvel GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YzU8NQXqtIKqc/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/YzU8NQXqtIKqc/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YzU8NQXqtIKqc/giphy_s.gif"
+    "id": "dWf0rZcnjGa6JX2w0V",
+    "user": "omioglobal",
+    "title": "Animated Calendar GIF by Omio",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dWf0rZcnjGa6JX2w0V/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/dWf0rZcnjGa6JX2w0V/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dWf0rZcnjGa6JX2w0V/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "kcewWZEUwAD4Ftyw6p",
-    "user": "syeager3",
-    "title": "Avengers Doomsday GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kcewWZEUwAD4Ftyw6p/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/kcewWZEUwAD4Ftyw6p/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kcewWZEUwAD4Ftyw6p/giphy_s.gif"
+    "id": "RJviRYrSH6Ubj9B4nR",
+    "user": "gifcalendar",
+    "title": "June GIF by GIF CALENDAR",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RJviRYrSH6Ubj9B4nR/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/RJviRYrSH6Ubj9B4nR/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RJviRYrSH6Ubj9B4nR/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "JYXdYyitEW65y",
-    "user": "",
-    "title": "Avengers Age Of Ultron Page GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JYXdYyitEW65y/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/JYXdYyitEW65y/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JYXdYyitEW65y/giphy_s.gif"
+    "id": "tV2IiO80VHaoBBbVXt",
+    "user": "martineellis",
+    "title": "Calendar Animated Lettering GIF by Martine Ellis",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tV2IiO80VHaoBBbVXt/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/tV2IiO80VHaoBBbVXt/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tV2IiO80VHaoBBbVXt/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "6aPBWbCwAOv9krAUTZ",
-    "user": "pottencialseguradora",
-    "title": "Avengers Assemble GIF by Pottencial Seguradora S.A.",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6aPBWbCwAOv9krAUTZ/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/6aPBWbCwAOv9krAUTZ/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6aPBWbCwAOv9krAUTZ/giphy_s.gif"
+    "id": "bisl4dG0Yl4JLikv9X",
+    "user": "gifcalendar",
+    "title": "Happy January GIF by GIF CALENDAR",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bisl4dG0Yl4JLikv9X/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/bisl4dG0Yl4JLikv9X/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bisl4dG0Yl4JLikv9X/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "oY7nLzsGZk0PmSg53K",
-    "user": "pottencialseguradora",
-    "title": "Avengers Assemble GIF by Pottencial Seguradora S.A.",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oY7nLzsGZk0PmSg53K/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/oY7nLzsGZk0PmSg53K/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oY7nLzsGZk0PmSg53K/giphy_s.gif"
+    "id": "daIsRoPfRBC2fm3lIe",
+    "user": "quovadisblog",
+    "title": "Calendar Qvnoticias GIF by QUO VADIS BLOGS",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/daIsRoPfRBC2fm3lIe/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/daIsRoPfRBC2fm3lIe/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/daIsRoPfRBC2fm3lIe/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "1gQykpdWBTqNyQYTjM",
-    "user": "",
-    "title": "Marvel Avengers GIF by MOODMAN",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1gQykpdWBTqNyQYTjM/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/1gQykpdWBTqNyQYTjM/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cWR0ZWF6azBqdG80ZWwwaXFrbnlmZ21xbDYxbnc4cGV3dDVpd2t1dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1gQykpdWBTqNyQYTjM/giphy_s.gif"
+    "id": "iHrs2iVTAkW8ZJ5yFi",
+    "user": "coppafeel",
+    "title": "Flipping Through A Calendar GIF by CoppaFeel!",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iHrs2iVTAkW8ZJ5yFi/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/iHrs2iVTAkW8ZJ5yFi/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1cHFkcXIzYWE0dGYxM3l3ZnQ5bWRteXlsem41NDhtOW5qYXQ2bDl4eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iHrs2iVTAkW8ZJ5yFi/giphy_s.gif"
    }
   ]
  },
@@ -7717,17 +7636,17 @@
     "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1d2llZDhsMHlxYjU0ZXA4M2hmdTh4YW82ZW51eW1vbjF5ZDc2MG5mZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2uwXzV8xGBAWbvhOHu/giphy_s.gif"
    }
   ],
-  "answer_query": "iron man armor",
+  "answer_query": "iron man toy",
   "answer_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "NaDwMulrzSnSM",
+    "id": "iKVHupDYbFi6s",
     "user": "",
-    "title": "Iron Man Armor GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NaDwMulrzSnSM/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/NaDwMulrzSnSM/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NaDwMulrzSnSM/giphy_s.gif"
+    "title": "Iron Man Cartoons Comics GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iKVHupDYbFi6s/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/iKVHupDYbFi6s/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iKVHupDYbFi6s/giphy_s.gif"
    },
    {
     "source": "giphy",
@@ -7735,39 +7654,9 @@
     "id": "lXo8uSnIkaB9e",
     "user": "",
     "title": "Iron Man Marvel GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy.mp4",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy.mp4",
     "clean_mp4": "https://media.giphy.com/media/lXo8uSnIkaB9e/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "MulsHQoVJVtQc",
-    "user": "",
-    "title": "Iron Man Avengers GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MulsHQoVJVtQc/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/MulsHQoVJVtQc/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MulsHQoVJVtQc/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "11R7nCyinm0awo",
-    "user": "",
-    "title": "Iron Man GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/11R7nCyinm0awo/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/11R7nCyinm0awo/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/11R7nCyinm0awo/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "NDzVwpclOqiprMcfLZ",
-    "user": "wectiee",
-    "title": "Iron Man Stare GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NDzVwpclOqiprMcfLZ/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/NDzVwpclOqiprMcfLZ/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NDzVwpclOqiprMcfLZ/giphy_s.gif"
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy_s.gif"
    },
    {
     "source": "giphy",
@@ -7775,29 +7664,59 @@
     "id": "MUlmRFnTQxwJ2",
     "user": "",
     "title": "Iron Man Film GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MUlmRFnTQxwJ2/giphy.mp4",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MUlmRFnTQxwJ2/giphy.mp4",
     "clean_mp4": "https://media.giphy.com/media/MUlmRFnTQxwJ2/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MUlmRFnTQxwJ2/giphy_s.gif"
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MUlmRFnTQxwJ2/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "dfJ0ns8LBXNni",
-    "user": "",
-    "title": "Iron Man GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dfJ0ns8LBXNni/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/dfJ0ns8LBXNni/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dfJ0ns8LBXNni/giphy_s.gif"
+    "id": "NDzVwpclOqiprMcfLZ",
+    "user": "wectiee",
+    "title": "Iron Man Stare GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NDzVwpclOqiprMcfLZ/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/NDzVwpclOqiprMcfLZ/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NDzVwpclOqiprMcfLZ/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "2cleOD8vjmCWY",
+    "id": "lySzu7q4P49u8",
     "user": "",
-    "title": "Iron Man GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2cleOD8vjmCWY/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/2cleOD8vjmCWY/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2cleOD8vjmCWY/giphy_s.gif"
+    "title": "Iron Man Landing GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lySzu7q4P49u8/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/lySzu7q4P49u8/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lySzu7q4P49u8/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "MulsHQoVJVtQc",
+    "user": "",
+    "title": "Iron Man Avengers GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MulsHQoVJVtQc/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/MulsHQoVJVtQc/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MulsHQoVJVtQc/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "c0NwRD0Vi5Cta",
+    "user": "",
+    "title": "Iron Man Aim GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/c0NwRD0Vi5Cta/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/c0NwRD0Vi5Cta/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/c0NwRD0Vi5Cta/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "JnvAL5BCatzGi5TWWQ",
+    "user": "orderlooks",
+    "title": "Iron Man Mashup C0022 GIF by ORDERLOOKS",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JnvAL5BCatzGi5TWWQ/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/JnvAL5BCatzGi5TWWQ/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JnvAL5BCatzGi5TWWQ/giphy_s.gif"
    }
   ]
  },
