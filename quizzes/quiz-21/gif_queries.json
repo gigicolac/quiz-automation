@@ -19,7 +19,8 @@
         "marge",
         "simpsons",
         "simpson"
-      ]
+      ],
+      "answer_pick": "lUUPeqwF5c3le"
     },
     {
       "n": 3,
@@ -234,7 +235,8 @@
         "comic book guy",
         "simpsons",
         "simpson"
-      ]
+      ],
+      "question_pick": "ABCAWEeOfFQkcXnSXN"
     },
     {
       "n": 23,
@@ -378,7 +380,8 @@
         "simpsons",
         "drawing",
         "simpson"
-      ]
+      ],
+      "question_pick": "HWLa2UnmEsc2qpYu8f"
     },
     {
       "n": 37,
@@ -421,7 +424,9 @@
         "australia",
         "simpsons",
         "simpson"
-      ]
+      ],
+      "question_pick": "3o6MbtpF8fyE39LbcQ",
+      "answer_pick": "xT8qBmGK5J5bVlu6e4"
     },
     {
       "n": 41,
@@ -453,7 +458,8 @@
         "bowling",
         "simpsons",
         "simpson"
-      ]
+      ],
+      "question_pick": "FYMc9CFlptI8o"
     },
     {
       "n": 44,
@@ -528,7 +534,8 @@
         "snow",
         "simpsons",
         "simpson"
-      ]
+      ],
+      "question_pick": "l0HlSvzf5HCDK0Hm0"
     }
   ]
 }
