@@ -30,6 +30,15 @@
   "questions": {
    "decision": "auto-approved",
    "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 30 Nov 2026 (weekly run). Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led landmarks; Q1 near-certain (Great Wall of China, with the 'not visible from space' myth), Q2 famous with a fun reveal (Sydney Opera House, 14 years to build), Q3 a 'did you know?' twist (Pisa's tower leaned while still being built). Most recognisable picture at Q10 (The Lion King). 8 movie questions spread through (Q6, 10, 14, 18, 22, 30, 40, 48). Landmark picture run at Q1, 2, 3, 7, 11, 17, 23, 29, 35, 38. Weekly report 30 Nov applied: medium kept, a well-known picture question first, hook test continues (thumbnail B 'Can you score 40+?'). GIF searches avoid real people's faces; movie rows use animated characters or objects."
+  },
+  "video": {
+   "decision": "approved",
+   "by": "Claude (automated, per Giulia)",
+   "date": "2026-11-30",
+   "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 46376743175 (rebuild after the 30 Nov GIF fixes for Q13, Q18, A30 and Q37) succeeded: 4K 3840x2160, 938.5 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.7 dB, peak -0.3 dB; warnings only minor (outro2 starts 0.1 s late; q33-q50 reuse q32's buzzer). Claude checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped and tiled into four sheets of 25: landmarks, flags, maps, planets, animals, cartoons and animation, objects and scenery; no close-up real faces or unsuitable content. Continuous 1 fps strips checked for A16, A17, A30 and A46: A16 (kangaroo joey into a bag) shows only legs and torsos, no face; A17 is a lobster puppet in a captain's hat on a boat; A30 shows only the Wicked Witch's striped legs and ruby slippers; A46 shows foundry workers in full face shields. Q07 (Taj Mahal) shows a woman from behind and A43 a tiny distant diver, both fine under the runbook's rules. Spot-checked full frames: intro, Q01/A01, Q25/A25 and outro; text fits its boxes. Thumbnails A and B checked: heading and hook full width in Nunito Sans Bold / Tinos Italic, collage of landmarks, maps, planets, cartoons and objects suitable.",
+   "source_commit": "5d7b084",
+   "duration_s": 938.5,
+   "release_tag": "quiz-19-preview-42"
   }
  },
  "questions": [
