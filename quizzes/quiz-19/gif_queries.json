@@ -84,10 +84,9 @@
     },
     {
       "n": 13,
-      "question_query": "boot",
+      "question_query": "cartoon boot",
       "answer_query": "italy map",
       "match": [],
-      "question_pick": "5CLxFepdsWzmjFqwHB",
       "answer_pick": "CgOBJtX1zSvul1iFrU"
     },
     {
@@ -123,7 +122,8 @@
       "n": 18,
       "question_query": "robot cleaning",
       "answer_query": "wall-e",
-      "match": []
+      "match": [],
+      "question_pick": "l9FMyoT2dTM8ojAsSm"
     },
     {
       "n": 19,
@@ -204,7 +204,7 @@
       "question_query": "tornado house cartoon",
       "answer_query": "ruby slippers",
       "match": [],
-      "answer_pick": "OPVhCXh7JNGtG"
+      "answer_pick": "7c8pGIqJjxNWE"
     },
     {
       "n": 31,
@@ -253,7 +253,8 @@
       "n": 37,
       "question_query": "river",
       "answer_query": "nile river",
-      "match": []
+      "match": [],
+      "question_pick": "k1X9ENMVk25uo"
     },
     {
       "n": 38,
