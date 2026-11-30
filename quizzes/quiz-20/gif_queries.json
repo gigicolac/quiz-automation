@@ -40,7 +40,8 @@
       "match": [
         "shield"
       ],
-      "answer_pick": "naxEtnMNyXKVItXwIV"
+      "answer_pick": "naxEtnMNyXKVItXwIV",
+      "question_pick": "9Drin4PQd3A9MFVyeV"
     },
     {
       "n": 5,
@@ -135,7 +136,8 @@
         "strange",
         "amulet",
         "glow"
-      ]
+      ],
+      "answer_pick": "QTgA0is1aZ3aLGBnWk"
     },
     {
       "n": 13,
@@ -342,7 +344,8 @@
         "green",
         "glow",
         "crystal"
-      ]
+      ],
+      "answer_pick": "GZXrwHIrgUqt4XDBdq"
     },
     {
       "n": 34,
@@ -421,7 +424,8 @@
         "surgery",
         "strange",
         "tools"
-      ]
+      ],
+      "question_pick": "8mXL57FGnOqOwiQ844"
     },
     {
       "n": 42,
@@ -443,7 +447,8 @@
         "eyepatch",
         "fury",
         "pirate"
-      ]
+      ],
+      "answer_pick": "YOvLkH17NF84nu8ZLs"
     },
     {
       "n": 44,
@@ -482,7 +487,8 @@
         "portal",
         "magic",
         "strange"
-      ]
+      ],
+      "answer_pick": "xCaCgK535QBPOxgmjS"
     },
     {
       "n": 48,
