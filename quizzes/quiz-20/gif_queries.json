@@ -80,7 +80,8 @@
         "mcu",
         "lego"
       ],
-      "answer_pick": "10rOH7hQgTey4"
+      "answer_pick": "10rOH7hQgTey4",
+      "question_pick": "iKVHupDYbFi6s"
     },
     {
       "n": 8,
@@ -144,7 +145,8 @@
         "glow",
         "portal"
       ],
-      "answer_pick": "QTgA0is1aZ3aLGBnWk"
+      "answer_pick": "QTgA0is1aZ3aLGBnWk",
+      "question_pick": "xCaCgK535QBPOxgmjS"
     },
     {
       "n": 13,
@@ -196,7 +198,7 @@
         "bow"
       ],
       "answer_pick": "TqN4Zy26L7wjtriu2u",
-      "question_pick": "QNaFiCOM7an65lCnc7"
+      "question_pick": "o771nMz5i4mKxY2YeH"
     },
     {
       "n": 18,
@@ -207,7 +209,8 @@
         "assemble",
         "megaphone"
       ],
-      "answer_pick": "PmFpJVVXjbZl4iRwWK"
+      "answer_pick": "PmFpJVVXjbZl4iRwWK",
+      "question_pick": "WRustQ9Gsbvvf1JVy6"
     },
     {
       "n": 19,
@@ -333,7 +336,7 @@
     {
       "n": 31,
       "question_query": "factory",
-      "answer_query": "stark industries logo",
+      "answer_query": "factory cartoon",
       "match": [
         "factory",
         "stark",
@@ -379,7 +382,8 @@
         "dust",
         "gauntlet"
       ],
-      "answer_pick": "iIFS20pNoCg1EEVodC"
+      "answer_pick": "iIFS20pNoCg1EEVodC",
+      "question_pick": "MuCAiDiU062coVwEWv"
     },
     {
       "n": 36,
@@ -520,13 +524,15 @@
     {
       "n": 48,
       "question_query": "nanotech",
-      "answer_query": "iron man toy",
+      "answer_query": "arc reactor",
       "match": [
         "nanotech",
         "iron man",
         "armor",
         "armour",
-        "toy"
+        "toy",
+        "arc reactor",
+        "reactor"
       ],
       "question_pick": "fjxc129Zk98KHrt31O"
     },
