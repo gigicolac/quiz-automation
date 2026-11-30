@@ -1,0 +1,534 @@
+{
+  "allow_branded": true,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "homer simpson",
+      "answer_query": "homer simpson woohoo",
+      "match": [
+        "homer",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 2,
+      "question_query": "marge simpson",
+      "answer_query": "marge simpson hair",
+      "match": [
+        "marge",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 3,
+      "question_query": "simpsons christmas",
+      "answer_query": "simpsons christmas tree",
+      "match": [
+        "christmas",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 4,
+      "question_query": "simpsons baby",
+      "answer_query": "maggie simpson",
+      "match": [
+        "maggie",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 5,
+      "question_query": "bart simpson",
+      "answer_query": "bart simpson skateboard",
+      "match": [
+        "bart",
+        "skateboard",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 6,
+      "question_query": "homer simpson work",
+      "answer_query": "nuclear power plant simpsons",
+      "match": [
+        "nuclear",
+        "plant",
+        "homer",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 7,
+      "question_query": "simpsons boss",
+      "answer_query": "mr burns",
+      "match": [
+        "burns",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 8,
+      "question_query": "simpsons family",
+      "answer_query": "simpsons couch",
+      "match": [
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 9,
+      "question_query": "bart and milhouse",
+      "answer_query": "milhouse",
+      "match": [
+        "milhouse",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 10,
+      "question_query": "homer simpson hungry",
+      "answer_query": "homer donut",
+      "match": [
+        "donut",
+        "doughnut",
+        "homer",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 11,
+      "question_query": "simpsons school bus",
+      "answer_query": "otto simpsons",
+      "match": [
+        "otto",
+        "bus",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 12,
+      "question_query": "simpsons tv",
+      "answer_query": "krusty the clown",
+      "match": [
+        "krusty",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 13,
+      "question_query": "simpsons school",
+      "answer_query": "principal skinner",
+      "match": [
+        "skinner",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 14,
+      "question_query": "simpsons cat",
+      "answer_query": "snowball simpsons",
+      "match": [
+        "snowball",
+        "cat",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 15,
+      "question_query": "simpsons watching tv",
+      "answer_query": "itchy and scratchy",
+      "match": [
+        "itchy",
+        "scratchy",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 16,
+      "question_query": "homer simpson",
+      "answer_query": "homer doh",
+      "match": [
+        "doh",
+        "d'oh",
+        "homer",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 17,
+      "question_query": "simpsons sisters",
+      "answer_query": "patty and selma",
+      "match": [
+        "patty",
+        "selma",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 18,
+      "question_query": "grampa simpson",
+      "answer_query": "abe simpson",
+      "match": [
+        "grampa",
+        "abe",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 19,
+      "question_query": "simpsons bully",
+      "answer_query": "nelson ha ha",
+      "match": [
+        "nelson",
+        "haha",
+        "ha ha",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 20,
+      "question_query": "simpsons movie",
+      "answer_query": "spider pig",
+      "match": [
+        "simpsons movie",
+        "spider pig",
+        "spiderpig",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 21,
+      "question_query": "simpsons police",
+      "answer_query": "chief wiggum",
+      "match": [
+        "wiggum",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 22,
+      "question_query": "comic book shop",
+      "answer_query": "comic book guy",
+      "match": [
+        "comic book guy",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 23,
+      "question_query": "bart simpson surprised",
+      "answer_query": "ay caramba",
+      "match": [
+        "caramba",
+        "bart",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 24,
+      "question_query": "maggie simpson",
+      "answer_query": "maggie pacifier",
+      "match": [
+        "maggie",
+        "pacifier",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 25,
+      "question_query": "simpsons news",
+      "answer_query": "kent brockman",
+      "match": [
+        "brockman",
+        "news",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 26,
+      "question_query": "simpsons hand",
+      "answer_query": "simpsons wave",
+      "match": [
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 27,
+      "question_query": "lisa simpson",
+      "answer_query": "lisa vegetarian",
+      "match": [
+        "lisa",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 28,
+      "question_query": "simpsons villain",
+      "answer_query": "sideshow bob",
+      "match": [
+        "sideshow bob",
+        "bob",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 29,
+      "question_query": "simpsons town",
+      "answer_query": "shelbyville",
+      "match": [
+        "shelbyville",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 30,
+      "question_query": "marge simpson",
+      "answer_query": "marge simpson dress",
+      "match": [
+        "marge",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 31,
+      "question_query": "mr burns",
+      "answer_query": "smithers",
+      "match": [
+        "smithers",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 32,
+      "question_query": "simpsons tv",
+      "answer_query": "simpsons intro",
+      "match": [
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 33,
+      "question_query": "homer simpson thinking",
+      "answer_query": "homer simpson",
+      "match": [
+        "homer",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 34,
+      "question_query": "simpsons classroom",
+      "answer_query": "krabappel",
+      "match": [
+        "krabappel",
+        "edna",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 35,
+      "question_query": "simpsons house",
+      "answer_query": "evergreen terrace",
+      "match": [
+        "simpsons house",
+        "evergreen",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 36,
+      "question_query": "drawing cartoon",
+      "answer_query": "simpsons drawing",
+      "match": [
+        "simpsons",
+        "drawing",
+        "simpson"
+      ]
+    },
+    {
+      "n": 37,
+      "question_query": "simpsons car",
+      "answer_query": "the homer car",
+      "match": [
+        "homer",
+        "herb",
+        "car",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 38,
+      "question_query": "ned flanders",
+      "answer_query": "leftorium",
+      "match": [
+        "flanders",
+        "leftorium",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 39,
+      "question_query": "simpsons scientist",
+      "answer_query": "professor frink",
+      "match": [
+        "frink",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 40,
+      "question_query": "simpsons australia",
+      "answer_query": "kangaroo cartoon",
+      "match": [
+        "australia",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 41,
+      "question_query": "simpsons halloween",
+      "answer_query": "treehouse of horror",
+      "match": [
+        "halloween",
+        "treehouse",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 42,
+      "question_query": "mr burns",
+      "answer_query": "mr burns excellent",
+      "match": [
+        "burns",
+        "excellent",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 43,
+      "question_query": "bowling",
+      "answer_query": "simpsons bowling",
+      "match": [
+        "bowling",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 44,
+      "question_query": "marge simpson",
+      "answer_query": "marge and homer",
+      "match": [
+        "marge",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 45,
+      "question_query": "simpsons couch",
+      "answer_query": "simpsons couch gag",
+      "match": [
+        "couch",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 46,
+      "question_query": "bart simpson",
+      "answer_query": "bart simpson chalkboard",
+      "match": [
+        "bart",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 47,
+      "question_query": "homer space",
+      "answer_query": "homer astronaut",
+      "match": [
+        "homer",
+        "space",
+        "astronaut",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 48,
+      "question_query": "lisa simpson",
+      "answer_query": "pony",
+      "match": [
+        "lisa",
+        "pony",
+        "horse",
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 49,
+      "question_query": "simpsons tv",
+      "answer_query": "simpsons family couch",
+      "match": [
+        "simpsons",
+        "simpson"
+      ]
+    },
+    {
+      "n": 50,
+      "question_query": "snow plow",
+      "answer_query": "mr plow",
+      "match": [
+        "plow",
+        "homer",
+        "snow",
+        "simpsons",
+        "simpson"
+      ]
+    }
+  ]
+}
