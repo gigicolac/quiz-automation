@@ -103,7 +103,8 @@
       "question_query": "spain flag",
       "answer_query": "madrid city",
       "match": [],
-      "question_pick": "AGt3vIWDwW70k"
+      "question_pick": "AGt3vIWDwW70k",
+      "answer_pick": "IiZ0oRKhKgLWbf7V6D"
     },
     {
       "n": 16,
@@ -127,8 +128,9 @@
     {
       "n": 19,
       "question_query": "human body",
-      "answer_query": "skin cells microscope",
-      "match": []
+      "answer_query": "skin layers",
+      "match": [],
+      "image_title": "Human skin"
     },
     {
       "n": 20,
@@ -230,7 +232,8 @@
       "n": 34,
       "question_query": "bicycle cartoon",
       "answer_query": "bike race cartoon",
-      "match": []
+      "match": [],
+      "question_pick": "xUOxeZxULyf8BTIweI"
     },
     {
       "n": 35,
