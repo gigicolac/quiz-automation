@@ -29,6 +29,11 @@
   "questions": {
    "decision": "auto-approved",
    "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 30 Nov 2026 (weekly run). Medium, what a real fan of the films knows; hardest Q36-50. Avoids the Marvel questions already in Quiz #12 (first MCU film, Mjolnir's name, Wakanda's name, number of Infinity Stones, Groot's words). Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led; Q1 near-certain (the Hulk), Q2 famous with a fun reveal (Thanos and the snap), Q3 a 'did you know?' twist (Ant-Man can also grow giant). Most recognisable picture at Q10 (dancing Baby Groot). Pictures lean on CGI characters (Hulk, Thanos, Groot, Rocket, Ultron), masked heroes and objects (shield, gauntlet, helmets) so actors' faces can be avoided; every row still needs the face check. Q49 ties in with Avengers: Doomsday (18 Dec 2026)."
+  },
+  "video_rework": {
+   "date": "2026-12-01",
+   "by": "Claude (automated progress check)",
+   "note": "Not approved. Full GIF check of Build video run 46402621350 (release quiz-20-preview-43; report otherwise fine: 4K, 937.1 s, 50+50 segments, voice -20.0 dB, music -35.7 dB, peak -0.3 dB, one 0.3 s outro timing note) found clear real faces in Q07, Q11, Q12, Q14, Q17, Q18, Q35, Q40, Q43, A05, A17, A23, A31, A39, A41, A42, A45 and A48. Replacement picks pushed in gif_queries.json and Find GIFs rerun; rebuild with `gh workflow run build-video.yml --ref claude/quiz-20 -f quiz=quiz-20` once no other Build video run is in progress, then do the full GIF check again (the new picks were chosen by title because Giphy is blocked from the cloud shell)."
   }
  },
  "questions": [
