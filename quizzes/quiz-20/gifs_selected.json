@@ -70,6 +70,16 @@
  },
  {
   "n": 4,
+  "question_gif": {
+   "source": "giphy",
+   "type": "gif",
+   "id": "9Drin4PQd3A9MFVyeV",
+   "user": "holospin",
+   "title": "Spin Top GIF by Holospin",
+   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cmU0czA2dzc2ZjM4dmZsbXVleWlycGxlZmVmaTMycmxleTUydWhvMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9Drin4PQd3A9MFVyeV/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/9Drin4PQd3A9MFVyeV/giphy.mp4",
+   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cmU0czA2dzc2ZjM4dmZsbXVleWlycGxlZmVmaTMycmxleTUydWhvMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9Drin4PQd3A9MFVyeV/giphy_s.gif"
+  },
   "answer_gif": {
    "source": "giphy_still",
    "type": "image",
@@ -251,14 +261,12 @@
    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjcwZWthc3RrNnFhdDNpdXZ0cGNkYm9uN25vc3J5OGo3Ym13NXl1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WPtzThAErhBG5oXLeS/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "xThtajv4RBRzFdk6DC",
-   "user": "shadowhunters",
-   "title": "Talisman Amulet GIF by Shadowhunters",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cTY1MWFubmtzNDA3OGtlOXdqMzVoMTFsanhsbHRtbXNsM3R1cG5yYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xThtajv4RBRzFdk6DC/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/xThtajv4RBRzFdk6DC/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cTY1MWFubmtzNDA3OGtlOXdqMzVoMTFsanhsbHRtbXNsM3R1cG5yYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xThtajv4RBRzFdk6DC/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "QTgA0is1aZ3aLGBnWk",
+   "user": "flavisamurai",
+   "title": "Water Glow GIF by Flavisamurai",
+   "url": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cTY1MWFubmtzNDA3OGtlOXdqMzVoMTFsanhsbHRtbXNsM3R1cG5yYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QTgA0is1aZ3aLGBnWk/giphy_s.gif"
   }
  },
  {
@@ -732,12 +740,12 @@
   "answer_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "LBLcnE0w9muCzDS2dl",
-   "user": "woodiesofficial",
-   "title": "Green Light Friends GIF by Woodies",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Y2JqMWJodnJkdmpleWl6N3NnbDhkYjBwaXprdnJkOWN4bXBzZzN2ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LBLcnE0w9muCzDS2dl/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/LBLcnE0w9muCzDS2dl/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Y2JqMWJodnJkdmpleWl6N3NnbDhkYjBwaXprdnJkOWN4bXBzZzN2ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LBLcnE0w9muCzDS2dl/giphy_s.gif"
+   "id": "GZXrwHIrgUqt4XDBdq",
+   "user": "lucidmullet",
+   "title": "Art Glow GIF by Lucie Mullen",
+   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Y2JqMWJodnJkdmpleWl6N3NnbDhkYjBwaXprdnJkOWN4bXBzZzN2ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GZXrwHIrgUqt4XDBdq/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/GZXrwHIrgUqt4XDBdq/giphy.mp4",
+   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Y2JqMWJodnJkdmpleWl6N3NnbDhkYjBwaXprdnJkOWN4bXBzZzN2ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GZXrwHIrgUqt4XDBdq/giphy_s.gif"
   }
  },
  {
@@ -906,12 +914,12 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "HyQQb2UZsC4DhPPmyq",
-   "user": "drhuacuz",
-   "title": "Surgery GIF by Dr. Daniel Huacuz",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MW1nZGdtaXNuZjFlcGExNWk5MWN4OGt5NWJxY2NpMHdhMmF5NmJvMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/HyQQb2UZsC4DhPPmyq/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/HyQQb2UZsC4DhPPmyq/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MW1nZGdtaXNuZjFlcGExNWk5MWN4OGt5NWJxY2NpMHdhMmF5NmJvMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/HyQQb2UZsC4DhPPmyq/giphy_s.gif"
+   "id": "8mXL57FGnOqOwiQ844",
+   "user": "corycalendinemd",
+   "title": "Medical Equipment Surgical Instruments GIF by CoryCalendineMD",
+   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MW1nZGdtaXNuZjFlcGExNWk5MWN4OGt5NWJxY2NpMHdhMmF5NmJvMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mXL57FGnOqOwiQ844/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/8mXL57FGnOqOwiQ844/giphy.mp4",
+   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MW1nZGdtaXNuZjFlcGExNWk5MWN4OGt5NWJxY2NpMHdhMmF5NmJvMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mXL57FGnOqOwiQ844/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
@@ -958,6 +966,16 @@
    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnIzcDMzMmJyZ2Nqa2l4cGY3MzdjNHkxMm5wdnkxOW1vY2YyeDQyNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l1Asy0fuCfUEBgZrO/giphy.mp4",
    "clean_mp4": "https://media.giphy.com/media/l1Asy0fuCfUEBgZrO/giphy.mp4",
    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnIzcDMzMmJyZ2Nqa2l4cGY3MzdjNHkxMm5wdnkxOW1vY2YyeDQyNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l1Asy0fuCfUEBgZrO/giphy_s.gif"
+  },
+  "answer_gif": {
+   "source": "giphy",
+   "type": "gif",
+   "id": "YOvLkH17NF84nu8ZLs",
+   "user": "networker",
+   "title": "Shield Logo GIF by Networker",
+   "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NHFoZ3dmNnVvZzZrajEzc2Q0dWMyNmFzNDh2dDd4aGVrcmZnY3FiZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YOvLkH17NF84nu8ZLs/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/YOvLkH17NF84nu8ZLs/giphy.mp4",
+   "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NHFoZ3dmNnVvZzZrajEzc2Q0dWMyNmFzNDh2dDd4aGVrcmZnY3FiZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YOvLkH17NF84nu8ZLs/giphy_s.gif"
   }
  },
  {
@@ -1042,14 +1060,12 @@
    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dTJnZjZib2xtaGJrbHdiZHkxYTFpdWd1N3ZidTEwcjJtejhpdWNxeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gGYEasMER5BUy5aRce/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "xUNd9EMaEQf5uWhy5G",
-   "user": "nickrewind",
-   "title": "Journey Of Allen Strange Nicksplat GIF by NickRewind",
-   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUNd9EMaEQf5uWhy5G/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/xUNd9EMaEQf5uWhy5G/giphy.mp4",
-   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUNd9EMaEQf5uWhy5G/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "xCaCgK535QBPOxgmjS",
+   "user": "youmotioncom",
+   "title": "Animation Glowing GIF by youmotion",
+   "url": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xCaCgK535QBPOxgmjS/giphy_s.gif"
   }
  },
  {
