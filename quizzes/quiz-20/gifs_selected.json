@@ -138,14 +138,12 @@
  {
   "n": 7,
   "question_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "PwTAziKVi66FduE6Mk",
-   "user": "kinneya",
-   "title": "Iron Man Dancing GIF",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PwTAziKVi66FduE6Mk/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/PwTAziKVi66FduE6Mk/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NnB6OHJzbDk1Y2w2NGg0am9scGFsNzE2c2IyZnJ0NHdnMHZsZHVlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PwTAziKVi66FduE6Mk/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "iKVHupDYbFi6s",
+   "user": "",
+   "title": "Iron Man Cartoons Comics GIF",
+   "url": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjR1enhjYTNsdTRreDEzanExbDlwZzR0eXp2ejRwdmtwcGFkcjMzdiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iKVHupDYbFi6s/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
@@ -251,14 +249,12 @@
  {
   "n": 12,
   "question_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "xUNd9EMaEQf5uWhy5G",
-   "user": "nickrewind",
-   "title": "Journey Of Allen Strange Nicksplat GIF by NickRewind",
-   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUNd9EMaEQf5uWhy5G/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/xUNd9EMaEQf5uWhy5G/giphy.mp4",
-   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUNd9EMaEQf5uWhy5G/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "xCaCgK535QBPOxgmjS",
+   "user": "youmotioncom",
+   "title": "Animation Glowing GIF by youmotion",
+   "url": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dDFneDFvbmU0c3Q4ODN3aTQ2a3F0MGQ1eDBydnE2aDlyNzNzOGs1bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xCaCgK535QBPOxgmjS/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy_still",
@@ -364,14 +360,12 @@
  {
   "n": 17,
   "question_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "QNaFiCOM7an65lCnc7",
-   "user": "catchindeers",
-   "title": "Bow And Arrow Shot GIF by CATCHIN' DEERS",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QNaFiCOM7an65lCnc7/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/QNaFiCOM7an65lCnc7/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejR6MWMwZWx5cjJxZWg1d3licXFtMjZnZm81eGFldXIwZXdveXVrbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QNaFiCOM7an65lCnc7/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "o771nMz5i4mKxY2YeH",
+   "user": "swr-kindernetz",
+   "title": "Bow And Arrow Animation GIF by ARD Kinder und Familie",
+   "url": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1OHVkeWhrNTZocHJmMXU1d29vbThucDQxZmhzYzhseTRpdW8xamptNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/o771nMz5i4mKxY2YeH/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy_still",
@@ -384,6 +378,14 @@
  },
  {
   "n": 18,
+  "question_gif": {
+   "source": "giphy_still",
+   "type": "image",
+   "id": "WRustQ9Gsbvvf1JVy6",
+   "user": "stubhub",
+   "title": "Cartoon Megaphone GIF by StubHub",
+   "url": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym5tYXhnYmYybDByNWllemNjNXhyYXlscDAxcmxnbnpkOGt6cTZuNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WRustQ9Gsbvvf1JVy6/giphy_s.gif"
+  },
   "answer_gif": {
    "source": "giphy",
    "type": "gif",
@@ -678,6 +680,16 @@
    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1djhvZWxpYWlxcmNoOHM1MThjZHJyaDR3b2I5dWFzdGQ4bzF0dGRqdyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/S5WCI4GtTTq5v8aV7d/giphy.mp4",
    "clean_mp4": "https://media.giphy.com/media/S5WCI4GtTTq5v8aV7d/giphy.mp4",
    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1djhvZWxpYWlxcmNoOHM1MThjZHJyaDR3b2I5dWFzdGQ4bzF0dGRqdyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/S5WCI4GtTTq5v8aV7d/giphy_s.gif"
+  },
+  "answer_gif": {
+   "source": "giphy",
+   "type": "gif",
+   "id": "JNmsiyuJbIqOkS9uJ3",
+   "user": "gptv",
+   "title": "Factory Gppark GIF",
+   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cThpaHJiNHlqbjB1dzV6bWVienFhOGhsaGIxMzN5ZXY4azRleGptOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JNmsiyuJbIqOkS9uJ3/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/JNmsiyuJbIqOkS9uJ3/giphy.mp4",
+   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cThpaHJiNHlqbjB1dzV6bWVienFhOGhsaGIxMzN5ZXY4azRleGptOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JNmsiyuJbIqOkS9uJ3/giphy_s.gif"
   }
  },
  {
@@ -754,12 +766,12 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "3oxHQjRHcp4w9oi24M",
-   "user": "marvelstudios",
-   "title": "Infinity War Avengers GIF by Marvel Studios",
-   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oxHQjRHcp4w9oi24M/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/3oxHQjRHcp4w9oi24M/giphy.mp4",
-   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oxHQjRHcp4w9oi24M/giphy_s.gif"
+   "id": "MuCAiDiU062coVwEWv",
+   "user": "jenchibi",
+   "title": "Poder Infinity War GIF by JenChibi",
+   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MuCAiDiU062coVwEWv/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/MuCAiDiU062coVwEWv/giphy.mp4",
+   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ajJnbzZ1NmpyMXdrdzhqeWlsYXNobzB4cXFtZnZqYzUwd3JxbGFtcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MuCAiDiU062coVwEWv/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
@@ -1057,12 +1069,12 @@
   "answer_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "lXo8uSnIkaB9e",
-   "user": "",
-   "title": "Iron Man Marvel GIF",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/lXo8uSnIkaB9e/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnB1aHhhYm53eHh4aGJoOTduOWttaGx4OHA4MnRvanN5OGtoMG9jaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lXo8uSnIkaB9e/giphy_s.gif"
+   "id": "xUPGcxBOVVEP4oAMeY",
+   "user": "hboindia",
+   "title": "Iron Man In Suit GIF by HBO India",
+   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1aDJub2hyZWNhdjRwNTAzZDF5cWp3cm9iN3lxdjg3M2l6NXV4bW15biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUPGcxBOVVEP4oAMeY/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/xUPGcxBOVVEP4oAMeY/giphy.mp4",
+   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1aDJub2hyZWNhdjRwNTAzZDF5cWp3cm9iN3lxdjg3M2l6NXV4bW15biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUPGcxBOVVEP4oAMeY/giphy_s.gif"
   }
  },
  {
