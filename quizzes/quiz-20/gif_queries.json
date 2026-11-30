@@ -35,11 +35,12 @@
     },
     {
       "n": 4,
-      "question_query": "captain america shield",
+      "question_query": "shield spinning",
       "answer_query": "vibranium shield",
       "match": [
         "shield"
-      ]
+      ],
+      "answer_pick": "naxEtnMNyXKVItXwIV"
     },
     {
       "n": 5,
@@ -80,10 +81,13 @@
     {
       "n": 8,
       "question_query": "helicarrier",
-      "answer_query": "shield helicarrier",
+      "answer_query": "flying aircraft carrier",
       "match": [
-        "helicarrier"
-      ]
+        "helicarrier",
+        "carrier",
+        "aircraft"
+      ],
+      "question_pick": "foIXi962A5eNi"
     },
     {
       "n": 9,
@@ -95,7 +99,8 @@
         "marvel",
         "avengers",
         "mcu"
-      ]
+      ],
+      "question_pick": "pNTxtmpDVOLToFpoDp"
     },
     {
       "n": 10,
@@ -123,11 +128,13 @@
     {
       "n": 12,
       "question_query": "doctor strange magic",
-      "answer_query": "eye of agamotto",
+      "answer_query": "magic amulet glow",
       "match": [
         "agamotto",
         "magic",
-        "strange"
+        "strange",
+        "amulet",
+        "glow"
       ]
     },
     {
@@ -152,12 +159,13 @@
     },
     {
       "n": 15,
-      "question_query": "chitauri",
+      "question_query": "alien invasion",
       "answer_query": "new york city skyline",
       "match": [
         "chitauri",
         "new york",
-        "skyline"
+        "skyline",
+        "alien"
       ]
     },
     {
@@ -172,7 +180,7 @@
     {
       "n": 17,
       "question_query": "bow and arrow",
-      "answer_query": "hawkeye arrow",
+      "answer_query": "arrow hitting target",
       "match": [
         "arrow",
         "bow"
@@ -185,7 +193,8 @@
       "match": [
         "avengers",
         "assemble"
-      ]
+      ],
+      "question_pick": "6aPBWbCwAOv9krAUTZ"
     },
     {
       "n": 19,
@@ -195,7 +204,8 @@
         "rainbow",
         "bifrost",
         "asgard"
-      ]
+      ],
+      "answer_pick": "s4tt0n1r45Cyj72Qzy"
     },
     {
       "n": 20,
@@ -214,7 +224,9 @@
         "ice",
         "frozen",
         "shield"
-      ]
+      ],
+      "question_pick": "Svn3MepkKbhAfGjaQu",
+      "answer_pick": "hy70ULHF8wfBK"
     },
     {
       "n": 22,
@@ -222,7 +234,8 @@
       "answer_query": "spider-man no way home",
       "match": [
         "spider"
-      ]
+      ],
+      "answer_pick": "hfYwAbUsBkkGDzz9qy"
     },
     {
       "n": 23,
@@ -230,15 +243,19 @@
       "answer_query": "quantum physics",
       "match": [
         "quantum"
-      ]
+      ],
+      "question_pick": "AvCPKNLbH6FoI"
     },
     {
       "n": 24,
       "question_query": "asgard",
-      "answer_query": "asgard thor ragnarok",
+      "answer_query": "golden city fantasy",
       "match": [
-        "asgard"
-      ]
+        "asgard",
+        "city",
+        "golden"
+      ],
+      "question_pick": "PPJdyZu5NdAJ2JDWz6"
     },
     {
       "n": 25,
@@ -279,12 +296,14 @@
     },
     {
       "n": 29,
-      "question_query": "spaceship",
-      "answer_query": "milano guardians",
+      "question_query": "space ship launch",
+      "answer_query": "spaceship flying",
       "match": [
         "spaceship",
         "milano",
-        "guardians"
+        "guardians",
+        "ship",
+        "rocket"
       ]
     },
     {
@@ -294,7 +313,8 @@
       "match": [
         "cube",
         "tesseract"
-      ]
+      ],
+      "answer_pick": "9P1DbPcBGzFludfD8O"
     },
     {
       "n": 31,
@@ -315,18 +335,19 @@
     },
     {
       "n": 33,
-      "question_query": "time stone",
-      "answer_query": "green glow",
+      "question_query": "green crystal glowing",
+      "answer_query": "green glow magic",
       "match": [
         "time stone",
         "green",
-        "glow"
+        "glow",
+        "crystal"
       ]
     },
     {
       "n": 34,
       "question_query": "falcon bird",
-      "answer_query": "falcon wings",
+      "answer_query": "falcon flying",
       "match": [
         "falcon"
       ]
@@ -356,16 +377,19 @@
       "answer_query": "ant-man helmet",
       "match": [
         "ant"
-      ]
+      ],
+      "answer_pick": "dlxxDp5udygpOAmfHd"
     },
     {
       "n": 38,
       "question_query": "cliff mountain",
-      "answer_query": "soul stone",
+      "answer_query": "orange gem glowing",
       "match": [
         "cliff",
         "mountain",
-        "soul stone"
+        "soul stone",
+        "gem",
+        "orange"
       ]
     },
     {
@@ -381,7 +405,7 @@
     {
       "n": 40,
       "question_query": "forge sparks",
-      "answer_query": "stormbreaker",
+      "answer_query": "viking axe",
       "match": [
         "forge",
         "stormbreaker",
@@ -390,17 +414,18 @@
     },
     {
       "n": 41,
-      "question_query": "surgeon",
+      "question_query": "surgery tools",
       "answer_query": "doctor strange hands",
       "match": [
         "surgeon",
         "surgery",
-        "strange"
+        "strange",
+        "tools"
       ]
     },
     {
       "n": 42,
-      "question_query": "archery target",
+      "question_query": "archery target cartoon",
       "answer_query": "bullseye arrow",
       "match": [
         "archery",
@@ -411,8 +436,8 @@
     },
     {
       "n": 43,
-      "question_query": "eye patch",
-      "answer_query": "nick fury",
+      "question_query": "pirate eye patch cartoon",
+      "answer_query": "shield logo",
       "match": [
         "eye patch",
         "eyepatch",
@@ -440,18 +465,19 @@
     },
     {
       "n": 46,
-      "question_query": "rainbow bridge asgard",
-      "answer_query": "heimdall",
+      "question_query": "rainbow road",
+      "answer_query": "golden sword",
       "match": [
         "heimdall",
         "asgard",
-        "rainbow"
+        "rainbow",
+        "sword"
       ]
     },
     {
       "n": 47,
       "question_query": "magic portal",
-      "answer_query": "doctor strange portal",
+      "answer_query": "magic portal sparks",
       "match": [
         "portal",
         "magic",
@@ -467,7 +493,8 @@
         "iron man",
         "armor",
         "armour"
-      ]
+      ],
+      "question_pick": "fjxc129Zk98KHrt31O"
     },
     {
       "n": 49,
