@@ -140,10 +140,10 @@
   "question_gif": {
    "source": "giphy_still",
    "type": "image",
-   "id": "iKVHupDYbFi6s",
+   "id": "NaDwMulrzSnSM",
    "user": "",
-   "title": "Iron Man Cartoons Comics GIF",
-   "url": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjR1enhjYTNsdTRreDEzanExbDlwZzR0eXp2ejRwdmtwcGFkcjMzdiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iKVHupDYbFi6s/giphy_s.gif"
+   "title": "Iron Man Armor GIF",
+   "url": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGx6NHdmdnVoNGtnbnZ5ZnNuNXgwNzIzc21rbWdyZ3BsMjNpcGp3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NaDwMulrzSnSM/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
@@ -1067,14 +1067,12 @@
    "url": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1d2llZDhsMHlxYjU0ZXA4M2hmdTh4YW82ZW51eW1vbjF5ZDc2MG5mZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fjxc129Zk98KHrt31O/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "xUPGcxBOVVEP4oAMeY",
-   "user": "hboindia",
-   "title": "Iron Man In Suit GIF by HBO India",
-   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1aDJub2hyZWNhdjRwNTAzZDF5cWp3cm9iN3lxdjg3M2l6NXV4bW15biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUPGcxBOVVEP4oAMeY/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/xUPGcxBOVVEP4oAMeY/giphy.mp4",
-   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1aDJub2hyZWNhdjRwNTAzZDF5cWp3cm9iN3lxdjg3M2l6NXV4bW15biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUPGcxBOVVEP4oAMeY/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "iKVHupDYbFi6s",
+   "user": "",
+   "title": "Iron Man Cartoons Comics GIF",
+   "url": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjR1enhjYTNsdTRreDEzanExbDlwZzR0eXp2ejRwdmtwcGFkcjMzdiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iKVHupDYbFi6s/giphy_s.gif"
   }
  },
  {
