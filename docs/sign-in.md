@@ -49,3 +49,7 @@ Giulia authorised assistants on 10 Nov 2026 to renew the sign-ins themselves on 
 4. **Code:** the browser can't open `127.0.0.1`, so the page seems to hang. Read the network log instead: list requests matching `authorize-oauth-client`, open that request's response, and take the `K` field. That's the one-time code, valid for 10 minutes. Never paste it into chat, emails or files.
 5. **Step 2:** `gh workflow run sign-in.yml --ref main -f service=canva -f redirect_url="http://127.0.0.1:3001/oauth/redirect?code=<K>&state=canva"`. Its log must say "Canva sign-in complete" and "Saved repository secret `CANVA_REFRESH_TOKEN`".
 6. **Restart** any build that failed because of the expired sign-in, one at a time (docs/weekly-automation.md, section 3).
+
+## Work account (since 1 Dec 2026)
+
+Canva now signs in to Giulia's school-managed work account through the "quiz integration" app in that account's Developer Portal (`CANVA_CLIENT_ID` / `CANVA_CLIENT_SECRET` updated 1 Dec 2026). Approving the sign-in needs a browser logged in to the **work** account; the built-in browser on her Mac may still be logged in to her personal account, so check the account on the Allow page before approving. Scopes needed in the app: design:content read+write, design:meta read, asset read+write, brandtemplate:meta read, brandtemplate:content read (missing ones give `invalid_scope`).
