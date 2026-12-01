@@ -107,9 +107,12 @@ Giulia asked on 10 Nov 2026 for a weekly report, emailed to her and Shoma.
      | Total subscribers | `subs_at_end` | `subs_net` (gained `subs_gained`, lost `subs_lost`), and that against the week before (`subs_net_change`) | `target_subs` | yes / no, and the gap |
      | Watch hours | `watch_hours` this week; `watch_hours_12m_at_end` over 12 months | `watch_hours_change` | `target_watch_hours_12m` (12-month) | yes / no, and the gap |
      | Click-through rate | channel CTR, last 7 days (Studio) | against the 7 days before | 4.0% | yes / no, and the gap |
+     | Long-video CTR | long videos only, last 7 days (Studio > Analytics > Content, Videos tab, or the per-video table summed: clicks ÷ impressions) | against the 7 days before | 4.0% | yes / no, and the gap |
 
+     Shorts get thumbnail impressions in search at well under 1% CTR (about 0.5% over the 28 days to 30 Nov), which pulls the channel figure down, so judge the 4% target on the long-video row and show the channel row for context (1 Dec 2026).
    - **Then a 2–3 line summary** of how the channel is tracking against the forecast targets. If any row is behind, say plainly what will change next week to close the gap (one or two specific actions, e.g. which test, which topic, which retention fix) and when we expect to see it in the numbers. Don't invent or round numbers in our favour.
    - Headline numbers per video and Short.
+   - **Where the clicks are lost** (1 Dec 2026): for each long video, impressions and CTR by traffic source (Suggested, Browse, Search), and for the video with the most Suggested impressions, the top suggesting videos (Traffic source > Suggested videos). Note when our thumbnail sits next to bigger channels on the same topic.
    - Each A/B result (Quiz #10 = title-only test; Quiz #11 onwards = title and thumbnail), with what won and by how much.
    - Difficulty and retention, with a recommendation: keep or change (e.g. fandom quizzes hard vs medium).
    - **Thumbnail and hook changes based on the data:** the next single thing to test (colour, format, style, fonts or hook), with the reason.
