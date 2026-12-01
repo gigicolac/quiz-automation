@@ -1,0 +1,350 @@
+{
+ "id": "quiz-20",
+ "number": 20,
+ "series": "Marvel",
+ "category": "Fandom",
+ "topic": "Marvel (Marvel Cinematic Universe)",
+ "difficulty": "medium",
+ "title": "How Well Do You REALLY Know Marvel? 🦸 50 Marvel Trivia Questions | Marvel Quiz #20",
+ "title_b_variant": "Do You REALLY Know {series}? Most People Can't Score 40/{count} 🧠 | Quiz #{number}",
+ "description_hook": "🦸 Warm up for Avengers: Doomsday with 50 Marvel questions that'll sort the true believers from the casual fans.",
+ "thumbnail_tagline": "Only REAL fans would know",
+ "tags": [
+  "marvel quiz",
+  "marvel trivia",
+  "mcu quiz",
+  "marvel trivia questions",
+  "avengers quiz",
+  "how well do you know marvel",
+  "marvel cinematic universe",
+  "avengers doomsday",
+  "superhero quiz",
+  "marvel fan quiz",
+  "movie quiz",
+  "fandom quiz"
+ ],
+ "tags_research": "30 Nov 2026: vidIQ has 4 credits (a search costs 5; renews 14 Dec), TubeAlfred has 0 credits and the Google/YouTube suggest endpoint is blocked from the cloud shell, so tags are the topic's standard search terms plus 'avengers doomsday' (in cinemas 18 Dec 2026, confirmed by web search: marvel.com, Disney). Topic chosen from current trends: the holiday 2026 film slate is led by Avengers: Doomsday. 'How well do you know X?' fandom title from the 1M+ pattern (WhizQuizz 48j1845B3Zo 1.2M). Not checked against search volume; re-check when vidIQ renews.",
+ "status": "questions_written",
+ "review": {
+  "questions": {
+   "decision": "auto-approved",
+   "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 30 Nov 2026 (weekly run). Medium, what a real fan of the films knows; hardest Q36-50. Avoids the Marvel questions already in Quiz #12 (first MCU film, Mjolnir's name, Wakanda's name, number of Infinity Stones, Groot's words). Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led; Q1 near-certain (the Hulk), Q2 famous with a fun reveal (Thanos and the snap), Q3 a 'did you know?' twist (Ant-Man can also grow giant). Most recognisable picture at Q10 (dancing Baby Groot). Pictures lean on CGI characters (Hulk, Thanos, Groot, Rocket, Ultron), masked heroes and objects (shield, gauntlet, helmets) so actors' faces can be avoided; every row still needs the face check. Q49 ties in with Avengers: Doomsday (18 Dec 2026)."
+  },
+  "video_rework": {
+   "date": "2026-12-01",
+   "by": "Claude (automated progress check)",
+   "note": "Not approved. Full GIF check of Build video run 46402621350 (release quiz-20-preview-43; report otherwise fine: 4K, 937.1 s, 50+50 segments, voice -20.0 dB, music -35.7 dB, peak -0.3 dB, one 0.3 s outro timing note) found clear real faces in Q07, Q11, Q12, Q14, Q17, Q18, Q35, Q40, Q43, A05, A17, A23, A31, A39, A41, A42, A45 and A48. Replacement picks pushed in gif_queries.json and Find GIFs rerun; rebuild with `gh workflow run build-video.yml --ref claude/quiz-20 -f quiz=quiz-20` once no other Build video run is in progress, then do the full GIF check again (the new picks were chosen by title because Giphy is blocked from the cloud shell). Second check, 1 Dec 2026: full GIF check of rebuild run 46465053543 (release quiz-20-preview-45; report fine: 4K 3840x2160, 937.1 s, 50+50 segments plus intro, rules and outro, voice -20.0 dB, music -35.7 dB, peak -0.3 dB, one 0.3 s outro timing note). The earlier face problems are fixed, but six slots still need new picks: A09 (pop-art Black Panther carrying a political '#NODAPL' hashtag), Q11 (shows Rocket for the Star-Lord question, same clip as Q06), A14 (blank node-editor screenshot, not J.A.R.V.I.S.), A26 (Spanish 'runas' stones advert with a web address, not the Mind Stone), A37 (realistic sculpted human face on an Ant-Man bust) and A43 (an unrelated Spanish company shield badge, not S.H.I.E.L.D.). New queries pushed for those six; Find GIFs reruns, then rebuild and check again."
+  },
+  "video": {
+   "decision": "approved",
+   "by": "Claude (automated, per Giulia)",
+   "date": "2026-12-01",
+   "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 46499760938 (third build, after the 1 Dec fixes for A09, Q11, A14, A26, A37 and A43) succeeded: 4K 3840x2160, 937.1 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.7 dB, peak -0.3 dB; one minor warning (outro2 starts 0.3 s late). Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped and tiled into four sheets of 25: Marvel CGI and animation (Hulk, Iron Man, Groot, Rocket, Thanos, Ultron, Galactus, Doctor Doom), masked or costumed heroes, cartoons, objects and scenery; no close-up real faces or unsuitable content. All six slots flagged in the second check are fixed: A09 cartoon panther, Q11 cartoon cassette tape, A14 cartoon 'Virtual Assistants' screen, A26 green gem tiles, A37 cartoon ants, A43 cartoon spy with magnifying glass. Continuous 1 fps strips checked for A14, A25 and A27: A25 (Cloak of Levitation) is a dark, hooded torso with no face visible; A27 (Captain Marvel) is line-art cartoon portraits, a drawing rather than a photo, so fine under the runbook's cartoon rule; A14 is cartoon throughout. A13 and A19 show tiny distant figures or figures from behind, A44 only legs, Q47 a 3D cartoon character. Spot-checked full frames: intro, Q11, Q25/A25 and outro; text fits its boxes. Thumbnails A and B checked: heading 'Marvel Quiz #20' and hooks 'Only REAL fans would know' / 'Can you score 40+?' full width in Nunito Sans Bold / Tinos Italic; collage of Hulk, web, cartoon panther, Thor scene, target, Captain America shield, cartoons and objects, suitable.",
+   "source_commit": "4dbf595",
+   "duration_s": 937.1,
+   "release_tag": "quiz-20-preview-46"
+  }
+ },
+ "questions": [
+  {
+   "n": 1,
+   "question": "Which green hero turns huge when he gets angry?",
+   "answer": "The Hulk! 💚",
+   "reveal": "His secret, he says in The Avengers: 'I'm always angry.'"
+  },
+  {
+   "n": 2,
+   "question": "Which purple villain wears the Infinity Gauntlet?",
+   "answer": "Thanos! 🟣",
+   "reveal": "He wiped out half of all life with a single snap."
+  },
+  {
+   "n": 3,
+   "question": "Which hero can shrink to the size of an ant?",
+   "answer": "Ant-Man! 🐜",
+   "reveal": "He can grow too: in Civil War he became Giant-Man."
+  },
+  {
+   "n": 4,
+   "question": "What is Captain America's shield made of?",
+   "answer": "Vibranium! 🛡️",
+   "reveal": "The same metal is woven into Black Panther's suit."
+  },
+  {
+   "n": 5,
+   "question": "What does Spider-Man shoot from his wrists?",
+   "answer": "Webs! 🕸️",
+   "reveal": "In the MCU, Peter Parker builds his own web-shooters."
+  },
+  {
+   "n": 6,
+   "question": "Which Guardian of the Galaxy is a talking raccoon?",
+   "answer": "Rocket! 🦝",
+   "reveal": "Rocket hates being called a raccoon."
+  },
+  {
+   "n": 7,
+   "question": "What colours is Iron Man's famous suit?",
+   "answer": "Red and gold! 🦾",
+   "reveal": "His very first suit, built in a cave, was plain grey metal."
+  },
+  {
+   "n": 8,
+   "question": "What is S.H.I.E.L.D.'s giant flying aircraft carrier called?",
+   "answer": "The Helicarrier! 🛳️",
+   "reveal": "It stays in the air on four huge rotors."
+  },
+  {
+   "n": 9,
+   "question": "Which superhero is also the King of Wakanda?",
+   "answer": "Black Panther! 🐾",
+   "reveal": "His suit can soak up energy from hits and fire it back."
+  },
+  {
+   "n": 10,
+   "question": "Which tree-like Guardian dances as a baby in a pot?",
+   "answer": "Groot! 🌱",
+   "reveal": "Baby Groot first danced at the end of Guardians of the Galaxy (2014)."
+  },
+  {
+   "n": 11,
+   "question": "What superhero name does Peter Quill go by?",
+   "answer": "Star-Lord! 🎧",
+   "reveal": "He listens to his mum's 'Awesome Mix' tapes on a Walkman."
+  },
+  {
+   "n": 12,
+   "question": "What magical amulet does Doctor Strange wear around his neck?",
+   "answer": "The Eye of Agamotto! 👁️",
+   "reveal": "It holds the Time Stone."
+  },
+  {
+   "n": 13,
+   "question": "Which Avenger is the god of thunder?",
+   "answer": "Thor! ⚡",
+   "reveal": "In Thor: Ragnarok he loses an eye in his fight with Hela."
+  },
+  {
+   "n": 14,
+   "question": "What is the name of Tony Stark's AI helper in the early films?",
+   "answer": "J.A.R.V.I.S.! 🤖",
+   "reveal": "J.A.R.V.I.S. later became part of the Avenger called Vision."
+  },
+  {
+   "n": 15,
+   "question": "Which city do aliens attack in The Avengers (2012)?",
+   "answer": "New York! 🗽",
+   "reveal": "The alien army is called the Chitauri."
+  },
+  {
+   "n": 16,
+   "question": "What is Black Widow's real name?",
+   "answer": "Natasha Romanoff! 🕷️",
+   "reveal": "She first appeared in Iron Man 2."
+  },
+  {
+   "n": 17,
+   "question": "Which Avenger fights with a bow and arrows?",
+   "answer": "Hawkeye! 🏹",
+   "reveal": "In the Hawkeye series, he's racing to get home for Christmas."
+  },
+  {
+   "n": 18,
+   "question": "What does Captain America finally shout in Endgame's big battle?",
+   "answer": "Avengers… assemble! 📣",
+   "reveal": "Fans waited 11 years for him to say it on screen."
+  },
+  {
+   "n": 19,
+   "question": "What is Asgard's rainbow bridge called?",
+   "answer": "The Bifrost! 🌈",
+   "reveal": "Bifrost travel leaves swirly patterns burnt into the ground."
+  },
+  {
+   "n": 20,
+   "question": "Which Avengers villain is a robot built by Tony Stark?",
+   "answer": "Ultron! 🤖",
+   "reveal": "Tony and Bruce Banner built him to protect Earth. It didn't go to plan."
+  },
+  {
+   "n": 21,
+   "question": "What is Captain America's real name?",
+   "answer": "Steve Rogers! 🛡️",
+   "reveal": "He was frozen in ice for nearly 70 years."
+  },
+  {
+   "n": 22,
+   "question": "Which film brought three Spider-Men together?",
+   "answer": "Spider-Man: No Way Home! 🕸️",
+   "reveal": "It came out in December 2021."
+  },
+  {
+   "n": 23,
+   "question": "Which tiny world can Ant-Man shrink down into?",
+   "answer": "The Quantum Realm! ⚛️",
+   "reveal": "It's how the Avengers travel back in time in Endgame."
+  },
+  {
+   "n": 24,
+   "question": "What is the name of Thor's home world?",
+   "answer": "Asgard! 🏰",
+   "reveal": "It was destroyed in Thor: Ragnarok."
+  },
+  {
+   "n": 25,
+   "question": "What is Doctor Strange's red flying cape called?",
+   "answer": "The Cloak of Levitation! 🧣",
+   "reveal": "It has a mind of its own and picks its owner."
+  },
+  {
+   "n": 26,
+   "question": "Which Infinity Stone sits in Vision's forehead?",
+   "answer": "The Mind Stone! 💛",
+   "reveal": "It's the yellow stone."
+  },
+  {
+   "n": 27,
+   "question": "Which hero is the former Air Force pilot Carol Danvers?",
+   "answer": "Captain Marvel! ✨",
+   "reveal": "Her powers came from an engine powered by the Space Stone."
+  },
+  {
+   "n": 28,
+   "question": "What is the Hulk's real name?",
+   "answer": "Bruce Banner! 🧪",
+   "reveal": "In Endgame he becomes 'Professor Hulk', with Banner's brains."
+  },
+  {
+   "n": 29,
+   "question": "What is the name of the Guardians' spaceship?",
+   "answer": "The Milano! 🚀",
+   "reveal": "Peter Quill named it after his childhood crush, actress Alyssa Milano."
+  },
+  {
+   "n": 30,
+   "question": "Which Infinity Stone is hidden inside the Tesseract?",
+   "answer": "The Space Stone! 💙",
+   "reveal": "The Tesseract first showed up in a post-credits scene in Thor (2011)."
+  },
+  {
+   "n": 31,
+   "question": "What is the name of Tony Stark's company?",
+   "answer": "Stark Industries! 🏭",
+   "reveal": "It started out making weapons."
+  },
+  {
+   "n": 32,
+   "question": "Which living planet is Star-Lord's father?",
+   "answer": "Ego! 🌍",
+   "reveal": "Ego's planet has a giant brain at its core."
+  },
+  {
+   "n": 33,
+   "question": "What colour is the Time Stone?",
+   "answer": "Green! 💚",
+   "reveal": "Doctor Strange gives it away to save Tony Stark's life."
+  },
+  {
+   "n": 34,
+   "question": "Who takes Captain America's shield at the end of Endgame?",
+   "answer": "Sam Wilson, the Falcon! 🦅",
+   "reveal": "He officially becomes Captain America in The Falcon and the Winter Soldier."
+  },
+  {
+   "n": 35,
+   "question": "In which film did Thanos snap his fingers?",
+   "answer": "Avengers: Infinity War! 🫰",
+   "reveal": "The 2018 film ended with half of all life turning to dust."
+  },
+  {
+   "n": 36,
+   "question": "How many years pass between the snap and Endgame's time heist?",
+   "answer": "Five! ⏳",
+   "reveal": "The film flashes up 'Five years later'."
+  },
+  {
+   "n": 37,
+   "question": "What is Ant-Man's real name?",
+   "answer": "Scott Lang! 🐜",
+   "reveal": "He's a former burglar trained by the first Ant-Man, Hank Pym."
+  },
+  {
+   "n": 38,
+   "question": "Which Infinity Stone is hidden on the planet Vormir?",
+   "answer": "The Soul Stone! 🧡",
+   "reveal": "It can only be won by giving up someone you love."
+  },
+  {
+   "n": 39,
+   "question": "What are the shape-shifting aliens in Captain Marvel called?",
+   "answer": "The Skrulls! 👽",
+   "reveal": "Their leader Talos becomes an ally of Nick Fury."
+  },
+  {
+   "n": 40,
+   "question": "What is the name of Thor's axe, made in Infinity War?",
+   "answer": "Stormbreaker! 🪓",
+   "reveal": "It was forged in Nidavellir with the power of a neutron star."
+  },
+  {
+   "n": 41,
+   "question": "What was Doctor Strange's job before he learned magic?",
+   "answer": "A neurosurgeon! 🧠",
+   "reveal": "A car crash damaged his hands and sent him looking for a cure."
+  },
+  {
+   "n": 42,
+   "question": "What is Hawkeye's real name?",
+   "answer": "Clint Barton! 🏹",
+   "reveal": "His secret family farm is revealed in Age of Ultron."
+  },
+  {
+   "n": 43,
+   "question": "Who is the eyepatch-wearing director of S.H.I.E.L.D.?",
+   "answer": "Nick Fury! 🏴‍☠️",
+   "reveal": "He first appeared in Iron Man's post-credits scene in 2008."
+  },
+  {
+   "n": 44,
+   "question": "What kind of creature is Goose, the 'cat' in Captain Marvel?",
+   "answer": "A Flerken! 🐱",
+   "reveal": "Goose has tentacles in its mouth and swallows the Tesseract."
+  },
+  {
+   "n": 45,
+   "question": "In which year did the first Avengers team-up film come out?",
+   "answer": "2012! 📅",
+   "reveal": "It was the first Marvel film to make over $1 billion."
+  },
+  {
+   "n": 46,
+   "question": "Who guards Asgard's Bifrost bridge?",
+   "answer": "Heimdall! 👁️",
+   "reveal": "He can see and hear almost anything across the Nine Realms."
+  },
+  {
+   "n": 47,
+   "question": "What is Doctor Strange's New York home called?",
+   "answer": "The Sanctum Sanctorum! 🏛️",
+   "reveal": "Its address is 177A Bleecker Street."
+  },
+  {
+   "n": 48,
+   "question": "In Endgame, which Iron Man suit number does Tony wear?",
+   "answer": "Mark 85! 🦾",
+   "reveal": "Its nanotech can form weapons out of thin air."
+  },
+  {
+   "n": 49,
+   "question": "Which comic villain is Avengers: Doomsday named after?",
+   "answer": "Doctor Doom! 🟢",
+   "reveal": "Avengers: Doomsday hits cinemas this December."
+  },
+  {
+   "n": 50,
+   "question": "Which was the first superhero film nominated for Best Picture?",
+   "answer": "Black Panther! 🏆",
+   "reveal": "It won three Oscars: costume design, music and production design."
+  }
+ ]
+}

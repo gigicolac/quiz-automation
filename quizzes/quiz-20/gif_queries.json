@@ -1,0 +1,570 @@
+{
+  "allow_branded": true,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "hulk smash",
+      "answer_query": "hulk",
+      "match": [
+        "hulk",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 2,
+      "question_query": "infinity gauntlet",
+      "answer_query": "thanos snap",
+      "match": [
+        "thanos",
+        "gauntlet",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 3,
+      "question_query": "ant-man shrink",
+      "answer_query": "ant-man giant",
+      "match": [
+        "giant",
+        "ant"
+      ]
+    },
+    {
+      "n": 4,
+      "question_query": "shield spinning",
+      "answer_query": "vibranium shield",
+      "match": [
+        "shield"
+      ],
+      "answer_pick": "naxEtnMNyXKVItXwIV",
+      "question_pick": "9Drin4PQd3A9MFVyeV"
+    },
+    {
+      "n": 5,
+      "question_query": "spider-man swing",
+      "answer_query": "spider web",
+      "match": [
+        "spider-man",
+        "spiderman",
+        "web",
+        "marvel",
+        "avengers",
+        "mcu"
+      ],
+      "question_pick": "wuU9Hvp5wF7xe"
+    },
+    {
+      "n": 6,
+      "question_query": "rocket raccoon",
+      "answer_query": "rocket raccoon",
+      "match": [
+        "rocket",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 7,
+      "question_query": "iron man lego",
+      "answer_query": "iron man flying",
+      "match": [
+        "iron man",
+        "ironman",
+        "marvel",
+        "avengers",
+        "mcu",
+        "lego"
+      ],
+      "answer_pick": "10rOH7hQgTey4",
+      "question_pick": "NaDwMulrzSnSM"
+    },
+    {
+      "n": 8,
+      "question_query": "helicarrier",
+      "answer_query": "flying aircraft carrier",
+      "match": [
+        "helicarrier",
+        "carrier",
+        "aircraft"
+      ],
+      "question_pick": "foIXi962A5eNi"
+    },
+    {
+      "n": 9,
+      "question_query": "wakanda",
+      "answer_query": "black panther cartoon",
+      "match": [
+        "black panther",
+        "wakanda",
+        "marvel",
+        "avengers",
+        "mcu",
+        "panther"
+      ],
+      "question_pick": "pNTxtmpDVOLToFpoDp"
+    },
+    {
+      "n": 10,
+      "question_query": "groot",
+      "answer_query": "baby groot dancing",
+      "match": [
+        "groot",
+        "marvel",
+        "avengers",
+        "mcu"
+      ]
+    },
+    {
+      "n": 11,
+      "question_query": "cassette tape cartoon",
+      "answer_query": "star-lord walkman",
+      "match": [
+        "guardians",
+        "star-lord",
+        "star lord",
+        "starlord",
+        "walkman",
+        "rocket",
+        "raccoon",
+        "cassette",
+        "tape"
+      ],
+      "answer_pick": "ictcAoyNvA5EAzV4wi",
+      "question_pick": "3ov9k6s92LB9tkDUcg"
+    },
+    {
+      "n": 12,
+      "question_query": "magic portal sparks",
+      "answer_query": "magic amulet glow",
+      "match": [
+        "agamotto",
+        "magic",
+        "strange",
+        "amulet",
+        "glow",
+        "portal"
+      ],
+      "answer_pick": "QTgA0is1aZ3aLGBnWk",
+      "question_pick": "xCaCgK535QBPOxgmjS"
+    },
+    {
+      "n": 13,
+      "question_query": "lightning",
+      "answer_query": "mjolnir lightning",
+      "match": [
+        "lightning",
+        "mjolnir",
+        "thor"
+      ]
+    },
+    {
+      "n": 14,
+      "question_query": "hologram interface",
+      "answer_query": "robot assistant cartoon",
+      "match": [
+        "hologram",
+        "jarvis",
+        "interface",
+        "robot"
+      ]
+    },
+    {
+      "n": 15,
+      "question_query": "alien invasion",
+      "answer_query": "new york city skyline",
+      "match": [
+        "chitauri",
+        "new york",
+        "skyline",
+        "alien"
+      ]
+    },
+    {
+      "n": 16,
+      "question_query": "black widow spider",
+      "answer_query": "spider web",
+      "match": [
+        "spider",
+        "widow"
+      ]
+    },
+    {
+      "n": 17,
+      "question_query": "bow and arrow cartoon",
+      "answer_query": "arrow hitting target",
+      "match": [
+        "arrow",
+        "bow"
+      ],
+      "answer_pick": "TqN4Zy26L7wjtriu2u",
+      "question_pick": "o771nMz5i4mKxY2YeH"
+    },
+    {
+      "n": 18,
+      "question_query": "megaphone cartoon",
+      "answer_query": "avengers logo",
+      "match": [
+        "avengers",
+        "assemble",
+        "megaphone"
+      ],
+      "answer_pick": "PmFpJVVXjbZl4iRwWK",
+      "question_pick": "WRustQ9Gsbvvf1JVy6"
+    },
+    {
+      "n": 19,
+      "question_query": "rainbow bridge",
+      "answer_query": "bifrost",
+      "match": [
+        "rainbow",
+        "bifrost",
+        "asgard"
+      ],
+      "answer_pick": "s4tt0n1r45Cyj72Qzy"
+    },
+    {
+      "n": 20,
+      "question_query": "evil robot",
+      "answer_query": "ultron",
+      "match": [
+        "robot",
+        "ultron"
+      ]
+    },
+    {
+      "n": 21,
+      "question_query": "frozen ice",
+      "answer_query": "captain america shield",
+      "match": [
+        "ice",
+        "frozen",
+        "shield"
+      ],
+      "question_pick": "Svn3MepkKbhAfGjaQu",
+      "answer_pick": "hy70ULHF8wfBK"
+    },
+    {
+      "n": 22,
+      "question_query": "spider-man multiverse",
+      "answer_query": "spider-man no way home",
+      "match": [
+        "spider"
+      ],
+      "answer_pick": "hfYwAbUsBkkGDzz9qy"
+    },
+    {
+      "n": 23,
+      "question_query": "quantum realm",
+      "answer_query": "quantum physics",
+      "match": [
+        "quantum"
+      ],
+      "question_pick": "AvCPKNLbH6FoI",
+      "answer_pick": "OZCZRFgOx9nGxd0XQf"
+    },
+    {
+      "n": 24,
+      "question_query": "asgard",
+      "answer_query": "golden city fantasy",
+      "match": [
+        "asgard",
+        "city",
+        "golden"
+      ],
+      "question_pick": "PPJdyZu5NdAJ2JDWz6"
+    },
+    {
+      "n": 25,
+      "question_query": "flying cape",
+      "answer_query": "cloak of levitation",
+      "match": [
+        "cape",
+        "cloak"
+      ]
+    },
+    {
+      "n": 26,
+      "question_query": "infinity stones",
+      "answer_query": "yellow gem glowing",
+      "match": [
+        "stone",
+        "infinity",
+        "gem",
+        "glow",
+        "crystal"
+      ],
+      "answer_pick": "6bdhSOUDd3S8FhxwTp"
+    },
+    {
+      "n": 27,
+      "question_query": "fighter jet",
+      "answer_query": "captain marvel animated",
+      "match": [
+        "jet",
+        "captain marvel"
+      ]
+    },
+    {
+      "n": 28,
+      "question_query": "science lab",
+      "answer_query": "hulk",
+      "match": [
+        "lab",
+        "science",
+        "hulk"
+      ]
+    },
+    {
+      "n": 29,
+      "question_query": "space ship launch",
+      "answer_query": "spaceship flying",
+      "match": [
+        "spaceship",
+        "milano",
+        "guardians",
+        "ship",
+        "rocket"
+      ]
+    },
+    {
+      "n": 30,
+      "question_query": "glowing cube",
+      "answer_query": "tesseract",
+      "match": [
+        "cube",
+        "tesseract"
+      ],
+      "answer_pick": "9P1DbPcBGzFludfD8O"
+    },
+    {
+      "n": 31,
+      "question_query": "factory",
+      "answer_query": "factory cartoon",
+      "match": [
+        "factory",
+        "stark",
+        "logo"
+      ],
+      "question_pick": "S5WCI4GtTTq5v8aV7d"
+    },
+    {
+      "n": 32,
+      "question_query": "planet space",
+      "answer_query": "ego living planet",
+      "match": [
+        "planet"
+      ]
+    },
+    {
+      "n": 33,
+      "question_query": "green crystal glowing",
+      "answer_query": "green glow magic",
+      "match": [
+        "time stone",
+        "green",
+        "glow",
+        "crystal"
+      ],
+      "answer_pick": "GZXrwHIrgUqt4XDBdq"
+    },
+    {
+      "n": 34,
+      "question_query": "falcon bird",
+      "answer_query": "falcon flying",
+      "match": [
+        "falcon"
+      ]
+    },
+    {
+      "n": 35,
+      "question_query": "infinity gauntlet",
+      "answer_query": "thanos snap dust",
+      "match": [
+        "infinity war",
+        "thanos",
+        "dust",
+        "gauntlet"
+      ],
+      "answer_pick": "iIFS20pNoCg1EEVodC",
+      "question_pick": "MuCAiDiU062coVwEWv"
+    },
+    {
+      "n": 36,
+      "question_query": "hourglass",
+      "answer_query": "time travel",
+      "match": [
+        "hourglass",
+        "time"
+      ]
+    },
+    {
+      "n": 37,
+      "question_query": "ant",
+      "answer_query": "ant cartoon",
+      "match": [
+        "ant",
+        "cartoon"
+      ]
+    },
+    {
+      "n": 38,
+      "question_query": "cliff mountain",
+      "answer_query": "orange gem glowing",
+      "match": [
+        "cliff",
+        "mountain",
+        "soul stone",
+        "gem",
+        "orange"
+      ]
+    },
+    {
+      "n": 39,
+      "question_query": "shape shift",
+      "answer_query": "green alien cartoon",
+      "match": [
+        "shape",
+        "shift",
+        "skrull",
+        "alien"
+      ],
+      "question_pick": "l1J9Nnq5rGDHnJXYA"
+    },
+    {
+      "n": 40,
+      "question_query": "molten metal",
+      "answer_query": "viking axe",
+      "match": [
+        "forge",
+        "stormbreaker",
+        "axe",
+        "molten",
+        "metal"
+      ],
+      "answer_pick": "ZXAy7FfBNtZDgOt4jS"
+    },
+    {
+      "n": 41,
+      "question_query": "surgery tools",
+      "answer_query": "brain cartoon",
+      "match": [
+        "surgeon",
+        "surgery",
+        "strange",
+        "tools",
+        "brain"
+      ],
+      "question_pick": "8mXL57FGnOqOwiQ844"
+    },
+    {
+      "n": 42,
+      "question_query": "archery target cartoon",
+      "answer_query": "bullseye arrow",
+      "match": [
+        "archery",
+        "target",
+        "bullseye",
+        "arrow"
+      ],
+      "answer_pick": "eQhB7upJfulGTSepH2",
+      "question_pick": "spG6XJgqavFmFwhR54"
+    },
+    {
+      "n": 43,
+      "question_query": "pirate eye patch cartoon",
+      "answer_query": "spy cartoon",
+      "match": [
+        "eye patch",
+        "eyepatch",
+        "fury",
+        "pirate",
+        "spy",
+        "agent"
+      ],
+      "question_pick": "qhm2LMnUoYXTooklyj"
+    },
+    {
+      "n": 44,
+      "question_query": "orange cat",
+      "answer_query": "flerken goose",
+      "match": [
+        "cat",
+        "goose",
+        "flerken"
+      ]
+    },
+    {
+      "n": 45,
+      "question_query": "avengers logo",
+      "answer_query": "calendar pages",
+      "match": [
+        "avengers",
+        "calendar"
+      ],
+      "question_pick": "PmFpJVVXjbZl4iRwWK"
+    },
+    {
+      "n": 46,
+      "question_query": "rainbow road",
+      "answer_query": "golden sword",
+      "match": [
+        "heimdall",
+        "asgard",
+        "rainbow",
+        "sword"
+      ]
+    },
+    {
+      "n": 47,
+      "question_query": "magic portal",
+      "answer_query": "magic portal sparks",
+      "match": [
+        "portal",
+        "magic",
+        "strange"
+      ],
+      "answer_pick": "xCaCgK535QBPOxgmjS"
+    },
+    {
+      "n": 48,
+      "question_query": "nanotech",
+      "answer_query": "arc reactor",
+      "match": [
+        "nanotech",
+        "iron man",
+        "armor",
+        "armour",
+        "toy",
+        "arc reactor",
+        "reactor"
+      ],
+      "question_pick": "fjxc129Zk98KHrt31O",
+      "answer_pick": "iKVHupDYbFi6s"
+    },
+    {
+      "n": 49,
+      "question_query": "metal mask",
+      "answer_query": "doctor doom",
+      "match": [
+        "mask",
+        "doom"
+      ]
+    },
+    {
+      "n": 50,
+      "question_query": "oscar trophy",
+      "answer_query": "black panther",
+      "match": [
+        "oscar",
+        "trophy",
+        "black panther",
+        "wakanda"
+      ]
+    }
+  ]
+}
