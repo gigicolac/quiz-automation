@@ -1,0 +1,52 @@
+{
+  "quiz": "quiz-19",
+  "channel": {
+    "id": "UCbP3HMh1h7XAWUruf_M8n7g",
+    "title": "One More Quiz!"
+  },
+  "status": "scheduled",
+  "started_at": "2026-12-01T09:44:32.036264+00:00",
+  "title": "How Well Do You REALLY Know General Knowledge? 🧠 50 Questions Everyone Should Know | Quiz #19",
+  "intended_publish_at": "2026-12-03T20:00:00Z",
+  "publish_at_local": {
+    "US Eastern": "Thu 03 Dec 2026 15:00 EST",
+    "Sydney": "Fri 04 Dec 2026 07:00 AEDT"
+  },
+  "release_tag": "quiz-19-preview-42",
+  "playlist": "General Knowledge Quizzes",
+  "problems": "0:19 In which country would you find the Great Wall?\n0:37 Which famous Australian building looks like giant sails?\n0:56 In which Italian city does a famous tower lean?\n1:14 What do caterpillars turn into?\n1:34 What is the largest continent?\n1:53 Which film features a snow queen named Elsa?\n2:11 In which country would you find the Taj Mahal?\n2:30 How many legs does an insect have?\n2:47 Which planet has a giant storm called the Great Red Spot?\n3:03 Which movie features a lion cub named Simba?\n3:20 What is the giant statue with open arms above Rio de Janeiro?\n3:37 Which gas do plants take in from the air?\n3:56 Which country is shaped like a boot?\n4:13 Which film features a blue genie who grants three wishes?\n4:33 What is the capital city of Spain?\n4:50 What do you call a baby kangaroo?\n5:07 In which US city is the Golden Gate Bridge?\n5:25 In which film does a little robot clean up an empty Earth?\n5:44 What is the largest organ of the human body?\n6:03 Which country's flag is a red circle on white?\n6:21 How many years are in a millennium?\n6:42 Which wizarding school does Harry Potter attend?\n6:59 In which country would you find the ancient city of Petra?\n7:17 At what temperature in Fahrenheit does water freeze?\n7:35 Which instrument has 88 keys?\n7:53 How many players from each team are on a basketball court?\n8:12 What is the capital city of Egypt?\n8:31 Which bird can't fly but is the fastest runner on two legs?\n8:48 In which city is the Burj Khalifa, the world's tallest building?\n9:06 In The Wizard of Oz, what colour are Dorothy's magic slippers?\n9:22 How many sides does an octagon have?\n9:39 What is the largest island in the world?\n9:56 What do you call a scientist who studies rocks?\n10:14 Which famous bike race is held in France every July?\n10:31 Which Paris museum is home to the Mona Lisa?\n10:50 Which country has the most islands in the world?\n11:07 What is the longest river in Africa?\n11:23 In which city is the ancient Acropolis?\n11:41 Which planet spins the opposite way to most others?\n11:58 Which 2009 film is the highest-grossing film of all time?\n12:16 What is the currency of Japan?\n12:34 Which famous wall in Germany fell in 1989?\n12:52 What is the deepest ocean trench on Earth?\n13:09 What is the capital city of Turkey?\n13:28 What is the tallest waterfall in the world?\n13:45 Which element has the chemical symbol Fe?\n14:03 Which city was once called New Amsterdam?\n14:20 In which film does a giant shark terrorise Amity Island?\n14:38 What is the largest moon in our solar system?\n14:54 What is the world's longest mountain range on land?",
+  "steps": {
+    "captions": "uploaded",
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+      "title": "General Knowledge Quizzes",
+      "created": false
+    }
+  },
+  "video_id": "2VUcJvEmomA",
+  "url": "https://youtu.be/2VUcJvEmomA",
+  "upload_completed_at": "2026-12-01T09:44:46Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: General Knowledge Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know General Knowledge? 🧠 50 Questions Everyone Should Know | Quiz #19 + thumbnail A | Think You REALLY Know General Knowledge? 🤔 Prove It in 50 Questions | Quiz #19 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2026-12-03T20:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-03T20:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-01T09:45:52Z"
+}
