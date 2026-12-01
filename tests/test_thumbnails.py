@@ -34,6 +34,26 @@ class Thumbnails(unittest.TestCase):
             self.assertLessEqual(n, mt.MAX_BYTES)
 
 
+    def test_picked_tiles_come_first(self):
+        gifs = [{"n": i, "answer_gif": {"type": "image", "url": f"https://x/{i}.jpg"}} for i in range(1, 51)]
+        out = mt.tile_sources(gifs, picks=[7, 3, 99])
+        self.assertEqual(out[:2], ["https://x/7.jpg", "https://x/3.jpg"])
+        self.assertEqual(len(out), 12)
+        self.assertEqual(len(set(out)), 12)
+
+    def test_grid4_with_badge_is_2560x1440_and_under_2mb(self):
+        img = mt.render({"series": "Marvel", "number": 20}, self.tiles(), "red", "Can you score 40+?",
+                        "grid4", "50 QUESTIONS")
+        self.assertEqual(img.size, (2560, 1440))
+        # the badge sits in the middle of the picture row, in its yellow
+        mid = img.crop((0, mt.TOP, mt.W, mt.BOTTOM))
+        yellow = dict((c, n) for n, c in mid.getcolors(1 << 22)).get((255, 204, 0), 0)
+        self.assertGreater(yellow, 10000)
+        with tempfile.TemporaryDirectory() as d:
+            q, n = mt.save(img, Path(d) / "b.jpg")
+            self.assertLessEqual(n, mt.MAX_BYTES)
+
+
 if __name__ == "__main__":
     unittest.main()
 

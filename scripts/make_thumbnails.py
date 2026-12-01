@@ -108,8 +108,10 @@ def cover(im, w, h):
     return im.crop((x, y, x + w, y + h))
 
 
-def tile_sources(gifs, count=12):
-    """Up to `count` picture URLs spread evenly across the quiz, answer pictures first."""
+def tile_sources(gifs, count=12, picks=None):
+    """Up to `count` picture URLs. `picks` (quiz.json "thumbnail_tiles", 1 Dec 2026) lists question numbers whose
+    pictures go first, in that order: the most recognisable, on-topic pictures (characters, landmarks), so the
+    thumbnail says the topic at a glance. The rest are spread evenly across the quiz, answer pictures first."""
     def still(m):
         if m.get("type", "gif") != "gif":
             return m.get("url")
@@ -122,6 +124,15 @@ def tile_sources(gifs, count=12):
     pool = [still(g[s]) for s in ("answer_gif", "question_gif") for g in gifs if g.get(s) and still(g[s])]
     step = max(1, len(gifs) // count)
     seen, out = set(), []
+    by_n = {g.get("n"): g for g in gifs}
+    for n in picks or []:
+        g = by_n.get(n, {})
+        for s in ("answer_gif", "question_gif"):
+            url = still(g[s]) if g.get(s) else None
+            if url and url not in seen and len(out) < count:
+                seen.add(url)
+                out.append(url)
+                break
     for i in list(range(0, len(pool), step)) + list(range(len(pool))):
         if pool[i] not in seen:
             seen.add(pool[i])
@@ -136,8 +147,9 @@ def load_tiles(args, quiz_dir):
         files = sorted(p for p in Path(args.tiles).iterdir() if p.suffix.lower() in (".png", ".jpg", ".jpeg", ".gif"))
         return [Image.open(p) for p in files][:12]
     gifs = json.loads((quiz_dir / "gifs_selected.json").read_text())
+    quiz = json.loads((quiz_dir / "quiz.json").read_text())
     out = []
-    for url in tile_sources(gifs):
+    for url in tile_sources(gifs, picks=quiz.get("thumbnail_tiles")):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "quiz-automation thumbnails"})
             out.append(Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=30).read())))
@@ -153,16 +165,34 @@ def tagline(quiz):
     return cfg.get("thumbnail_taglines", {}).get(quiz.get("series", ""), "Can you get them all?")
 
 
-def render(quiz, tiles, style, line):
+def draw_badge(img, text):
+    """A big yellow '50 QUESTIONS' badge centred on the picture row (the 1M+ 'huge count' style)."""
+    f = fit_line(text, SANS, W * 0.46, (BOTTOM - TOP) * 0.2)
+    lw, box = f.getlength(text), f.getbbox(text)
+    th = box[3] - box[1]
+    pad_x, pad_y = th * 0.55, th * 0.42
+    bw, bh = lw + 2 * pad_x, th + 2 * pad_y
+    x0, y0 = (W - bw) / 2, TOP + (BOTTOM - TOP - bh) / 2
+    shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle((x0 + 8, y0 + 12, x0 + bw + 8, y0 + bh + 12), radius=bh * 0.3, fill=(0, 0, 0, 170))
+    img.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), radius=bh * 0.3, fill=(255, 204, 0), outline=(20, 10, 40), width=8)
+    d.text(((W - lw) / 2, y0 + pad_y - box[1]), text, font=f, fill=(20, 10, 40))
+
+
+def render(quiz, tiles, style, line, layout="grid12", badge=None):
     img = Image.new("RGBA", (W, H), (26, 16, 53, 255))
-    # tiles: 2 rows x 6, thin dark gaps
-    cols, rows, gap = 6, 2, 6
+    # tiles: 2 rows x 6 (grid12, the original layout) or 1 row of 4 big pictures (grid4), thin dark gaps
+    cols, rows, gap = (4, 1, 8) if layout == "grid4" else (6, 2, 6)
     tw, th = (W - gap * (cols - 1)) / cols, (BOTTOM - TOP - gap * (rows - 1)) / rows
-    pics = (tiles * 12)[:12] if tiles else []
+    pics = (tiles * 12)[:cols * rows] if tiles else []
     for i, pic in enumerate(pics):
         r, c = divmod(i, cols)
         x, y = round(c * (tw + gap)), round(TOP + r * (th + gap))
         img.paste(cover(pic, round(tw), round(th)), (x, y))
+    if badge:
+        draw_badge(img, badge)
     # top band + heading, fitted to the full width
     band(img, (0, 0, W, TOP), STYLES[style])
     colour = text_colour(STYLES[style])
@@ -211,9 +241,13 @@ def main():
     line = tagline(quiz)
     for v in ("a", "b"):
         spec = test[v]
-        img = render(quiz, tiles, spec.get("band", "red"), spec.get("tagline") or line)
+        badge = spec.get("badge")
+        if badge:
+            badge = badge.format(count=len(quiz.get("questions", [])) or 50)
+        img = render(quiz, tiles, spec.get("band", "red"), spec.get("tagline") or line,
+                     spec.get("layout", "grid12"), badge)
         q, n = save(img, out / f"thumbnail-{v}.jpg")
-        print(f"thumbnail-{v}.jpg: {W}x{H}, JPEG quality {q}, {n / 1e6:.2f} MB, band {spec.get('band')}")
+        print(f"thumbnail-{v}.jpg: {W}x{H}, JPEG quality {q}, {n / 1e6:.2f} MB, band {spec.get('band')}, layout {spec.get('layout', 'grid12')}")
 
 
 if __name__ == "__main__":

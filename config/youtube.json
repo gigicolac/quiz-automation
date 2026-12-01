@@ -153,7 +153,7 @@
       "movie quiz"
     ]
   },
-  "_title_variants": "Title B (23 Nov 2026): variations of the winning problem statement 'How well do you REALLY know X?' (Cartoons #14 A beat the 'every dummy' B 57% to 43%; #9 B led 56% but YouTube kept A). The Monday run moves to the next entry in title_b_queue each week and records it in quiz.json title_b_variant. No invented statistics: 'Most people can't score 40/50' is a challenge, keep it only while results support it.",
+  "_title_variants": "Title B (23 Nov 2026): variations of the winning problem statement 'How well do you REALLY know X?' (Cartoons #14 A beat the 'every dummy' B 57% to 43%; #9 B led 56% but YouTube kept A). The Monday run moves to the next entry in title_b_queue each week and records it in quiz.json title_b_variant. No invented statistics (1 Dec 2026): 'Most people can't score 40/50' was replaced with 'Try to score 40/50', because we have no score data showing most people fall short. Only claim what a source shows. From 1 Dec the queue also tests a different formula, 'Can You Pass This {series} Quiz?', which Pop Culture #13 used at 3.4% CTR against 2.0% for the REALLY-know template (28 days to 30 Nov; topics differ, so a test is needed).",
   "studio_education": {
     "type": "Activity",
     "problems": "one line per question: timecode then the question"
@@ -173,7 +173,7 @@
     "Fandom": "Only REAL fans would know"
   },
   "thumbnail_test": {
-    "_comment": "Giulia, 16 Nov 2026: 'We should always be running thumbnail tests across all quiz videos.' Every long video has a Title and thumbnail test; A and B change ONE thing, and each change should be big enough to move click-through rate. Queue: band colour (red vs blue; done, red led 57/43 on #14), now hook wording (from 23 Nov: A = the quiz's own hook, e.g. 'Only REAL fans would know', B = score threshold 'Can you score 40+?', both red), then a big '50 QUESTIONS' number + 4-picture grid (1M+ style), then a single question on the thumbnail. Update from the weekly results.",
+    "_comment": "Giulia, 16 Nov 2026: 'We should always be running thumbnail tests across all quiz videos.' Every long video has a Title and thumbnail test; A and B change ONE thing, and each change should be big enough to move click-through rate. Queue: band colour (red vs blue; done, red led 57/43 on #14), now hook wording (from 23 Nov: A = the quiz's own hook, e.g. 'Only REAL fans would know', B = score threshold 'Can you score 40+?', both red), then a big '50 QUESTIONS' number + 4-picture grid (1M+ style; ready in make_thumbnails.py since 1 Dec: set b to {\"band\": \"red\", \"layout\": \"grid4\", \"badge\": \"{count} QUESTIONS\"} plus the winning hook), then a single question on the thumbnail. Update from the weekly results.",
     "a": {
       "band": "red"
     },
@@ -190,8 +190,9 @@
   },
   "title_b_queue": [
     "Think You REALLY Know {series}? 🤔 Prove It in {count} Questions | Quiz #{number}",
-    "Do You REALLY Know {series}? Most People Can't Score 40/{count} 🧠 | Quiz #{number}",
+    "Do You REALLY Know {series}? Try to Score 40/{count} 🧠 | Quiz #{number}",
     "How Well Do You REALLY Know {series}? 🤔 Only True Fans Score 40+ | Quiz #{number}",
-    "You Don't REALLY Know {series} Until You Pass This Quiz 🧠 {count} Questions | Quiz #{number}"
+    "You Don't REALLY Know {series} Until You Pass This Quiz 🧠 {count} Questions | Quiz #{number}",
+    "Can You Pass This {series} Quiz? 🧠 {count} Questions | Quiz #{number}"
   ]
 }
