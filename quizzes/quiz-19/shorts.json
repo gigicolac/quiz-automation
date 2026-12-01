@@ -1,0 +1,17 @@
+{
+  "_comment": "Made from config/shorts.json title_hooks/opening_hooks (no hand-written titles for this quiz).",
+  "full_quiz_video_id": "2VUcJvEmomA",
+  "series_tag": "generalknowledge",
+  "shorts": {
+    "1": {
+      "title": "Smart enough for a perfect 7/7? 👀 General Knowledge Quiz #19",
+      "opening": "Sneak peek 👀 Smart enough for a perfect 7/7?",
+      "pattern": "config default"
+    },
+    "2": {
+      "title": "Most people get these WRONG 😬 General Knowledge Quiz #19",
+      "opening": "Sneak peek 👀 Most people get at least one of these wrong. Will you?",
+      "pattern": "config default"
+    }
+  }
+}

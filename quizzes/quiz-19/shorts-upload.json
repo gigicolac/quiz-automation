@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-19",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-19-short-1.jpg",
+        "playlist": {
+          "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+          "title": "General Knowledge Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-11-25T00:00:00Z",
+      "problems": "0:00 Which film features a snow queen named Elsa?\n0:18 Which movie features a lion cub named Simba?\n0:35 Which film features a blue genie who grants three wishes?\n0:57 In which film does a little robot clean up an empty Earth?\n1:17 Which wizarding school does Harry Potter attend?\n1:35 In The Wizard of Oz, what colour are Dorothy's magic slippers?\n1:51 Which 2009 film is the highest-grossing film of all time?",
+      "video_id": "FeS-ewn8C_w",
+      "url": "https://youtube.com/shorts/FeS-ewn8C_w",
+      "title": "Smart enough for a perfect 7/7? 👀 General Knowledge Quiz #19",
+      "description": "Sneak peek 👀 Smart enough for a perfect 7/7?\n\nThis is just a taste of this week's General Knowledge Quiz #19, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/2VUcJvEmomA\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #generalknowledge #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-01T11:10:07Z",
+      "questions": [
+        6,
+        10,
+        14,
+        18,
+        22,
+        30,
+        40
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/2VUcJvEmomA.",
+        "Playlist: check it is in 'General Knowledge Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-06T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Sun 06 Dec 2026 18:00 EST",
+        "Sydney": "Mon 07 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-19-short-2.jpg",
+        "playlist": {
+          "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+          "title": "General Knowledge Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-11-29T00:00:00Z",
+      "problems": "0:00 How many legs does an insect have?\n0:16 Which planet has a giant storm called the Great Red Spot?\n0:33 Which movie features a lion cub named Simba?\n0:51 What is the giant statue with open arms above Rio de Janeiro?\n1:10 Which gas do plants take in from the air?\n1:28 Which country is shaped like a boot?\n1:45 Which film features a blue genie who grants three wishes?",
+      "video_id": "31JogaPl4e4",
+      "url": "https://youtube.com/shorts/31JogaPl4e4",
+      "title": "Most people get these WRONG 😬 General Knowledge Quiz #19",
+      "description": "Sneak peek 👀 Most people get at least one of these wrong. Will you?\n\nThis is just a taste of this week's General Knowledge Quiz #19, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/2VUcJvEmomA\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #generalknowledge #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-01T11:10:15Z",
+      "questions": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/2VUcJvEmomA.",
+        "Playlist: check it is in 'General Knowledge Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-07T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Mon 07 Dec 2026 18:00 EST",
+        "Sydney": "Tue 08 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}
