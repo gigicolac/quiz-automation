@@ -8,10 +8,16 @@ import canva_build as cb  # noqa: E402
 
 class CanvaBuildTest(unittest.TestCase):
     def test_largest_text_that_fits(self):
-        self.assertEqual(cb.pick_template("x" * 60), "EAHaZJo0d7w")
-        self.assertEqual(cb.pick_template("x" * 61), "EAHaZMCHgTI")
-        self.assertEqual(cb.pick_template("x" * 96), "EAHaZCRO1wg")
+        self.assertEqual(cb.pick_template("x" * 60), "DAHcdJwPFew")
+        self.assertEqual(cb.pick_template("x" * 61), "DAHcdGp2j7c")
+        self.assertEqual(cb.pick_template("x" * 96), "DAHcdAGOocw")
         self.assertIsNone(cb.pick_template("x" * 171))
+
+    def test_design_sources_use_create_from_design(self):
+        body = cb.autofill_body("DAHcdJwPFew", "t", {})
+        self.assertEqual(body["type"], "create_from_design")
+        self.assertEqual(body["design_id"], "DAHcdJwPFew")
+        self.assertEqual(cb.autofill_body("EAHaZJo0d7w", "t", {})["brand_template_id"], "EAHaZJo0d7w")
 
     def test_too_long_text_is_reported(self):
         qs = [{"n": 1, "question": "q" * 200, "answer": "a"}, {"n": 2, "question": "ok?", "answer": "a" * 31}]
