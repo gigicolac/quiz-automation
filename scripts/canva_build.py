@@ -15,7 +15,7 @@ the template and the answer field is black, so answers must stay short (MAX_ANSW
 
 quizzes/<quiz>/build.json:
   {"canva_build": {"quality": "horizontal_4k", "parallel": 4}, "canva_export": {...intro/rules/outro...}}
-  (optional "templates": [[max_question_chars, brand_template_id], ...] overrides TEMPLATES)
+  (optional "templates": [[max_question_chars, design_or_brand_template_id], ...] overrides TEMPLATES)
 
 Progress (asset IDs, design IDs) is kept in <out>/canva_state.json so a re-run resumes rather than redoing work.
 Env: as scripts/canva_export.py (CANVA_CLIENT_ID, CANVA_CLIENT_SECRET, CANVA_REFRESH_TOKEN, GH_SECRETS_TOKEN, GITHUB_REPOSITORY).
@@ -31,10 +31,13 @@ sys.path.insert(0, str(Path(__file__).parent))
 from canva_export import CanvaError, access_token, call, export, join  # noqa: E402
 
 
-# (longest question that fits, brand template): large 116px, medium 88px, small 68px text
-TEMPLATES = [(60, "EAHaZJo0d7w"), (95, "EAHaZMCHgTI"), (170, "EAHaZCRO1wg")]
+# (longest question that fits, source): large 116px, medium 88px, small 68px text.
+# Sources are tagged Canva designs on the work account (1 Dec 2026). The school-managed account can't publish
+# brand templates, so Autofill copies these designs ("create_from_design") instead. An ID starting with "D" is a
+# design; any other ID is treated as a brand template, so the old brand templates still work if switched back.
+TEMPLATES = [(60, "DAHcdJwPFew"), (95, "DAHcdGp2j7c"), (170, "DAHcdAGOocw")]
 # intro (page 1: "<series> Quiz" / "Quiz # <n>"), rules (page 2) and outro (page 3)
-INTRO_TEMPLATE = "EAHaZFWuBik"
+INTRO_TEMPLATE = "DAHcdObomlE"
 MAX_ANSWER = 30
 
 
@@ -100,6 +103,13 @@ def media_url(m):
     return m.get("clean_mp4") or m.get("mp4") if m.get("type", "gif") == "gif" else m["url"]
 
 
+def autofill_body(source, title, data):
+    """Autofill request for a tagged design (ID starts with "D") or a brand template."""
+    if source.startswith("D"):
+        return {"type": "create_from_design", "design_id": source, "title": title, "data": data}
+    return {"brand_template_id": source, "title": title, "data": data}
+
+
 def fill(token, template, title, q, qa, aa):
     """qa/aa: (asset_id, type). The green "Answer:" label is part of the template."""
     data = {"question": {"type": "text", "text": q["question"]},
@@ -107,7 +117,7 @@ def fill(token, template, title, q, qa, aa):
             "answer": {"type": "text", "text": q["answer"]},
             "question_gif": {"type": qa[1], "asset_id": qa[0]},
             "answer_gif": {"type": aa[1], "asset_id": aa[0]}}
-    job = call("POST", "/autofills", token, {"brand_template_id": template, "title": title, "data": data})["job"]
+    job = call("POST", "/autofills", token, autofill_body(template, title, data))["job"]
     return wait(token, "/autofills", job, f"Autofill of {title}")["result"]["design"]["id"]
 
 
@@ -180,9 +190,9 @@ def main():
     if "intro_design" not in state:
         data = {"series_title": {"type": "text", "text": f"{label} Quiz"},
                 "quiz_number": {"type": "text", "text": f"Quiz # {quiz['number']}"}}
-        job = call("POST", "/autofills", token, {"brand_template_id": spec.get("intro_template", INTRO_TEMPLATE),
-                                                  "title": f"{label} Quiz #{quiz['number']} (intro and outro)",
-                                                  "data": data})["job"]
+        job = call("POST", "/autofills", token,
+                   autofill_body(spec.get("intro_template", INTRO_TEMPLATE),
+                                 f"{label} Quiz #{quiz['number']} (intro and outro)", data))["job"]
         state["intro_design"] = wait(token, "/autofills", job, "Autofill of the intro")["result"]["design"]["id"]
         state_path.write_text(json.dumps(state, indent=1))
     for page, name in ((1, "intro"), (2, "rules"), (3, "outro")):
