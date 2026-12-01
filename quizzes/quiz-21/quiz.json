@@ -34,6 +34,15 @@
    "date": "2026-12-01",
    "by": "Claude (automated progress check)",
    "note": "Not approved. Full GIF check of Build video run 46431212880 (release quiz-21-preview-44; report otherwise fine: 4K 3840x2160, 915.1 s, 50+50 segments plus intro, rules and outro, voice -20.0 dB, music -35.5 dB, peak -0.3 dB, one 0.2 s outro timing note) found A42 shows a real woman's face (a YouTuber saying 'Excellent'), and Q05 and Q46 both used a fan-art 'Bart Simpson Error' edit with Hebrew text that doesn't match either question. Replacement picks by title (Giphy is blocked from the cloud shell): Q05 'Television Bart GIF by The Simpsons', Q46 'Episode 12 School GIF by The Simpsons', A42 'Plotting Mr Burns GIF by The Simpsons'. All other 97 slots were cartoon Simpsons/Flintstones scenes, a cat, a pony, a snowplough or objects, with no real faces. Rebuild with `gh workflow run build-video.yml --ref claude/quiz-21 -f quiz=quiz-21` once no other Build video run is in progress (quiz-20's rebuild started 1 Dec 03:42 Sydney), then do the full GIF check again."
+  },
+  "video": {
+   "decision": "approved",
+   "by": "Claude (automated, per Giulia)",
+   "date": "2026-12-01",
+   "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 46529745882 (second build, after the 1 Dec fixes for A42, Q05 and Q46) succeeded: 4K 3840x2160, 917.2 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.5 dB, peak -0.3 dB; one minor warning (outro2 starts 0.7 s late). Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped and tiled into four sheets of 25: Simpsons animation throughout, plus a real black cat (A15), a cartoon dinosaur painter (Q36), a cartoon kangaroo (A40), a Flintstones bowling cartoon (Q43), a pony (A48) and a snowplough (Q50); no real people's faces or unsuitable content, and each GIF fits its question. Spot-checked full frames: intro, Q11/A11, Q25/A25 and outro, plus the longest question (Q26) and answers (A06, A49); text fits its boxes. Thumbnails A and B checked: heading 'The Simpsons Quiz #21' and hooks 'Only REAL fans would know' / 'Can you score 40+?' full width in Nunito Sans Bold / Tinos Italic; collage of twelve Simpsons cartoon stills, suitable.",
+   "source_commit": "c115e53",
+   "duration_s": 917.2,
+   "release_tag": "quiz-21-preview-47"
   }
  },
  "questions": [
