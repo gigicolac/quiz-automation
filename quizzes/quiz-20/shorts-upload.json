@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-20",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-20-short-1.jpg",
+        "playlist": {
+          "id": "PLZUaanrlKCdo",
+          "title": "Marvel Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-11-26T00:00:00Z",
+      "problems": "0:00 Which green hero turns huge when he gets angry?\n0:18 Which purple villain wears the Infinity Gauntlet?\n0:34 Which hero can shrink to the size of an ant?\n0:52 What is Captain America's shield made of?\n1:10 What does Spider-Man shoot from his wrists?\n1:28 Which Guardian of the Galaxy is a talking raccoon?\n1:45 What colours is Iron Man's famous suit?",
+      "video_id": "7P6a8gARwKc",
+      "url": "https://youtube.com/shorts/7P6a8gARwKc",
+      "title": "Most people get these WRONG 😬 Marvel Quiz #20",
+      "description": "Sneak peek 👀 Most people get at least one of these wrong. Will you?\n\nThis is just a taste of this week's Marvel Quiz #20, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/O9ktlE1Xfqk\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #marvel #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-02T17:48:12Z",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/O9ktlE1Xfqk.",
+        "Playlist: check it is in 'Marvel Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-08T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Tue 08 Dec 2026 18:00 EST",
+        "Sydney": "Wed 09 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-20-short-2.jpg",
+        "playlist": {
+          "id": "PLZUaanrlKCdo",
+          "title": "Marvel Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-11-26T00:00:00Z",
+      "problems": "0:00 What is S.H.I.E.L.D.'s giant flying aircraft carrier called?\n0:19 Which superhero is also the King of Wakanda?\n0:37 Which tree-like Guardian dances as a baby in a pot?\n0:58 What superhero name does Peter Quill go by?\n1:17 What magical amulet does Doctor Strange wear around his neck?\n1:35 Which Avenger is the god of thunder?\n1:53 What is the name of Tony Stark's AI helper in the early films?",
+      "video_id": "JGoBsjhgG4Y",
+      "url": "https://youtube.com/shorts/JGoBsjhgG4Y",
+      "title": "How much do you REALLY know? 🤔 Marvel Quiz #20",
+      "description": "Sneak peek 👀 7 questions, five seconds each. How much do you REALLY know?\n\nThis is just a taste of this week's Marvel Quiz #20, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/O9ktlE1Xfqk\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #marvel #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-02T17:48:20Z",
+      "questions": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/O9ktlE1Xfqk.",
+        "Playlist: check it is in 'Marvel Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-09T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Wed 09 Dec 2026 18:00 EST",
+        "Sydney": "Thu 10 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}
