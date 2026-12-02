@@ -1,0 +1,52 @@
+{
+  "quiz": "quiz-20",
+  "channel": {
+    "id": "UCbP3HMh1h7XAWUruf_M8n7g",
+    "title": "One More Quiz!"
+  },
+  "status": "scheduled",
+  "started_at": "2026-12-02T16:35:23.390459+00:00",
+  "title": "How Well Do You REALLY Know Marvel? 🦸 50 Marvel Trivia Questions | Marvel Quiz #20",
+  "intended_publish_at": "2026-12-05T18:00:00Z",
+  "publish_at_local": {
+    "US Eastern": "Sat 05 Dec 2026 13:00 EST",
+    "Sydney": "Sun 06 Dec 2026 05:00 AEDT"
+  },
+  "release_tag": "quiz-20-preview-46",
+  "playlist": "Marvel Quizzes",
+  "problems": "0:18 Which green hero turns huge when he gets angry?\n0:36 Which purple villain wears the Infinity Gauntlet?\n0:53 Which hero can shrink to the size of an ant?\n1:11 What is Captain America's shield made of?\n1:29 What does Spider-Man shoot from his wrists?\n1:47 Which Guardian of the Galaxy is a talking raccoon?\n2:03 What colours is Iron Man's famous suit?\n2:21 What is S.H.I.E.L.D.'s giant flying aircraft carrier called?\n2:38 Which superhero is also the King of Wakanda?\n2:56 Which tree-like Guardian dances as a baby in a pot?\n3:15 What superhero name does Peter Quill go by?\n3:34 What magical amulet does Doctor Strange wear around his neck?\n3:51 Which Avenger is the god of thunder?\n4:09 What is the name of Tony Stark's AI helper in the early films?\n4:30 Which city do aliens attack in The Avengers (2012)?\n4:47 What is Black Widow's real name?\n5:04 Which Avenger fights with a bow and arrows?\n5:22 What does Captain America finally shout in Endgame's big battle?\n5:40 What is Asgard's rainbow bridge called?\n5:58 Which Avengers villain is a robot built by Tony Stark?\n6:17 What is Captain America's real name?\n6:35 Which film brought three Spider-Men together?\n6:53 Which tiny world can Ant-Man shrink down into?\n7:10 What is the name of Thor's home world?\n7:27 What is Doctor Strange's red flying cape called?\n7:45 Which Infinity Stone sits in Vision's forehead?\n8:01 Which hero is the former Air Force pilot Carol Danvers?\n8:19 What is the Hulk's real name?\n8:37 What is the name of the Guardians' spaceship?\n8:56 Which Infinity Stone is hidden inside the Tesseract?\n9:14 What is the name of Tony Stark's company?\n9:31 Which living planet is Star-Lord's father?\n9:48 What colour is the Time Stone?\n10:06 Who takes Captain America's shield at the end of Endgame?\n10:25 In which film did Thanos snap his fingers?\n10:45 How many years pass between the snap and Endgame's time heist?\n11:01 What is Ant-Man's real name?\n11:19 Which Infinity Stone is hidden on the planet Vormir?\n11:36 What are the shape-shifting aliens in Captain Marvel called?\n11:53 What is the name of Thor's axe, made in Infinity War?\n12:11 What was Doctor Strange's job before he learned magic?\n12:30 What is Hawkeye's real name?\n12:47 Who is the eyepatch-wearing director of S.H.I.E.L.D.?\n13:06 What kind of creature is Goose, the 'cat' in Captain Marvel?\n13:23 In which year did the first Avengers team-up film come out?\n13:41 Who guards Asgard's Bifrost bridge?\n13:58 What is Doctor Strange's New York home called?\n14:17 In Endgame, which Iron Man suit number does Tony wear?\n14:34 Which comic villain is Avengers: Doomsday named after?\n14:51 Which was the first superhero film nominated for Best Picture?",
+  "steps": {
+    "captions": "uploaded",
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PLZUaanrlKCdo",
+      "title": "Marvel Quizzes",
+      "created": true
+    }
+  },
+  "video_id": "O9ktlE1Xfqk",
+  "url": "https://youtu.be/O9ktlE1Xfqk",
+  "upload_completed_at": "2026-12-02T16:35:30Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: Marvel Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know Marvel? 🦸 50 Marvel Trivia Questions | Marvel Quiz #20 + thumbnail A | Think You REALLY Know Marvel? 🤔 Prove It in 50 Questions | Quiz #20 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2026-12-05T18:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-05T18:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-02T16:37:06Z"
+}
