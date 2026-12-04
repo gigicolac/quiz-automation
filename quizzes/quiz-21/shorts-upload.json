@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-21",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-21-short-1.jpg",
+        "playlist": {
+          "id": "PLSFb8K-rzDUM",
+          "title": "The Simpsons Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-11-30T00:00:00Z",
+      "problems": "0:00 What is the name of Bart Simpson's dad?\n0:17 What colour is Marge Simpson's tall hair?\n0:36 The very first Simpsons episode was about which holiday?\n0:56 What is the name of the Simpsons' baby?\n1:12 What does Bart ride in the opening credits?\n1:30 Where does Homer work?\n1:45 Who is Homer's grumpy, very rich boss?",
+      "video_id": "3nUz1V2T5ic",
+      "url": "https://youtube.com/shorts/3nUz1V2T5ic",
+      "title": "How much do you REALLY know? 🤔 The Simpsons Quiz #21",
+      "description": "Sneak peek 👀 7 questions, five seconds each. How much do you REALLY know?\n\nThis is just a taste of this week's The Simpsons Quiz #21, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/SX6TEgdRNOA\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #thesimpsons #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-04T11:16:05Z",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/SX6TEgdRNOA.",
+        "Playlist: check it is in 'The Simpsons Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-10T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Thu 10 Dec 2026 18:00 EST",
+        "Sydney": "Fri 11 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-21-short-2.jpg",
+        "playlist": {
+          "id": "PLSFb8K-rzDUM",
+          "title": "The Simpsons Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-11-28T00:00:00Z",
+      "problems": "0:00 What colour is the Simpsons' skin?\n0:17 What is the name of Bart's best friend with glasses?\n0:35 What food does Homer love most?\n0:52 Who drives the Springfield Elementary school bus?\n1:08 Which clown hosts Bart's favourite TV show?\n1:26 Who is the principal of Springfield Elementary?\n1:42 What is the name of the Simpsons' cat?",
+      "video_id": "YP96pPks63c",
+      "url": "https://youtube.com/shorts/YP96pPks63c",
+      "title": "Can you beat the average score? 🧠 The Simpsons Quiz #21",
+      "description": "Sneak peek 👀 7 questions. Can you beat the average score?\n\nThis is just a taste of this week's The Simpsons Quiz #21, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/SX6TEgdRNOA\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #thesimpsons #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-04T11:16:11Z",
+      "questions": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/SX6TEgdRNOA.",
+        "Playlist: check it is in 'The Simpsons Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-11T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Fri 11 Dec 2026 18:00 EST",
+        "Sydney": "Sat 12 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}

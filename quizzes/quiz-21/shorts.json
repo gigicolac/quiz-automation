@@ -1,0 +1,17 @@
+{
+  "_comment": "Made from config/shorts.json title_hooks/opening_hooks (no hand-written titles for this quiz).",
+  "full_quiz_video_id": "SX6TEgdRNOA",
+  "series_tag": "thesimpsons",
+  "shorts": {
+    "1": {
+      "title": "How much do you REALLY know? 🤔 The Simpsons Quiz #21",
+      "opening": "Sneak peek 👀 7 questions, five seconds each. How much do you REALLY know?",
+      "pattern": "config default"
+    },
+    "2": {
+      "title": "Can you beat the average score? 🧠 The Simpsons Quiz #21",
+      "opening": "Sneak peek 👀 7 questions. Can you beat the average score?",
+      "pattern": "config default"
+    }
+  }
+}
