@@ -4,7 +4,7 @@
     "id": "UCbP3HMh1h7XAWUruf_M8n7g",
     "title": "One More Quiz!"
   },
-  "status": "transferred",
+  "status": "scheduled",
   "started_at": "2026-12-03T20:53:00.052439+00:00",
   "title": "How Well Do You REALLY Know The Simpsons? 🍩 50 Simpsons Trivia Questions | The Simpsons Quiz #21",
   "intended_publish_at": "2026-12-06T18:00:00Z",
@@ -17,9 +17,36 @@
   "problems": "0:19 What is the name of Bart Simpson's dad?\n0:37 What colour is Marge Simpson's tall hair?\n0:56 The very first Simpsons episode was about which holiday?\n1:16 What is the name of the Simpsons' baby?\n1:32 What does Bart ride in the opening credits?\n1:50 Where does Homer work?\n2:07 Who is Homer's grumpy, very rich boss?\n2:24 What colour is the Simpsons' skin?\n2:42 What is the name of Bart's best friend with glasses?\n3:00 What food does Homer love most?\n3:17 Who drives the Springfield Elementary school bus?\n3:33 Which clown hosts Bart's favourite TV show?\n3:51 Who is the principal of Springfield Elementary?\n4:07 What is the name of the Simpsons' cat?\n4:25 Which cartoon cat and mouse does Bart love to watch?\n4:43 What does Homer shout when something goes wrong?\n5:01 What are the names of Marge's twin sisters?\n5:19 What is Grampa Simpson's first name?\n5:35 Which school bully laughs 'Ha-ha!'?\n5:52 In which year did The Simpsons Movie come out?\n6:09 Who is Springfield's police chief?\n6:26 Which character's catchphrase is 'Worst. Episode. Ever.'?\n6:43 Which Spanish phrase does Bart say when surprised?\n7:03 What is Maggie always sucking on?\n7:19 Who reads the news on Springfield's Channel 6?\n7:37 How many fingers do Simpsons characters have on each hand?\n7:54 What kind of diet does Lisa follow?\n8:12 Which villain with spiky hair keeps trying to get Bart?\n8:29 What is the name of Springfield's rival town?\n8:45 What colour is Marge's dress?\n9:02 Who is Mr Burns's loyal assistant?\n9:18 Which TV network has aired The Simpsons since 1989?\n9:37 What is Homer's middle initial?\n9:55 What is the name of Bart's teacher?\n10:12 On which street do the Simpsons live?\n10:29 Who created The Simpsons?\n10:47 What is the name of Homer's long-lost half-brother?\n11:05 What is Ned Flanders' shop for left-handed people called?\n11:20 Which Springfield scientist makes funny 'glavin!' noises?\n11:38 In which episode does the family visit Australia?\n11:56 What are the Simpsons' Halloween episodes called?\n12:13 What is Mr Burns's first name?\n12:30 What is Springfield's bowling alley called?\n12:48 What was Marge's surname before she married Homer?\n13:04 What is the joke at the end of the opening credits called?\n13:21 What is Bart's middle name?\n13:39 In 'Deep Space Homer', what job does Homer get?\n13:56 What is the name of Lisa's pony?\n14:13 The Simpsons is America's longest-running what?\n14:32 In 'Mr. Plow', what does Homer drive?",
   "steps": {
     "captions": "uploaded",
-    "thumbnail": "thumbnail-a.jpg"
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PLSFb8K-rzDUM",
+      "title": "The Simpsons Quizzes",
+      "created": false
+    }
   },
   "video_id": "SX6TEgdRNOA",
   "url": "https://youtu.be/SX6TEgdRNOA",
-  "upload_completed_at": "2026-12-03T20:53:20Z"
+  "upload_completed_at": "2026-12-03T20:53:20Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: The Simpsons Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know The Simpsons? 🍩 50 Simpsons Trivia Questions | The Simpsons Quiz #21 + thumbnail A | Think You REALLY Know The Simpsons? 🤔 Prove It in 50 Questions | Quiz #21 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2026-12-06T18:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-06T18:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-04T10:31:51Z"
 }
