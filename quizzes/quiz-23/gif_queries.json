@@ -269,7 +269,8 @@
         "muscle",
         "weight",
         "strength"
-      ]
+      ],
+      "answer_pick": "6TIyAjLSIGMhWqtHSS"
     },
     {
       "n": 30,
@@ -379,12 +380,14 @@
     },
     {
       "n": 42,
-      "question_query": "an american tail",
+      "question_query": "cartoon mouse",
       "answer_query": "an american tail fievel",
       "match": [
         "american tail",
-        "fievel"
-      ]
+        "fievel",
+        "mouse"
+      ],
+      "answer_pick": "RKulUAujCSWCk"
     },
     {
       "n": 43,
@@ -455,7 +458,8 @@
         "notes",
         "orchestra",
         "sheet"
-      ]
+      ],
+      "answer_pick": "iDDYMnbYnxn61H6xwE"
     }
   ]
 }
