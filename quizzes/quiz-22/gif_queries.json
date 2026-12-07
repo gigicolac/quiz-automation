@@ -1,0 +1,336 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "penguin swimming",
+      "answer_query": "penguin waddle",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "night sky stars snow",
+      "answer_query": "northern lights aurora",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "snow falling",
+      "answer_query": "snowflake",
+      "match": [],
+      "question_pick": "Cv7wrQjYcd6hO"
+    },
+    {
+      "n": 4,
+      "question_query": "sea ice arctic",
+      "answer_query": "iceberg",
+      "match": [],
+      "answer_pick": "kLEBd88vGGq4M"
+    },
+    {
+      "n": 5,
+      "question_query": "arctic snow landscape",
+      "answer_query": "polar bear",
+      "match": []
+    },
+    {
+      "n": 6,
+      "question_query": "wardrobe door opening",
+      "answer_query": "lion mane wind",
+      "match": [],
+      "question_pick": "lzDSlbx897kogXE3Iy",
+      "answer_pick": "Ipu4SBjy3xsTm"
+    },
+    {
+      "n": 7,
+      "question_query": "fjord norway",
+      "answer_query": "norway flag",
+      "match": [],
+      "answer_pick": "QWZ5CJBUPSc5yto7EF",
+      "question_pick": "fYf3I8fbYgxR6"
+    },
+    {
+      "n": 8,
+      "question_query": "snow blocks building",
+      "answer_query": "igloo",
+      "match": [],
+      "answer_pick": "hSUFtRNPGWY2JCXI8g"
+    },
+    {
+      "n": 9,
+      "question_query": "fog",
+      "answer_query": "dry ice fog",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "madagascar penguins",
+      "answer_query": "madagascar penguins salute",
+      "match": [],
+      "answer_pick": "Ch31IjylFWM8M"
+    },
+    {
+      "n": 11,
+      "question_query": "ice rink",
+      "answer_query": "curling stone",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "triangle shape",
+      "answer_query": "right angle triangle",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "maple leaf falling",
+      "answer_query": "canada flag",
+      "match": []
+    },
+    {
+      "n": 14,
+      "question_query": "happy feet penguin",
+      "answer_query": "happy feet dancing",
+      "match": [],
+      "answer_pick": "l0E9CrSVVI3g4"
+    },
+    {
+      "n": 15,
+      "question_query": "iceland glacier",
+      "answer_query": "iceland flag",
+      "match": [],
+      "question_pick": "l46C8qYKF0QxKXK5G"
+    },
+    {
+      "n": 16,
+      "question_query": "heartbeat monitor",
+      "answer_query": "heart beating",
+      "match": []
+    },
+    {
+      "n": 17,
+      "question_query": "sleeping bear cartoon",
+      "answer_query": "hibernating animal",
+      "match": [],
+      "question_pick": "WGyDHP5AKbmKmkhO5z"
+    },
+    {
+      "n": 18,
+      "question_query": "dinosaur footprint",
+      "answer_query": "t rex roar",
+      "match": [],
+      "question_pick": "7s6fyZsJdgpu1FlFpb"
+    },
+    {
+      "n": 19,
+      "question_query": "molecule",
+      "answer_query": "water splash",
+      "match": [],
+      "answer_pick": "HICveo7Ue0onkL2UzF"
+    },
+    {
+      "n": 20,
+      "question_query": "saint basils cathedral",
+      "answer_query": "moscow red square",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "ice cubes",
+      "answer_query": "thermometer cold",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "monsters inc sulley",
+      "answer_query": "monsters inc yeti",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "ice skates",
+      "answer_query": "ice hockey",
+      "match": [],
+      "question_pick": "PcKgXgisPwieA"
+    },
+    {
+      "n": 24,
+      "question_query": "mouse cartoon",
+      "answer_query": "mice",
+      "match": [],
+      "question_pick": "VbxxFwDn2RNp0HAOr9",
+      "answer_pick": "NPSUg7shzn54s"
+    },
+    {
+      "n": 25,
+      "question_query": "deep breath lungs",
+      "answer_query": "oxygen bubbles",
+      "match": []
+    },
+    {
+      "n": 26,
+      "question_query": "lions resting",
+      "answer_query": "lion pride",
+      "match": []
+    },
+    {
+      "n": 27,
+      "question_query": "river map",
+      "answer_query": "volga river",
+      "match": []
+    },
+    {
+      "n": 28,
+      "question_query": "frozen lake",
+      "answer_query": "finland flag",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "crab walking",
+      "answer_query": "crab claws",
+      "match": [],
+      "question_pick": "G49YOwzn1o3fy",
+      "answer_pick": "2dK0W3oUksQk0Xz8OK"
+    },
+    {
+      "n": 30,
+      "question_query": "umbrella wind",
+      "answer_query": "flying umbrella cartoon",
+      "match": [],
+      "question_pick": "l2QEjILiiUxPBmTHW"
+    },
+    {
+      "n": 31,
+      "question_query": "deer forest",
+      "answer_query": "moose",
+      "match": [],
+      "question_pick": "ic1ih31bO7Wt3LLoOi",
+      "answer_pick": "4Tka7b9FBMK3PQ8IUq"
+    },
+    {
+      "n": 32,
+      "question_query": "seal ice",
+      "answer_query": "baby seal",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "calendar week",
+      "answer_query": "clock spinning",
+      "match": []
+    },
+    {
+      "n": 34,
+      "question_query": "ice age sid",
+      "answer_query": "sloth",
+      "match": [],
+      "question_pick": "UyICsK5vX758A"
+    },
+    {
+      "n": 35,
+      "question_query": "african savanna",
+      "answer_query": "kilimanjaro",
+      "match": [],
+      "question_pick": "l1J3JuvBzm2fm0c7u",
+      "answer_pick": "TIUVVCqspHNseDg8b7"
+    },
+    {
+      "n": 36,
+      "question_query": "old telephone ringing",
+      "answer_query": "vintage telephone",
+      "match": [],
+      "answer_pick": "5xtDarxurku3BqgIbjq"
+    },
+    {
+      "n": 37,
+      "question_query": "south america map",
+      "answer_query": "brazil flag",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "ship ocean",
+      "answer_query": "ship sinking cartoon",
+      "match": [],
+      "question_pick": "l0MYEUCVuQSNnvYxW",
+      "answer_pick": "dlpFE8F60LlMJ21jMr"
+    },
+    {
+      "n": 39,
+      "question_query": "paper folding",
+      "answer_query": "origami crane",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "big hero 6",
+      "answer_query": "baymax",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "periodic table",
+      "answer_query": "silver",
+      "match": [],
+      "answer_pick": "Sp8Y8fjAMlt5cfCHLb"
+    },
+    {
+      "n": 42,
+      "question_query": "space time warp",
+      "answer_query": "atom science",
+      "match": []
+    },
+    {
+      "n": 43,
+      "question_query": "alaska map",
+      "answer_query": "icy sea",
+      "match": [],
+      "answer_pick": "0BcPLCOSPdaIVoxfnF"
+    },
+    {
+      "n": 44,
+      "question_query": "tasmania map",
+      "answer_query": "tasmanian devil",
+      "match": []
+    },
+    {
+      "n": 45,
+      "question_query": "orchestra",
+      "answer_query": "sheet music",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "swiss alps",
+      "answer_query": "switzerland flag",
+      "match": [],
+      "answer_pick": "LZw0LF0iVyoajnYvAA"
+    },
+    {
+      "n": 47,
+      "question_query": "earth atmosphere",
+      "answer_query": "planet earth",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "globe spinning",
+      "answer_query": "world map lines",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "frozen ocean",
+      "answer_query": "sea ice",
+      "match": [],
+      "question_pick": "NSjLT5M4EYUinuqbgJ"
+    },
+    {
+      "n": 50,
+      "question_query": "ski jump",
+      "answer_query": "skiing mountain",
+      "match": []
+    }
+  ]
+}
