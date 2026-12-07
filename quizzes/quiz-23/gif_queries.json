@@ -421,13 +421,15 @@
       "n": 46,
       "question_query": "pigeons",
       "answer_query": "feeding pigeons",
-      "match": []
+      "match": [],
+      "answer_pick": "Uaf0Ou8ykv3Rm"
     },
     {
       "n": 47,
       "question_query": "rain puddle",
       "answer_query": "umbrella rain dance cartoon",
-      "match": []
+      "match": [],
+      "question_pick": "tgsR5OZISnzD42d99C"
     },
     {
       "n": 48,

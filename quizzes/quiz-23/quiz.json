@@ -43,6 +43,11 @@
     "questions": {
       "decision": "auto-approved",
       "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 7 Dec 2026 (weekly run). Music category (re-ranked 3rd on 7 Dec) with a specific angle: songs and themes from films, so every question is also a movie question (movie Shorts perform best). Q1-3 follow the first-3 rules: under 12 words, picture-led; Q1 near-certain (Let It Go), Q2 famous with a fun reveal (Circle of Life's chant is in Zulu), Q3 a 'did you know?' twist (We Don't Talk About Bruno charted higher than Let It Go). Most recognisable picture at Q10 (Toy Story). Hardest at Q41-50 (composers and older films). Asked about songs by title and film only; no lyrics beyond a few title words. Avoids the answers used in Music #15 and Disney #10."
+    },
+    "video_rework": {
+      "date": "2026-12-08",
+      "by": "Claude (automated progress check)",
+      "note": "Not approved. Full GIF check of Build video run 47802770446 (release quiz-23-preview-52; report otherwise fine: 4K 3840x2160, 960.2 s, 50+50 segments plus intro, rules and outro, voice -20.0 dB, music -35.8 dB, peak -0.3 dB, one 0.3 s outro timing note; thumbnails A and B fine) found two live-action clips with real people: Q47 'Puddles Raining GIF' is the Singin' in the Rain dance (Gene Kelly, face visible), and A46 'Feeding Pigeons GIF' shows a real man feeding pigeons with a person in a pigeon costume, passing close to camera (confirmed with a continuous 2 fps strip). Replacement picks by title (Giphy is blocked from the cloud shell): Q47 'Rain Water Ripples GIF by Christopher Newport University' (tgsR5OZISnzD42d99C), A46 'Wood Pigeons Pigeon GIF' (Uaf0Ou8ykv3Rm). All other 98 slots were animation (Disney, Pixar, DreamWorks, Muppets puppets), objects, scenery or a storm-hit circus tent, with no clear real faces. Note Q04/Q17 and Q02/Q49 reuse the same Jungle Book and Lion King clips (acceptable, not changed). Rebuild with `gh workflow run build-video.yml --ref claude/quiz-23 -f quiz=quiz-23` once quiz-22's rebuild (started 8 Dec 00:50 Sydney) has finished, then do the full GIF check again."
     }
   },
   "questions": [
