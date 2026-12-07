@@ -236,14 +236,12 @@
    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGM4dnJycjZsMGlzYXBrYmJycWxvaWN5cWx5NzZkdzMxdHNyMjg3NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/diAhf8bYer76E/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "oFqQe9hP4oB5Np7NBF",
-   "user": "hbomax",
-   "title": "Beanie Stuffed Animals GIF by HBO Max",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZWZjajhvcWFiY3NsZjVqdXB0dDBleXdtaXY3bHRsdjNnc241ZWZ2ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oFqQe9hP4oB5Np7NBF/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/oFqQe9hP4oB5Np7NBF/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZWZjajhvcWFiY3NsZjVqdXB0dDBleXdtaXY3bHRsdjNnc241ZWZ2ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oFqQe9hP4oB5Np7NBF/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "tcM7DILXfgEn6E3IjX",
+   "user": "lesuto",
+   "title": "I Love You Bear GIF by Lesuto",
+   "url": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGM4dnJycjZsMGlzYXBrYmJycWxvaWN5cWx5NzZkdzMxdHNyMjg3NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tcM7DILXfgEn6E3IjX/giphy_s.gif"
   }
  },
  {
