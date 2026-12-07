@@ -1,0 +1,305 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "virtual pet",
+      "answer_query": "tamagotchi",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "furry toy",
+      "answer_query": "furby",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "super mario",
+      "answer_query": "super mario 64",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "handheld video game",
+      "answer_query": "game boy",
+      "match": []
+    },
+    {
+      "n": 5,
+      "question_query": "basketball cartoon",
+      "answer_query": "bugs bunny cartoon",
+      "match": []
+    },
+    {
+      "n": 6,
+      "question_query": "board game dice",
+      "answer_query": "jungle drums",
+      "match": []
+    },
+    {
+      "n": 7,
+      "question_query": "bottle caps",
+      "answer_query": "pogs",
+      "match": []
+    },
+    {
+      "n": 8,
+      "question_query": "bracelet",
+      "answer_query": "slap bracelet",
+      "match": []
+    },
+    {
+      "n": 9,
+      "question_query": "hedgehog",
+      "answer_query": "sonic the hedgehog",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "tarzan jungle",
+      "answer_query": "tarzan disney",
+      "match": []
+    },
+    {
+      "n": 11,
+      "question_query": "teddy bear",
+      "answer_query": "beanie babies",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "teletubbies",
+      "answer_query": "teletubbies po",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "a bugs life",
+      "answer_query": "a bugs life flik",
+      "match": []
+    },
+    {
+      "n": 14,
+      "question_query": "video game controller",
+      "answer_query": "playstation",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "dance party cartoon",
+      "answer_query": "dancing cartoon",
+      "match": []
+    },
+    {
+      "n": 16,
+      "question_query": "dinosaur toy",
+      "answer_query": "barney dinosaur",
+      "match": []
+    },
+    {
+      "n": 17,
+      "question_query": "sheep field",
+      "answer_query": "sheep",
+      "match": []
+    },
+    {
+      "n": 18,
+      "question_query": "piglet",
+      "answer_query": "pig farm",
+      "match": []
+    },
+    {
+      "n": 19,
+      "question_query": "toy compact",
+      "answer_query": "polly pocket",
+      "match": []
+    },
+    {
+      "n": 20,
+      "question_query": "computer typing",
+      "answer_query": "internet globe",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "haunted house cartoon",
+      "answer_query": "goosebumps",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "stack of books",
+      "answer_query": "magic books flying",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "arcade",
+      "answer_query": "arcade arrows",
+      "match": []
+    },
+    {
+      "n": 24,
+      "question_query": "giant robot",
+      "answer_query": "megazord",
+      "match": []
+    },
+    {
+      "n": 25,
+      "question_query": "cassette tape",
+      "answer_query": "cd disc spinning",
+      "match": []
+    },
+    {
+      "n": 26,
+      "question_query": "robot cartoon",
+      "answer_query": "iron giant",
+      "match": []
+    },
+    {
+      "n": 27,
+      "question_query": "lab mice cartoon",
+      "answer_query": "pinky and the brain",
+      "match": []
+    },
+    {
+      "n": 28,
+      "question_query": "retro gaming",
+      "answer_query": "nintendo 64",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "search bar",
+      "answer_query": "google",
+      "match": []
+    },
+    {
+      "n": 30,
+      "question_query": "white mouse",
+      "answer_query": "stuart little",
+      "match": []
+    },
+    {
+      "n": 31,
+      "question_query": "pixel art",
+      "answer_query": "game boy screen",
+      "match": []
+    },
+    {
+      "n": 32,
+      "question_query": "spinning cartoon",
+      "answer_query": "crash bandicoot",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "train tunnel",
+      "answer_query": "high speed train",
+      "match": []
+    },
+    {
+      "n": 34,
+      "question_query": "virtual pet website",
+      "answer_query": "cute pet cartoon",
+      "match": []
+    },
+    {
+      "n": 35,
+      "question_query": "headphones music",
+      "answer_query": "minidisc",
+      "match": []
+    },
+    {
+      "n": 36,
+      "question_query": "mars planet",
+      "answer_query": "mars rover",
+      "match": []
+    },
+    {
+      "n": 37,
+      "question_query": "email inbox",
+      "answer_query": "email notification",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "hair tie",
+      "answer_query": "scrunchie",
+      "match": []
+    },
+    {
+      "n": 39,
+      "question_query": "game console",
+      "answer_query": "sega dreamcast",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "old computer",
+      "answer_query": "floppy disk",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "christmas shopping",
+      "answer_query": "elmo laughing",
+      "match": []
+    },
+    {
+      "n": 42,
+      "question_query": "falling blocks",
+      "answer_query": "tetris",
+      "match": []
+    },
+    {
+      "n": 43,
+      "question_query": "old mobile phone",
+      "answer_query": "snake game",
+      "match": []
+    },
+    {
+      "n": 44,
+      "question_query": "claymation",
+      "answer_query": "wallace and gromit",
+      "match": []
+    },
+    {
+      "n": 45,
+      "question_query": "europe map",
+      "answer_query": "euro coins",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "robot toy",
+      "answer_query": "robot dog",
+      "match": []
+    },
+    {
+      "n": 47,
+      "question_query": "mobile phone",
+      "answer_query": "text message",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "bananas",
+      "answer_query": "bananas in pyjamas",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "eiffel tower",
+      "answer_query": "disney castle fireworks",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "old computer desktop",
+      "answer_query": "windows 95",
+      "match": []
+    }
+  ]
+}
