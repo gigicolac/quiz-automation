@@ -648,6 +648,14 @@
    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1emw2M2NhMmpoZGprMTVmcGprZWZoNGNmaHZiNGd2c21vY2tvZnFyeCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IKPPIuoQbiMipnfxqx/giphy.mp4",
    "clean_mp4": "https://media.giphy.com/media/IKPPIuoQbiMipnfxqx/giphy.mp4",
    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1emw2M2NhMmpoZGprMTVmcGprZWZoNGNmaHZiNGd2c21vY2tvZnFyeCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IKPPIuoQbiMipnfxqx/giphy_s.gif"
+  },
+  "answer_gif": {
+   "source": "giphy_still",
+   "type": "image",
+   "id": "6TIyAjLSIGMhWqtHSS",
+   "user": "sushiforfriends",
+   "title": "Cartoon Lifting Weights GIF by Sushi for Friends",
+   "url": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHN6cTJ0d3g1b2tldm9zd2t2ZmV0eTFobHpxbmw3dG1lM3p3bTlxeSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6TIyAjLSIGMhWqtHSS/giphy_s.gif"
   }
  },
  {
@@ -925,12 +933,22 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
+   "id": "7ynfF1oCPRzDmjPcX5",
+   "user": "lizardboyytp",
+   "title": "Mouse What GIF",
+   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2syaThzdmJyNjZzcGx4dHFkb2s4NXA0cW5zenNqaTdieG85M2xoZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7ynfF1oCPRzDmjPcX5/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/7ynfF1oCPRzDmjPcX5/giphy.mp4",
+   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2syaThzdmJyNjZzcGx4dHFkb2s4NXA0cW5zenNqaTdieG85M2xoZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7ynfF1oCPRzDmjPcX5/giphy_s.gif"
+  },
+  "answer_gif": {
+   "source": "giphy",
+   "type": "gif",
    "id": "RKulUAujCSWCk",
    "user": "",
    "title": "An American Tail Cartoon GIF",
-   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1eGc2aWFtN3hzeWI2MnVkODBocjl5eTU1bjFzYTZvaGI1ZmFhc3F1cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RKulUAujCSWCk/giphy.mp4",
+   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZndlcDdkcmgxMjBteWdlbTB5M3k2M3J6anRzOTJ6bzdibjVzYThvYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RKulUAujCSWCk/giphy.mp4",
    "clean_mp4": "https://media.giphy.com/media/RKulUAujCSWCk/giphy.mp4",
-   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1eGc2aWFtN3hzeWI2MnVkODBocjl5eTU1bjFzYTZvaGI1ZmFhc3F1cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RKulUAujCSWCk/giphy_s.gif"
+   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZndlcDdkcmgxMjBteWdlbTB5M3k2M3J6anRzOTJ6bzdibjVzYThvYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RKulUAujCSWCk/giphy_s.gif"
   }
  },
  {
@@ -1107,14 +1125,12 @@
    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHVxc3owazlvbTJ6eGt1bHZsMHg4Nm9nc3c1cnAwOWIyNGgza3JteCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Wxc9iA6vBWMP9jbMjn/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "xTpdIla4sgxzpzkfBe",
-   "user": "tortugamusicfestival",
-   "title": "Fun Sparkle GIF by Tortuga Music Festival",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1dXlqb3h6dTE3MGVhMjYyN3U5ZWk0ZG4yMmlveXZqMTlhZWNkbWhiMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xTpdIla4sgxzpzkfBe/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/xTpdIla4sgxzpzkfBe/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1dXlqb3h6dTE3MGVhMjYyN3U5ZWk0ZG4yMmlveXZqMTlhZWNkbWhiMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xTpdIla4sgxzpzkfBe/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "iDDYMnbYnxn61H6xwE",
+   "user": "yamahamusikid",
+   "title": "Animated Music Notes GIF by Yamaha Musik ID",
+   "url": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1eDh0dTYyMG12cTlpZm5kajJvZWh3ZnExcWd5Y3QzbjJlbWthZW9paiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iDDYMnbYnxn61H6xwE/giphy_s.gif"
   }
  }
 ]
