@@ -14,7 +14,12 @@ The Monday run reads this file and covers each open item in the report emailed t
 - **Score-check cards.** Once the first video with score-check cards is live, compare the share still watching at Q10, Q20 and Q30 with earlier quizzes, and average view duration against the 6-minute goal.
 - **CTR plan (from 1 Dec 2026).** Report long-video CTR as its own KPI row (channel CTR includes Shorts at about 0.5%). Baseline, 28 days to 30 Nov: long videos 2.7%; specific topics 3.4–4.3%, broad ones 1.6–1.8%. Each week say whether quizzes written under the new rules (specific topic, heading names the topic, hand-picked `thumbnail_tiles`) are above or below that baseline, and how many impressions each had (under about 1,000 impressions a CTR can easily be a point out either way). Title B now includes the formula test "Can You Pass This X Quiz?"; report it like the other title tests.
 
+## Open (added 7 Dec 2026)
+- **'50 QUESTIONS' grid thumbnail test (from 7 Dec).** Thumbnail B is now the big '50 QUESTIONS' badge + 4-picture grid with the quiz's own hook (config/youtube.json `thumbnail_test`), from Quiz #22 on, and on #11, #12, #15 and #16 once their new B thumbnails are on the `thumbnails` release. Report the watch-time shares as each test finishes.
+- **Category re-rank 7 Dec.** Music moved above Fandom in `performance_rank` (similar first-week views, much longer viewing). This week: GK #22, Music #23 (Movie Songs), Pop Culture #24 (90s). Say how Music and Pop Culture do against Fandom.
+
 ## Done
+- Quiz #16 hook test (27 Nov–3 Dec): A 'Everyone should know this' 49% vs B 'Can you score 40+?' 51%, a draw; A kept. Reported 7 Dec; the next test is the '50 QUESTIONS' grid.
 - Quiz #9 title test, final (ended 16 Nov): B "50 questions every dummy should know" 56.2% vs A 43.8% watch-time share; YouTube reported "They all performed well" and kept A. Reported 23 Nov.
 - Quiz #10 difficulty and retention: reported 16 Nov (40% left at Q3 vs 65% for #9). Giulia agreed to trial medium (16 Nov).
 - Quiz #9 title and thumbnail test: B ("every dummy should know") led 59% to 41% on 16 Nov; the pattern is now title B for new quizzes.
