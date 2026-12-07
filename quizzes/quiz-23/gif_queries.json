@@ -1,0 +1,467 @@
+{
+  "allow_branded": true,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "frozen elsa ice",
+      "answer_query": "frozen let it go",
+      "match": [
+        "frozen",
+        "elsa"
+      ],
+      "answer_pick": "MWZ32pxdbMLRu"
+    },
+    {
+      "n": 2,
+      "question_query": "lion king pride rock",
+      "answer_query": "lion king circle of life",
+      "match": [
+        "lion king",
+        "simba"
+      ]
+    },
+    {
+      "n": 3,
+      "question_query": "shh secret cartoon",
+      "answer_query": "hourglass sand",
+      "match": [
+        "shh",
+        "secret",
+        "quiet",
+        "hourglass",
+        "sand",
+        "whisper"
+      ]
+    },
+    {
+      "n": 4,
+      "question_query": "jungle book mowgli",
+      "answer_query": "jungle book baloo",
+      "match": [
+        "jungle book",
+        "baloo"
+      ]
+    },
+    {
+      "n": 5,
+      "question_query": "moana ocean",
+      "answer_query": "moana maui",
+      "match": [
+        "moana",
+        "maui"
+      ]
+    },
+    {
+      "n": 6,
+      "question_query": "aladdin magic carpet",
+      "answer_query": "aladdin jasmine carpet",
+      "match": [
+        "aladdin",
+        "jasmine",
+        "carpet"
+      ]
+    },
+    {
+      "n": 7,
+      "question_query": "despicable me minions",
+      "answer_query": "minions dancing happy",
+      "match": [
+        "minion",
+        "despicable"
+      ],
+      "answer_pick": "3EfgWHj0YIDrW"
+    },
+    {
+      "n": 8,
+      "question_query": "little mermaid ariel",
+      "answer_query": "little mermaid sebastian",
+      "match": [
+        "little mermaid",
+        "sebastian",
+        "ariel"
+      ]
+    },
+    {
+      "n": 9,
+      "question_query": "cartoon ghost",
+      "answer_query": "ghostbusters logo",
+      "match": [
+        "ghostbusters",
+        "ghost"
+      ]
+    },
+    {
+      "n": 10,
+      "question_query": "toy story woody buzz",
+      "answer_query": "toy story woody",
+      "match": [
+        "toy story",
+        "woody",
+        "buzz"
+      ]
+    },
+    {
+      "n": 11,
+      "question_query": "frozen anna door",
+      "answer_query": "frozen olaf",
+      "match": [
+        "frozen",
+        "anna",
+        "olaf"
+      ]
+    },
+    {
+      "n": 12,
+      "question_query": "boxing gloves",
+      "answer_query": "tiger eye",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "ship bow ocean",
+      "answer_query": "ocean liner",
+      "match": [],
+      "question_pick": "3o7TKwKTL3S45hYEV2",
+      "answer_pick": "2BTabu7leXAyc"
+    },
+    {
+      "n": 14,
+      "question_query": "circus tent",
+      "answer_query": "circus big top",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "beauty and the beast ballroom",
+      "answer_query": "beauty and the beast mrs potts",
+      "match": [
+        "beauty and the beast",
+        "potts",
+        "chip"
+      ]
+    },
+    {
+      "n": 16,
+      "question_query": "shrek swamp",
+      "answer_query": "shrek dancing",
+      "match": [
+        "shrek"
+      ]
+    },
+    {
+      "n": 17,
+      "question_query": "jungle book monkeys",
+      "answer_query": "jungle book king louie",
+      "match": [
+        "jungle book",
+        "louie"
+      ]
+    },
+    {
+      "n": 18,
+      "question_query": "snow white dwarfs",
+      "answer_query": "seven dwarfs marching",
+      "match": [
+        "snow white",
+        "dwarf"
+      ]
+    },
+    {
+      "n": 19,
+      "question_query": "shrek 2",
+      "answer_query": "shrek fairy godmother",
+      "match": [
+        "shrek",
+        "fairy godmother"
+      ]
+    },
+    {
+      "n": 20,
+      "question_query": "sing movie",
+      "answer_query": "sing johnny gorilla",
+      "match": [
+        "sing",
+        "johnny"
+      ]
+    },
+    {
+      "n": 21,
+      "question_query": "autumn leaves wind",
+      "answer_query": "pocahontas",
+      "match": [
+        "pocahontas",
+        "meeko"
+      ],
+      "question_pick": "3xz2BVxzjZVnGdgGVW"
+    },
+    {
+      "n": 22,
+      "question_query": "trolls movie",
+      "answer_query": "trolls poppy dance",
+      "match": [
+        "trolls",
+        "poppy"
+      ]
+    },
+    {
+      "n": 23,
+      "question_query": "star wars stormtroopers",
+      "answer_query": "darth vader",
+      "match": [
+        "star wars",
+        "vader"
+      ]
+    },
+    {
+      "n": 24,
+      "question_query": "princess and the frog",
+      "answer_query": "princess and the frog louis",
+      "match": [
+        "princess and the frog",
+        "louis",
+        "tiana"
+      ]
+    },
+    {
+      "n": 25,
+      "question_query": "mulan",
+      "answer_query": "mulan training",
+      "match": [
+        "mulan"
+      ],
+      "question_pick": "B0XEhdoeRleTe",
+      "answer_pick": "8taUMtMAqHhXG"
+    },
+    {
+      "n": 26,
+      "question_query": "tangled rapunzel",
+      "answer_query": "tangled lanterns",
+      "match": [
+        "tangled",
+        "rapunzel"
+      ]
+    },
+    {
+      "n": 27,
+      "question_query": "film reel",
+      "answer_query": "london skyline",
+      "match": [
+        "london",
+        "skyline",
+        "city",
+        "film"
+      ],
+      "question_pick": "z00JKZLBb8gYE"
+    },
+    {
+      "n": 28,
+      "question_query": "mountain meadow alps",
+      "answer_query": "music notes",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "strong cartoon lifting",
+      "answer_query": "weightlifting cartoon",
+      "match": [
+        "strong",
+        "lift",
+        "muscle",
+        "weight",
+        "strength"
+      ],
+      "answer_pick": "6TIyAjLSIGMhWqtHSS"
+    },
+    {
+      "n": 30,
+      "question_query": "candle flame",
+      "answer_query": "beauty and the beast lumiere",
+      "match": [
+        "beauty and the beast",
+        "lumiere"
+      ],
+      "question_pick": "l9o9zrJUPAcVO"
+    },
+    {
+      "n": 31,
+      "question_query": "highway road trip",
+      "answer_query": "cars lightning mcqueen",
+      "match": [
+        "cars",
+        "mcqueen",
+        "mater"
+      ],
+      "question_pick": "CxxOagAiXUmbDD2uMz"
+    },
+    {
+      "n": 32,
+      "question_query": "seashells",
+      "answer_query": "little mermaid ariel singing",
+      "match": [
+        "little mermaid",
+        "ariel"
+      ],
+      "question_pick": "1jkSrLRJnCE6yQcHU9"
+    },
+    {
+      "n": 33,
+      "question_query": "frozen 2",
+      "answer_query": "frozen 2 elsa",
+      "match": [
+        "frozen"
+      ]
+    },
+    {
+      "n": 34,
+      "question_query": "magic lamp",
+      "answer_query": "aladdin genie",
+      "match": [
+        "aladdin",
+        "genie"
+      ],
+      "answer_pick": "bU3bD2rsKq02Q"
+    },
+    {
+      "n": 35,
+      "question_query": "flowers blooming",
+      "answer_query": "cactus cartoon",
+      "match": [
+        "flower",
+        "bloom",
+        "cactus",
+        "blossom"
+      ]
+    },
+    {
+      "n": 36,
+      "question_query": "broomstick flying",
+      "answer_query": "cartoon broomstick",
+      "match": [],
+      "question_pick": "69bVsSdbkhIMcw9Cxk"
+    },
+    {
+      "n": 37,
+      "question_query": "pirate ship",
+      "answer_query": "pirate flag",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "coco movie",
+      "answer_query": "coco miguel guitar",
+      "match": [
+        "coco",
+        "miguel"
+      ],
+      "question_pick": "OpXgPGvOVxrKYMnvXT"
+    },
+    {
+      "n": 39,
+      "question_query": "toy story aliens",
+      "answer_query": "toy story 3",
+      "match": [
+        "toy story"
+      ]
+    },
+    {
+      "n": 40,
+      "question_query": "pink sparkle",
+      "answer_query": "pink toy dolls house",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "toy story jessie",
+      "answer_query": "toy story jessie sad",
+      "match": [
+        "toy story",
+        "jessie"
+      ]
+    },
+    {
+      "n": 42,
+      "question_query": "cartoon mouse",
+      "answer_query": "an american tail fievel",
+      "match": [
+        "american tail",
+        "fievel",
+        "mouse"
+      ],
+      "answer_pick": "RKulUAujCSWCk"
+    },
+    {
+      "n": 43,
+      "question_query": "kermit the frog",
+      "answer_query": "kermit the frog banjo",
+      "match": [
+        "kermit",
+        "muppet"
+      ]
+    },
+    {
+      "n": 44,
+      "question_query": "hercules disney",
+      "answer_query": "hercules muses",
+      "match": [
+        "hercules",
+        "muses"
+      ]
+    },
+    {
+      "n": 45,
+      "question_query": "balloons floating",
+      "answer_query": "pixar up carl",
+      "match": [
+        "up",
+        "carl",
+        "balloon"
+      ]
+    },
+    {
+      "n": 46,
+      "question_query": "pigeons",
+      "answer_query": "feeding pigeons",
+      "match": [],
+      "answer_pick": "Uaf0Ou8ykv3Rm"
+    },
+    {
+      "n": 47,
+      "question_query": "rain puddle",
+      "answer_query": "umbrella rain dance cartoon",
+      "match": [],
+      "question_pick": "tgsR5OZISnzD42d99C"
+    },
+    {
+      "n": 48,
+      "question_query": "pinocchio disney",
+      "answer_query": "pinocchio jiminy cricket",
+      "match": [
+        "pinocchio",
+        "jiminy"
+      ]
+    },
+    {
+      "n": 49,
+      "question_query": "lion king rafiki",
+      "answer_query": "lion king rafiki",
+      "match": [
+        "lion king",
+        "rafiki",
+        "simba"
+      ]
+    },
+    {
+      "n": 50,
+      "question_query": "music notes floating",
+      "answer_query": "music notes animation",
+      "match": [
+        "music",
+        "note",
+        "notes",
+        "orchestra",
+        "sheet"
+      ],
+      "answer_pick": "iDDYMnbYnxn61H6xwE"
+    }
+  ]
+}
