@@ -1,0 +1,368 @@
+{
+  "id": "quiz-22",
+  "number": 22,
+  "series": "General Knowledge",
+  "category": "General Knowledge",
+  "topic": "General knowledge (with a winter and polar picture run)",
+  "difficulty": "medium",
+  "title": "How Well Do You REALLY Know General Knowledge? ❄️ 50 Questions Everyone Should Know | Quiz #22",
+  "title_b_variant": "How Well Do You REALLY Know {series}? 🤔 Only True Fans Score 40+ | Quiz #{number}",
+  "description_hook": "❄️ From penguins to the Northern Lights: 50 general knowledge questions everyone should know. How many can you get right?",
+  "thumbnail_tagline": "Everyone should know these",
+  "thumbnail_tiles": [
+    1,
+    5,
+    2,
+    10,
+    4,
+    8,
+    13,
+    11,
+    14,
+    6,
+    22,
+    3
+  ],
+  "tags": [
+    "general knowledge quiz",
+    "general knowledge questions",
+    "general knowledge questions and answers",
+    "general knowledge quiz not multiple choice",
+    "general knowledge trivia",
+    "50 questions everyone should know",
+    "trivia quiz",
+    "winter quiz",
+    "animal quiz",
+    "movie quiz",
+    "how well do you know",
+    "pub quiz questions",
+    "quiz for adults"
+  ],
+  "tags_research": "7 Dec 2026: vidIQ had 34 add-on credits (renews 14 Dec); spent on this week's two new topics, so GK keeps its series tags and the autocomplete terms found on 23 Nov ('not multiple choice'), plus the topic terms 'winter quiz', 'animal quiz' and 'movie quiz' (8 movie questions). Weekly report 7 Dec: #19 and #21 tags already cover the main search terms. Competitor patterns: 'Can You Pass This General Knowledge Quiz?' (Quiz Blitz QTg9gUYjtGE, 962K) and 'How Good Is Your Knowledge of ANIMALS?' (Quiz Dino Q6GCJd6D6gA, 940K).",
+  "status": "questions_written",
+  "review": {
+    "questions": {
+      "decision": "auto-approved",
+      "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 7 Dec 2026 (weekly run). Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led winter animals and sky; Q1 near-certain (penguin), Q2 famous with a fun reveal (Northern Lights: particles from the Sun), Q3 a 'did you know?' twist (snowflakes are six-sided because of how water freezes). Most recognisable picture at Q10 (the Madagascar penguins). 8 movie questions (Q6, 10, 14, 18, 22, 30, 34, 40). December angle from the 7 Dec report ('keep choosing specific, seasonal topics'): a winter and polar picture run, kept off Christmas itself (Christmas #18 is within 365 days). Checked against GK quizzes #9, #16 and #19 so no question repeats. Wow reveals spread through (Q4 90% of an iceberg underwater, Q15 most northerly capital, Q22 the Yeti's snow cones, Q42 Einstein's Nobel wasn't for relativity)."
+    },
+    "video": {
+      "decision": "approved",
+      "by": "Claude (automated, per Giulia)",
+      "date": "2026-12-08",
+      "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 47833746497 (third build, after the 7 Dec Q30 GIF replacement) succeeded: 4K 3840x2160, 956.5 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.7 dB, peak -0.3 dB; one minor warning (outro2 starts 0.3 s late). Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped and tiled into four sheets of 25: animals and scenery (penguins, walrus, seals, polar bears, lions, moose, elephant, crabs), flags, maps, globes, diagrams, objects, and animation (Scooby-Doo, Madagascar penguins, Monsters Inc., Ice Age, Big Hero 6, Tom and Jerry, Pingu, Muppets' Grover, Happy Feet, cartoon stickers). Q28 (ice fishing) shows people cropped at the waist with no faces; Q36, Q39 and A33 show hands only; Q50 and A50 are distant helmeted skiers; A23 is masked hockey goalies. A11 (curling) checked with a continuous 1.5 fps strip: overhead broadcast angle, players from behind or small and distant, no clear faces. A28's end - 1 s frame showed Q29's slide; a continuous 1 fps strip from 532 s confirmed the Helsinki answer slide plays fully before Q29. No real people's faces or unsuitable content, and each GIF fits its question. Spot-checked full frames: intro, Q01/A01, Q25 and outro; text fits its boxes. Thumbnails A and B checked: heading 'General Knowledge Quiz #22' and hook 'Everyone should know these' full width in Nunito Sans Bold / Tinos Italic; A is a 12-still grid, B a 4-still grid with the '50 QUESTIONS' badge; all stills suitable.",
+      "source_commit": "22505ee",
+      "duration_s": 956.5,
+      "release_tag": "quiz-22-preview-53"
+    }
+  },
+  "questions": [
+    {
+      "n": 1,
+      "question": "Which black-and-white bird can't fly but swims brilliantly?",
+      "answer": "A penguin! 🐧",
+      "reveal": "Emperor penguins can dive more than 500 metres deep."
+    },
+    {
+      "n": 2,
+      "question": "What are the dancing lights in Arctic skies called?",
+      "answer": "The Northern Lights! 🌌",
+      "reveal": "They glow when particles from the Sun crash into our atmosphere."
+    },
+    {
+      "n": 3,
+      "question": "How many sides does a snowflake usually have?",
+      "answer": "Six! ❄️",
+      "reveal": "Water molecules freeze into a six-sided pattern, so almost every snowflake is a hexagon."
+    },
+    {
+      "n": 4,
+      "question": "What do you call a huge block of ice floating at sea?",
+      "answer": "An iceberg! 🧊",
+      "reveal": "About 90% of an iceberg is hidden under the water."
+    },
+    {
+      "n": 5,
+      "question": "Which big white bear lives in the Arctic?",
+      "answer": "The polar bear! 🐻‍❄️",
+      "reveal": "Polar bears spend so much time at sea that they're classed as marine mammals."
+    },
+    {
+      "n": 6,
+      "question": "Which snowy magical land do children reach through a wardrobe?",
+      "answer": "Narnia! 🦁",
+      "reveal": "In Narnia it's always winter but never Christmas, until Aslan returns.",
+      "movie": true
+    },
+    {
+      "n": 7,
+      "question": "What is the capital city of Norway?",
+      "answer": "Oslo! 🇳🇴",
+      "reveal": "Oslo City Hall is where the Nobel Peace Prize is presented each December."
+    },
+    {
+      "n": 8,
+      "question": "What do you call a dome-shaped house made of snow blocks?",
+      "answer": "An igloo! ❄️",
+      "reveal": "Inuit hunters built them as shelters on long winter trips."
+    },
+    {
+      "n": 9,
+      "question": "What is frozen carbon dioxide better known as?",
+      "answer": "Dry ice! 🌫️",
+      "reveal": "It turns straight from a solid into a gas, skipping the liquid stage."
+    },
+    {
+      "n": 10,
+      "question": "Which film stars penguins Skipper, Kowalski, Rico and Private?",
+      "answer": "Madagascar! 🐧",
+      "reveal": "The penguins were so popular they got their own film in 2014.",
+      "movie": true
+    },
+    {
+      "n": 11,
+      "question": "Which sport is played on ice with stones and brooms?",
+      "answer": "Curling! 🥌",
+      "reveal": "Many curling stones are made from granite from a Scottish island called Ailsa Craig."
+    },
+    {
+      "n": 12,
+      "question": "How many degrees are in a right angle?",
+      "answer": "90! 📐",
+      "reveal": "A full turn is four right angles: 360 degrees."
+    },
+    {
+      "n": 13,
+      "question": "Which country has a red maple leaf on its flag?",
+      "answer": "Canada! 🇨🇦",
+      "reveal": "The maple leaf flag was adopted in 1965."
+    },
+    {
+      "n": 14,
+      "question": "In Happy Feet, what can Mumble the penguin do that others can't?",
+      "answer": "Tap dance! 🕺",
+      "reveal": "Happy Feet won the Oscar for Best Animated Feature in 2007.",
+      "movie": true
+    },
+    {
+      "n": 15,
+      "question": "What is the capital city of Iceland?",
+      "answer": "Reykjavík! 🇮🇸",
+      "reveal": "It's the most northerly capital city of any country in the world."
+    },
+    {
+      "n": 16,
+      "question": "Which organ pumps blood around your body?",
+      "answer": "The heart! ❤️",
+      "reveal": "It beats about 100,000 times a day."
+    },
+    {
+      "n": 17,
+      "question": "What is it called when animals sleep through the winter?",
+      "answer": "Hibernation! 😴",
+      "reveal": "A hibernating dormouse can sleep for six months or more."
+    },
+    {
+      "n": 18,
+      "question": "Which 1993 film brought dinosaurs back to life on an island?",
+      "answer": "Jurassic Park! 🦖",
+      "reveal": "The full-size T. rex robot built for the film weighed several tonnes.",
+      "movie": true
+    },
+    {
+      "n": 19,
+      "question": "What is H2O better known as?",
+      "answer": "Water! 💧",
+      "reveal": "Each molecule has two hydrogen atoms and one oxygen atom."
+    },
+    {
+      "n": 20,
+      "question": "Which city is home to Red Square and the Kremlin?",
+      "answer": "Moscow! 🇷🇺",
+      "reveal": "Red Square's name comes from an old Russian word for 'beautiful', not the colour."
+    },
+    {
+      "n": 21,
+      "question": "At what temperature in Celsius does water freeze?",
+      "answer": "0 °C! 🥶",
+      "reveal": "Salt lowers the temperature water freezes at, which is why icy roads are salted."
+    },
+    {
+      "n": 22,
+      "question": "In Monsters, Inc., where are Mike and Sulley banished to?",
+      "answer": "The Himalayas! 🏔️",
+      "reveal": "There they meet the Abominable Snowman, who offers them snow cones.",
+      "movie": true
+    },
+    {
+      "n": 23,
+      "question": "In which sport do players score with a puck?",
+      "answer": "Ice hockey! 🏒",
+      "reveal": "Pucks are frozen before games so they slide faster and bounce less."
+    },
+    {
+      "n": 24,
+      "question": "What is the plural of 'mouse'?",
+      "answer": "Mice! 🐭",
+      "reveal": "For computer mice, both 'mice' and 'mouses' are used."
+    },
+    {
+      "n": 25,
+      "question": "Which gas do humans need to breathe in to live?",
+      "answer": "Oxygen! 🫁",
+      "reveal": "Plants and ocean algae make the oxygen we breathe."
+    },
+    {
+      "n": 26,
+      "question": "What is the name for a group of lions?",
+      "answer": "A pride! 🦁",
+      "reveal": "In a pride, the lionesses do most of the hunting."
+    },
+    {
+      "n": 27,
+      "question": "What is the longest river in Europe?",
+      "answer": "The Volga! 🌊",
+      "reveal": "It flows about 3,500 kilometres through Russia into the Caspian Sea."
+    },
+    {
+      "n": 28,
+      "question": "What is the capital city of Finland?",
+      "answer": "Helsinki! 🇫🇮",
+      "reveal": "Finland has about 188,000 lakes."
+    },
+    {
+      "n": 29,
+      "question": "How many legs does a crab have?",
+      "answer": "Ten! 🦀",
+      "reveal": "Its two claws count as legs too."
+    },
+    {
+      "n": 30,
+      "question": "In Mary Poppins, what does Mary use to fly?",
+      "answer": "Her umbrella! ☂️",
+      "reveal": "Its handle is a parrot's head that talks.",
+      "movie": true
+    },
+    {
+      "n": 31,
+      "question": "Which is the largest member of the deer family?",
+      "answer": "The moose! 🫎",
+      "reveal": "In Europe the same animal is called an elk."
+    },
+    {
+      "n": 32,
+      "question": "What do you call a baby seal?",
+      "answer": "A pup! 🦭",
+      "reveal": "Harp seal pups are born with fluffy white coats."
+    },
+    {
+      "n": 33,
+      "question": "How many hours are in a week?",
+      "answer": "168! ⏰",
+      "reveal": "That's 10,080 minutes."
+    },
+    {
+      "n": 34,
+      "question": "In Ice Age, what kind of animal is Sid?",
+      "answer": "A sloth! 🦥",
+      "reveal": "Sid is a ground sloth, a type of animal that died out thousands of years ago.",
+      "movie": true
+    },
+    {
+      "n": 35,
+      "question": "What is the highest mountain in Africa?",
+      "answer": "Kilimanjaro! 🏔️",
+      "reveal": "It's close to the equator, yet its summit has snow and glaciers."
+    },
+    {
+      "n": 36,
+      "question": "Who was granted the first patent for the telephone in 1876?",
+      "answer": "Alexander Graham Bell! ☎️",
+      "reveal": "His first call was 'Mr Watson, come here, I want to see you.'"
+    },
+    {
+      "n": 37,
+      "question": "What is the largest country in South America?",
+      "answer": "Brazil! 🇧🇷",
+      "reveal": "It covers almost half of the continent."
+    },
+    {
+      "n": 38,
+      "question": "In what year did the Titanic sink?",
+      "answer": "1912! 🚢",
+      "reveal": "It hit an iceberg on its very first voyage."
+    },
+    {
+      "n": 39,
+      "question": "What is the Japanese art of paper folding called?",
+      "answer": "Origami! 🦢",
+      "reveal": "'Ori' means folding and 'kami' means paper."
+    },
+    {
+      "n": 40,
+      "question": "Which 2014 Disney film features a robot called Baymax?",
+      "answer": "Big Hero 6! 🤖",
+      "reveal": "Baymax is a healthcare robot who asks you to rate your pain from 1 to 10.",
+      "movie": true
+    },
+    {
+      "n": 41,
+      "question": "What is the chemical symbol for silver?",
+      "answer": "Ag! 🥈",
+      "reveal": "It comes from 'argentum', the Latin word for silver."
+    },
+    {
+      "n": 42,
+      "question": "Which scientist developed the theory of relativity?",
+      "answer": "Albert Einstein! 🧠",
+      "reveal": "He won his Nobel Prize for explaining the photoelectric effect, not relativity."
+    },
+    {
+      "n": 43,
+      "question": "Which strait separates Russia from Alaska?",
+      "answer": "The Bering Strait! 🌊",
+      "reveal": "At its narrowest it's only about 82 kilometres wide."
+    },
+    {
+      "n": 44,
+      "question": "Which Australian state is an island?",
+      "answer": "Tasmania! 🏝️",
+      "reveal": "It's the only wild home of the Tasmanian devil."
+    },
+    {
+      "n": 45,
+      "question": "How many symphonies did Beethoven complete?",
+      "answer": "Nine! 🎼",
+      "reveal": "He wrote some of his greatest music after losing his hearing."
+    },
+    {
+      "n": 46,
+      "question": "What is the capital city of Switzerland?",
+      "answer": "Bern! 🇨🇭",
+      "reveal": "Officially Switzerland has no capital: Bern is its 'federal city'."
+    },
+    {
+      "n": 47,
+      "question": "What is the most common gas in Earth's atmosphere?",
+      "answer": "Nitrogen! 🌍",
+      "reveal": "It makes up about 78% of the air."
+    },
+    {
+      "n": 48,
+      "question": "What is the line of 0° longitude called?",
+      "answer": "The Prime Meridian! 🌐",
+      "reveal": "It runs through Greenwich in London."
+    },
+    {
+      "n": 49,
+      "question": "Which is the smallest of the world's five oceans?",
+      "answer": "The Arctic Ocean! 🧊",
+      "reveal": "Much of it is covered by sea ice all year round."
+    },
+    {
+      "n": 50,
+      "question": "Which town hosted the first Winter Olympics in 1924?",
+      "answer": "Chamonix! ⛷️",
+      "reveal": "It sits at the foot of Mont Blanc in France."
+    }
+  ]
+}
