@@ -1,0 +1,400 @@
+{
+  "id": "quiz-23",
+  "number": 23,
+  "series": "Movie Songs",
+  "category": "Music",
+  "topic": "Movie songs and film themes",
+  "difficulty": "medium",
+  "title": "How Well Do You REALLY Know Movie Songs? 🎵 50 Movie Song Trivia Questions | Movie Songs Quiz #23",
+  "title_b_variant": "How Well Do You REALLY Know {series}? 🤔 Only True Fans Score 40+ | Quiz #{number}",
+  "description_hook": "🎵 From Let It Go to Ghostbusters: 50 questions on the songs and themes from your favourite films. How many can you get right?",
+  "thumbnail_tagline": "Only REAL fans would know",
+  "thumbnail_tiles": [
+    1,
+    10,
+    2,
+    6,
+    8,
+    15,
+    3,
+    11,
+    31,
+    4,
+    18,
+    5
+  ],
+  "tags": [
+    "movie song quiz",
+    "movie songs quiz",
+    "guess the movie by the song",
+    "movie theme quiz",
+    "iconic movie songs",
+    "movie theme song quiz",
+    "song quiz",
+    "music quiz",
+    "movie quiz",
+    "movie trivia quiz",
+    "disney songs",
+    "how well do you know"
+  ],
+  "tags_research": "7 Dec 2026, vidIQ keyword research 'movie songs quiz': 'movie song quiz' ~16.5K searches/month (competition 18), 'guess the movie by the song' ~51K, 'movie theme quiz' ~9K, 'guess the movie theme song' ~10.7K, 'iconic movie songs' ~8.6K, 'song quiz' ~211K, 'music quiz' ~316K, 'movie quiz' ~204K. 1M+ competitor: Great Quiz 'Guess 80 Disney Movies by Song & Voice' (kBTUaq1i9zw, 1.1M). Title A scored 91 (vidIQ score_title).",
+  "status": "questions_written",
+  "review": {
+    "questions": {
+      "decision": "auto-approved",
+      "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 7 Dec 2026 (weekly run). Music category (re-ranked 3rd on 7 Dec) with a specific angle: songs and themes from films, so every question is also a movie question (movie Shorts perform best). Q1-3 follow the first-3 rules: under 12 words, picture-led; Q1 near-certain (Let It Go), Q2 famous with a fun reveal (Circle of Life's chant is in Zulu), Q3 a 'did you know?' twist (We Don't Talk About Bruno charted higher than Let It Go). Most recognisable picture at Q10 (Toy Story). Hardest at Q41-50 (composers and older films). Asked about songs by title and film only; no lyrics beyond a few title words. Avoids the answers used in Music #15 and Disney #10."
+    }
+  },
+  "questions": [
+    {
+      "n": 1,
+      "question": "Which Frozen song says the cold never bothered her anyway?",
+      "answer": "Let It Go! ❄️",
+      "reveal": "It won the Oscar for Best Original Song in 2014.",
+      "movie": true
+    },
+    {
+      "n": 2,
+      "question": "Which song opens The Lion King?",
+      "answer": "Circle of Life! 🌅",
+      "reveal": "Its famous opening chant is sung in Zulu.",
+      "movie": true
+    },
+    {
+      "n": 3,
+      "question": "In Encanto, 'We don't talk about...' whom?",
+      "answer": "Bruno! 🎵",
+      "reveal": "It reached number one in the US, higher than Let It Go ever got.",
+      "movie": true
+    },
+    {
+      "n": 4,
+      "question": "In The Jungle Book, which song does Baloo sing?",
+      "answer": "The Bare Necessities! 🐻",
+      "reveal": "It was nominated for the Oscar for Best Original Song in 1968.",
+      "movie": true
+    },
+    {
+      "n": 5,
+      "question": "In Moana, which song does the demigod Maui sing?",
+      "answer": "You're Welcome! 🌊",
+      "reveal": "It was written by Lin-Manuel Miranda, the creator of Hamilton.",
+      "movie": true
+    },
+    {
+      "n": 6,
+      "question": "Which song do Aladdin and Jasmine sing on a magic carpet?",
+      "answer": "A Whole New World! 🧞",
+      "reveal": "It won the Oscar for Best Original Song in 1993.",
+      "movie": true
+    },
+    {
+      "n": 7,
+      "question": "Which Despicable Me 2 song makes everyone clap along?",
+      "answer": "Happy! 😄",
+      "reveal": "It was nominated for the Oscar for Best Original Song.",
+      "movie": true
+    },
+    {
+      "n": 8,
+      "question": "In The Little Mermaid, which crab sings 'Under the Sea'?",
+      "answer": "Sebastian! 🦀",
+      "reveal": "'Under the Sea' won the Oscar for Best Original Song in 1990.",
+      "movie": true
+    },
+    {
+      "n": 9,
+      "question": "'Who you gonna call?' comes from which film's theme?",
+      "answer": "Ghostbusters! 👻",
+      "reveal": "Ray Parker Jr.'s theme went to number one in the US in 1984.",
+      "movie": true
+    },
+    {
+      "n": 10,
+      "question": "In Toy Story, which song is about a loyal friendship?",
+      "answer": "You've Got a Friend in Me! 🤠",
+      "reveal": "It was nominated for the Oscar for Best Original Song in 1996.",
+      "movie": true
+    },
+    {
+      "n": 11,
+      "question": "In Frozen, what does Anna ask Elsa to build in a song?",
+      "answer": "A snowman! ⛄",
+      "reveal": "'Do You Want to Build a Snowman?' shows the sisters growing up over many years.",
+      "movie": true
+    },
+    {
+      "n": 12,
+      "question": "Which Rocky III theme is named after a big cat's eye?",
+      "answer": "Eye of the Tiger! 🐯",
+      "reveal": "Survivor wrote it for Rocky III in 1982.",
+      "movie": true
+    },
+    {
+      "n": 13,
+      "question": "Who sang Titanic's 'My Heart Will Go On'?",
+      "answer": "Céline Dion! 🚢",
+      "reveal": "It's one of the best-selling singles of all time.",
+      "movie": true
+    },
+    {
+      "n": 14,
+      "question": "Which 2017 circus musical features the song 'This Is Me'?",
+      "answer": "The Greatest Showman! 🎪",
+      "reveal": "Its soundtrack was the UK's best-selling album of 2018.",
+      "movie": true
+    },
+    {
+      "n": 15,
+      "question": "In Beauty and the Beast, which teapot sings the title song?",
+      "answer": "Mrs Potts! 🫖",
+      "reveal": "In the 1991 film she was voiced by Angela Lansbury.",
+      "movie": true
+    },
+    {
+      "n": 16,
+      "question": "Which Smash Mouth song plays at the start of Shrek?",
+      "answer": "All Star! ⭐",
+      "reveal": "The song came out in 1999, two years before the film.",
+      "movie": true
+    },
+    {
+      "n": 17,
+      "question": "In The Jungle Book, which orangutan sings 'I Wan'na Be Like You'?",
+      "answer": "King Louie! 🐒",
+      "reveal": "He wants Mowgli to teach him the secret of fire.",
+      "movie": true
+    },
+    {
+      "n": 18,
+      "question": "What do the Seven Dwarfs sing on their way to work?",
+      "answer": "Heigh-Ho! ⛏️",
+      "reveal": "Snow White's soundtrack was the first ever released for a film.",
+      "movie": true
+    },
+    {
+      "n": 19,
+      "question": "Which Shrek 2 character sings 'Holding Out for a Hero'?",
+      "answer": "The Fairy Godmother! 🧚",
+      "reveal": "Bonnie Tyler's original version came out in 1984.",
+      "movie": true
+    },
+    {
+      "n": 20,
+      "question": "In Sing, which gorilla sings 'I'm Still Standing'?",
+      "answer": "Johnny! 🦍",
+      "reveal": "He was voiced by Taron Egerton, who later played Elton John.",
+      "movie": true
+    },
+    {
+      "n": 21,
+      "question": "Which Disney film features 'Colors of the Wind'?",
+      "answer": "Pocahontas! 🍃",
+      "reveal": "It won the Oscar for Best Original Song in 1996.",
+      "movie": true
+    },
+    {
+      "n": 22,
+      "question": "Which Justin Timberlake song comes from Trolls?",
+      "answer": "Can't Stop the Feeling! 💃",
+      "reveal": "It was nominated for the Oscar for Best Original Song.",
+      "movie": true
+    },
+    {
+      "n": 23,
+      "question": "Which Star Wars march announces Darth Vader?",
+      "answer": "The Imperial March! ⚫",
+      "reveal": "It first appeared in The Empire Strikes Back in 1980.",
+      "movie": true
+    },
+    {
+      "n": 24,
+      "question": "In The Princess and the Frog, what does Louis the alligator play?",
+      "answer": "The trumpet! 🎺",
+      "reveal": "Louis dreams of playing jazz with the humans.",
+      "movie": true
+    },
+    {
+      "n": 25,
+      "question": "In Mulan, which song plays during army training?",
+      "answer": "I'll Make a Man Out of You! ⚔️",
+      "reveal": "Donny Osmond provided Captain Shang's singing voice.",
+      "movie": true
+    },
+    {
+      "n": 26,
+      "question": "In Tangled, which song do Rapunzel and Flynn sing on a boat?",
+      "answer": "I See the Light! 🏮",
+      "reveal": "It's sung as thousands of floating lanterns fill the sky.",
+      "movie": true
+    },
+    {
+      "n": 27,
+      "question": "Which James Bond theme won the Oscar for Best Original Song?",
+      "answer": "Skyfall! 🎬",
+      "reveal": "It was the first Bond theme ever to win an Oscar.",
+      "movie": true
+    },
+    {
+      "n": 28,
+      "question": "Which Sound of Music song teaches 'Doe, a deer'?",
+      "answer": "Do-Re-Mi! 🎶",
+      "reveal": "The von Trapp children learn it on a trip around Salzburg.",
+      "movie": true
+    },
+    {
+      "n": 29,
+      "question": "Which Encanto sister sings 'Surface Pressure'?",
+      "answer": "Luisa! 💪",
+      "reveal": "Luisa is the super-strong Madrigal sister.",
+      "movie": true
+    },
+    {
+      "n": 30,
+      "question": "Which Disney film features the song 'Be Our Guest'?",
+      "answer": "Beauty and the Beast! 🕯️",
+      "reveal": "It's sung by Lumière, the candlestick.",
+      "movie": true
+    },
+    {
+      "n": 31,
+      "question": "Which Pixar film features 'Life Is a Highway'?",
+      "answer": "Cars! 🏎️",
+      "reveal": "Tom Cochrane first released it in 1991; Rascal Flatts covered it for the film.",
+      "movie": true
+    },
+    {
+      "n": 32,
+      "question": "In The Little Mermaid, which song is about Ariel's collection?",
+      "answer": "Part of Your World! 🐚",
+      "reveal": "Disney nearly cut it after a test audience got restless.",
+      "movie": true
+    },
+    {
+      "n": 33,
+      "question": "In Frozen II, which song does Elsa sing to a mysterious voice?",
+      "answer": "Into the Unknown! ❄️",
+      "reveal": "It was nominated for the Oscar for Best Original Song.",
+      "movie": true
+    },
+    {
+      "n": 34,
+      "question": "In Aladdin, which character sings 'Friend Like Me'?",
+      "answer": "The Genie! 🧞",
+      "reveal": "Robin Williams voiced him in 1992; Will Smith played him in 2019.",
+      "movie": true
+    },
+    {
+      "n": 35,
+      "question": "In Encanto, which sister makes flowers bloom wherever she goes?",
+      "answer": "Isabela! 🌸",
+      "reveal": "In 'What Else Can I Do?' she surprises herself by growing a cactus.",
+      "movie": true
+    },
+    {
+      "n": 36,
+      "question": "In Wicked, which song does Elphaba sing as she flies?",
+      "answer": "Defying Gravity! 🧹",
+      "reveal": "It closes the first act of the stage musical.",
+      "movie": true
+    },
+    {
+      "n": 37,
+      "question": "What is the Pirates of the Caribbean theme called?",
+      "answer": "He's a Pirate! 🏴‍☠️",
+      "reveal": "Klaus Badelt and Hans Zimmer wrote it.",
+      "movie": true
+    },
+    {
+      "n": 38,
+      "question": "In Coco, what instrument does Miguel play?",
+      "answer": "The guitar! 🎸",
+      "reveal": "He plays the white guitar of his hero, Ernesto de la Cruz.",
+      "movie": true
+    },
+    {
+      "n": 39,
+      "question": "Which Toy Story film's song 'We Belong Together' won an Oscar?",
+      "answer": "Toy Story 3! 🧸",
+      "reveal": "It won the Oscar for Best Original Song in 2011.",
+      "movie": true
+    },
+    {
+      "n": 40,
+      "question": "Which Barbie song won the 2024 Oscar for Best Original Song?",
+      "answer": "What Was I Made For? 💗",
+      "reveal": "Billie Eilish and Finneas wrote it.",
+      "movie": true
+    },
+    {
+      "n": 41,
+      "question": "In Toy Story 2, which song tells Jessie's sad story?",
+      "answer": "When She Loved Me! 🤠",
+      "reveal": "It was sung by Sarah McLachlan.",
+      "movie": true
+    },
+    {
+      "n": 42,
+      "question": "Which film about a mouse called Fievel features 'Somewhere Out There'?",
+      "answer": "An American Tail! 🐭",
+      "reveal": "The song won two Grammys and was nominated for an Oscar.",
+      "movie": true
+    },
+    {
+      "n": 43,
+      "question": "In which film does Kermit first sing 'Rainbow Connection'?",
+      "answer": "The Muppet Movie! 🐸",
+      "reveal": "Kermit sings it while playing the banjo on a log in a swamp.",
+      "movie": true
+    },
+    {
+      "n": 44,
+      "question": "In Hercules, who are the singing narrators?",
+      "answer": "The Muses! 🏛️",
+      "reveal": "There are five Muses in the film, though Greek myths have nine.",
+      "movie": true
+    },
+    {
+      "n": 45,
+      "question": "Which Pixar film's score includes the tearjerker 'Married Life'?",
+      "answer": "Up! 🎈",
+      "reveal": "Michael Giacchino won the Oscar for the film's music.",
+      "movie": true
+    },
+    {
+      "n": 46,
+      "question": "Which Mary Poppins song was Walt Disney's favourite?",
+      "answer": "Feed the Birds! 🐦",
+      "reveal": "The Sherman brothers played it for Walt often, at his request.",
+      "movie": true
+    },
+    {
+      "n": 47,
+      "question": "Which 1952 film features a famous dance in a downpour?",
+      "answer": "Singin' in the Rain! ☔",
+      "reveal": "It's often called the greatest film musical ever made.",
+      "movie": true
+    },
+    {
+      "n": 48,
+      "question": "Which Disney film first featured 'When You Wish Upon a Star'?",
+      "answer": "Pinocchio! ⭐",
+      "reveal": "Jiminy Cricket sings it, and it became Disney's signature tune.",
+      "movie": true
+    },
+    {
+      "n": 49,
+      "question": "Who composed the score for Disney's 1994 The Lion King?",
+      "answer": "Hans Zimmer! 🎻",
+      "reveal": "It won him the Oscar for Best Original Score in 1995.",
+      "movie": true
+    },
+    {
+      "n": 50,
+      "question": "Who composed the music for Star Wars, Jaws and E.T.?",
+      "answer": "John Williams! 🎼",
+      "reveal": "He has more Oscar nominations than any other living person.",
+      "movie": true
+    }
+  ]
+}
