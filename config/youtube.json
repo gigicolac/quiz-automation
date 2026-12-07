@@ -173,13 +173,14 @@
     "Fandom": "Only REAL fans would know"
   },
   "thumbnail_test": {
-    "_comment": "Giulia, 16 Nov 2026: 'We should always be running thumbnail tests across all quiz videos.' Every long video has a Title and thumbnail test; A and B change ONE thing, and each change should be big enough to move click-through rate. Queue: band colour (red vs blue; done, red led 57/43 on #14), now hook wording (from 23 Nov: A = the quiz's own hook, e.g. 'Only REAL fans would know', B = score threshold 'Can you score 40+?', both red), then a big '50 QUESTIONS' number + 4-picture grid (1M+ style; ready in make_thumbnails.py since 1 Dec: set b to {\"band\": \"red\", \"layout\": \"grid4\", \"badge\": \"{count} QUESTIONS\"} plus the winning hook), then a single question on the thumbnail. Update from the weekly results.",
+    "_comment": "Giulia, 16 Nov 2026: 'We should always be running thumbnail tests across all quiz videos.' Every long video has a Title and thumbnail test; A and B change ONE thing, and each change should be big enough to move click-through rate. Queue: band colour (red vs blue; done, red led 57/43 on #14), now hook wording (from 23 Nov: A = the quiz's own hook, e.g. 'Only REAL fans would know', B = score threshold 'Can you score 40+?', both red), then a big '50 QUESTIONS' number + 4-picture grid (1M+ style; ready in make_thumbnails.py since 1 Dec: set b to {\"band\": \"red\", \"layout\": \"grid4\", \"badge\": \"{count} QUESTIONS\"} plus the winning hook), then a single question on the thumbnail. Update from the weekly results. 7 Dec 2026: the hook test finished as a draw (#16: A 'Everyone should know this' 49%, B 'Can you score 40+?' 51%), so B is now the big '{count} QUESTIONS' badge + 4-picture grid with the quiz's own hook (report 7 Dec).",
     "a": {
       "band": "red"
     },
     "b": {
       "band": "red",
-      "tagline": "Can you score 40+?"
+      "layout": "grid4",
+      "badge": "{count} QUESTIONS"
     }
   },
   "studio": {
