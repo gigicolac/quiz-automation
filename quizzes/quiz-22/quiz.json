@@ -44,6 +44,15 @@
     "questions": {
       "decision": "auto-approved",
       "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 7 Dec 2026 (weekly run). Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led winter animals and sky; Q1 near-certain (penguin), Q2 famous with a fun reveal (Northern Lights: particles from the Sun), Q3 a 'did you know?' twist (snowflakes are six-sided because of how water freezes). Most recognisable picture at Q10 (the Madagascar penguins). 8 movie questions (Q6, 10, 14, 18, 22, 30, 34, 40). December angle from the 7 Dec report ('keep choosing specific, seasonal topics'): a winter and polar picture run, kept off Christmas itself (Christmas #18 is within 365 days). Checked against GK quizzes #9, #16 and #19 so no question repeats. Wow reveals spread through (Q4 90% of an iceberg underwater, Q15 most northerly capital, Q22 the Yeti's snow cones, Q42 Einstein's Nobel wasn't for relativity)."
+    },
+    "video": {
+      "decision": "approved",
+      "by": "Claude (automated, per Giulia)",
+      "date": "2026-12-08",
+      "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 47833746497 (third build, after the 7 Dec Q30 GIF replacement) succeeded: 4K 3840x2160, 956.5 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.7 dB, peak -0.3 dB; one minor warning (outro2 starts 0.3 s late). Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped and tiled into four sheets of 25: animals and scenery (penguins, walrus, seals, polar bears, lions, moose, elephant, crabs), flags, maps, globes, diagrams, objects, and animation (Scooby-Doo, Madagascar penguins, Monsters Inc., Ice Age, Big Hero 6, Tom and Jerry, Pingu, Muppets' Grover, Happy Feet, cartoon stickers). Q28 (ice fishing) shows people cropped at the waist with no faces; Q36, Q39 and A33 show hands only; Q50 and A50 are distant helmeted skiers; A23 is masked hockey goalies. A11 (curling) checked with a continuous 1.5 fps strip: overhead broadcast angle, players from behind or small and distant, no clear faces. A28's end - 1 s frame showed Q29's slide; a continuous 1 fps strip from 532 s confirmed the Helsinki answer slide plays fully before Q29. No real people's faces or unsuitable content, and each GIF fits its question. Spot-checked full frames: intro, Q01/A01, Q25 and outro; text fits its boxes. Thumbnails A and B checked: heading 'General Knowledge Quiz #22' and hook 'Everyone should know these' full width in Nunito Sans Bold / Tinos Italic; A is a 12-still grid, B a 4-still grid with the '50 QUESTIONS' badge; all stills suitable.",
+      "source_commit": "22505ee",
+      "duration_s": 956.5,
+      "release_tag": "quiz-22-preview-53"
     }
   },
   "questions": [
