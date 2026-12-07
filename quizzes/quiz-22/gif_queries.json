@@ -46,7 +46,8 @@
       "question_query": "fjord norway",
       "answer_query": "norway flag",
       "match": [],
-      "answer_pick": "QWZ5CJBUPSc5yto7EF"
+      "answer_pick": "QWZ5CJBUPSc5yto7EF",
+      "question_pick": "fYf3I8fbYgxR6"
     },
     {
       "n": 8,
@@ -117,7 +118,8 @@
       "n": 18,
       "question_query": "dinosaur footprint",
       "answer_query": "t rex roar",
-      "match": []
+      "match": [],
+      "question_pick": "7s6fyZsJdgpu1FlFpb"
     },
     {
       "n": 19,
@@ -188,7 +190,7 @@
       "question_query": "crab walking",
       "answer_query": "crab claws",
       "match": [],
-      "question_pick": "MvcfbRmTWuI6c",
+      "question_pick": "G49YOwzn1o3fy",
       "answer_pick": "2dK0W3oUksQk0Xz8OK"
     },
     {
