@@ -10,7 +10,6 @@
   "description_hook": "🎵 From Let It Go to Ghostbusters: 50 questions on the songs and themes from your favourite films. How many can you get right?",
   "thumbnail_tagline": "Only REAL fans would know",
   "thumbnail_tiles": [
-    11,
     6,
     31,
     8,
@@ -21,7 +20,8 @@
     21,
     26,
     41,
-    43
+    43,
+    30
   ],
   "tags": [
     "movie song quiz",
