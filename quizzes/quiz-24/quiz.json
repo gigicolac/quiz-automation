@@ -1,0 +1,367 @@
+{
+  "id": "quiz-24",
+  "number": 24,
+  "series": "The 90s",
+  "category": "Pop Culture",
+  "topic": "90s pop culture (toys, games, gadgets, TV and films)",
+  "difficulty": "medium",
+  "title": "How Well Do You REALLY Know The 90s? 📼 50 90s Trivia Questions | The 90s Quiz #24",
+  "title_b_variant": "How Well Do You REALLY Know {series}? 🤔 Only True Fans Score 40+ | Quiz #{number}",
+  "description_hook": "📼 Tamagotchis, Furbies and floppy disks: 50 questions on the toys, games, films and gadgets of the 90s. How many can you get right?",
+  "thumbnail_tagline": "Only REAL 90s kids would know",
+  "thumbnail_tiles": [
+    1,
+    2,
+    31,
+    9,
+    3,
+    7,
+    12,
+    14,
+    32,
+    40,
+    5,
+    44
+  ],
+  "tags": [
+    "90s quiz",
+    "90s trivia quiz",
+    "1990s quiz",
+    "retro quiz",
+    "90s nostalgia quiz",
+    "90s kids quiz",
+    "90s pop culture quiz",
+    "ultimate 90s quiz",
+    "pop culture quiz",
+    "nostalgia quiz",
+    "movie quiz",
+    "how well do you know"
+  ],
+  "tags_research": "7 Dec 2026, vidIQ keyword research '90s quiz': ~32K searches/month at low competition (17); 'retro quiz' ~17K, '1990s quiz' ~4.8K, '90s nostalgia quiz' ~4.7K; long-tail '90s trivia quiz', '90s kids quiz', '90s pop culture quiz', 'ultimate 90s quiz' (<750 each). Competitor (vidIQ outliers, 7 Dec): Trivia Quiz Rush '100 Objects You Don't See Anymore' (T-c1pDO3Sj4, 653K), so a run of 90s objects, toys and gadgets. Title A scored 92 (vidIQ score_title).",
+  "status": "questions_written",
+  "review": {
+    "questions": {
+      "decision": "auto-approved",
+      "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 7 Dec 2026 (weekly run). Pop Culture with a specific era (#13 2000s ran at 3.4% CTR). Q1-3 follow the first-3 rules: under 12 words, picture-led toys and games; Q1 near-certain (Tamagotchi), Q2 famous with a fun reveal (Furby's 'learning' was pre-programmed), Q3 a 'did you know?' twist (Super Mario 64). Most recognisable picture at Q10 (Tarzan). 8 movie questions (Q5, 6, 10, 13, 18, 22, 26, 30). Mostly objects, toys, games and cartoon characters, so few pictures risk real faces. Avoids answers used in #13 (2000s) and #14 (Cartoons), and Pokémon, Harry Potter, Friends and The Simpsons (all quizzed within 365 days)."
+    },
+    "video": {
+      "decision": "approved",
+      "by": "Claude (automated, per Giulia)",
+      "date": "2026-12-08",
+      "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 47989598951 (fourth build, after replacing seven picks with real faces or cover art, then Q19/A47 and Q29 on 7-8 Dec) succeeded: 4K 3840x2160, 962.9 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.9 dB, peak -0.3 dB; warnings are one minor timing note (outro2 starts 0.1 s late) and 'reused q19's' buzzer notes for q20-q50. Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped and tiled into four sheets of 25: toys, consoles and games (Tamagotchi, Furby, Game Boy, PlayStation, N64, Dreamcast/Sega, Tetris, Snake, Crash Bandicoot, Sonic/Knuckles, Super Mario 64, Pogs, Polly Pocket), cartoons and animation (Bugs Bunny, Tarzan, A Bug's Life, Pinky and the Brain, Iron Giant, Wallace and Gromit, Minions, Teletubbies and Bananas in Pyjamas in costume) and objects (floppy disk, CD, MiniDisc-era headphones, euro notes, Nokia, brick phone, Eiffel Tower, Mars, rover). Checked closer with 1 fps strips: Q41 is Santa in costume behind a stack of presents (face hidden), Q24 giant robots, Q05 a cartoon basketball player, A38 scrunchies shown on the back of a head. Hands only in Q08, A35 and Q40. No real people's faces or unsuitable content, and each GIF fits its question. Spot-checked full frames: intro, Q01/A01, Q25/A25 and outro; text fits its boxes. Thumbnails: the build's A and B included a Nintendo 2DS still captioned '2013' (A04) and a Tumblr watermark (A10), so thumbnail_tiles was changed to 1, 2, 31, 9, 3, 7, 12, 14, 32, 40, 5, 44 and the Thumbnails workflow (run 48013713912) re-made A and B on the same release. Checked: heading 'The 90s Quiz #24' and hook 'Only REAL 90s kids would know' full width in Nunito Sans Bold / Tinos Italic; A is a 12-still grid, B a 4-still grid (Tamagotchi, Furby, Game Boy, Knuckles) with the '50 QUESTIONS' badge; no real faces, watermarks or off-era captions. The video itself is unchanged by the tile edit.",
+      "source_commit": "d364eed",
+      "duration_s": 962.9,
+      "release_tag": "quiz-24-preview-60"
+    }
+  },
+  "questions": [
+    {
+      "n": 1,
+      "question": "Which digital pet did 90s kids keep alive on a keyring?",
+      "answer": "The Tamagotchi! 🥚",
+      "reveal": "It launched in Japan in 1996 and sold millions around the world."
+    },
+    {
+      "n": 2,
+      "question": "Which furry talking toy was the craze of 1998?",
+      "answer": "The Furby! 🦉",
+      "reveal": "Furbies seemed to 'learn' English, but the words were already programmed in."
+    },
+    {
+      "n": 3,
+      "question": "Which 1996 game put Mario in a 3D world?",
+      "answer": "Super Mario 64! 🍄",
+      "reveal": "It launched with the Nintendo 64 in Japan in June 1996."
+    },
+    {
+      "n": 4,
+      "question": "What was Nintendo's famous 1989 handheld console called?",
+      "answer": "The Game Boy! 🎮",
+      "reveal": "Tetris came bundled with it and sold more than 30 million copies."
+    },
+    {
+      "n": 5,
+      "question": "In Space Jam, which cartoon rabbit plays basketball?",
+      "answer": "Bugs Bunny! 🐰",
+      "reveal": "The 1996 film mixed Looney Tunes cartoons with live action.",
+      "movie": true
+    },
+    {
+      "n": 6,
+      "question": "Which 1995 film has a board game that unleashes a jungle?",
+      "answer": "Jumanji! 🎲",
+      "reveal": "It's based on a picture book by Chris Van Allsburg, who also wrote The Polar Express.",
+      "movie": true
+    },
+    {
+      "n": 7,
+      "question": "What were the collectable cardboard discs of the 90s called?",
+      "answer": "Pogs! ⭕",
+      "reveal": "The name comes from a Hawaiian juice made of passionfruit, orange and guava."
+    },
+    {
+      "n": 8,
+      "question": "Which snap-on bracelets wrapped around your wrist with a slap?",
+      "answer": "Slap bands! ✨",
+      "reveal": "Some schools banned them in the early 90s."
+    },
+    {
+      "n": 9,
+      "question": "Which Sega character is a speedy blue hedgehog?",
+      "answer": "Sonic the Hedgehog! 🦔",
+      "reveal": "Sega made him its mascot in 1991 to rival Mario."
+    },
+    {
+      "n": 10,
+      "question": "Which 1999 Disney film features a man raised by gorillas?",
+      "answer": "Tarzan! 🦍",
+      "reveal": "Phil Collins wrote and sang its songs, including the Oscar-winning 'You'll Be in My Heart'.",
+      "movie": true
+    },
+    {
+      "n": 11,
+      "question": "Which bean-filled toy animals did people collect in the 90s?",
+      "answer": "Beanie Babies! 🧸",
+      "reveal": "Some collectors kept the tags on, hoping they'd be worth a fortune one day."
+    },
+    {
+      "n": 12,
+      "question": "What colour is the Teletubby called Po?",
+      "answer": "Red! 🔴",
+      "reveal": "The Teletubbies first appeared on the BBC in 1997."
+    },
+    {
+      "n": 13,
+      "question": "In 1998's A Bug's Life, what kind of insect is Flik?",
+      "answer": "An ant! 🐜",
+      "reveal": "It was only Pixar's second feature film.",
+      "movie": true
+    },
+    {
+      "n": 14,
+      "question": "Which video game console did Sony launch in 1994?",
+      "answer": "The PlayStation! 🎮",
+      "reveal": "It was the first console to sell more than 100 million units."
+    },
+    {
+      "n": 15,
+      "question": "Which 1996 dance hit had everyone moving their arms in order?",
+      "answer": "The Macarena! 💃",
+      "reveal": "Los del Río's song spent 14 weeks at number one in the US."
+    },
+    {
+      "n": 16,
+      "question": "Which purple dinosaur had his own kids' TV show from 1992?",
+      "answer": "Barney! 🦖",
+      "reveal": "'Barney & Friends' began on US public TV in 1992."
+    },
+    {
+      "n": 17,
+      "question": "What was the name of the sheep cloned in 1996?",
+      "answer": "Dolly! 🐑",
+      "reveal": "She was named after the singer Dolly Parton."
+    },
+    {
+      "n": 18,
+      "question": "Which 1995 film features a pig who wants to be a sheepdog?",
+      "answer": "Babe! 🐷",
+      "reveal": "The film won the Oscar for Best Visual Effects.",
+      "movie": true
+    },
+    {
+      "n": 19,
+      "question": "Which tiny doll came inside a pocket-sized case?",
+      "answer": "Polly Pocket! 👛",
+      "reveal": "The first one was made in a powder compact by a dad for his daughter."
+    },
+    {
+      "n": 20,
+      "question": "What does 'www' stand for?",
+      "answer": "World Wide Web! 🌐",
+      "reveal": "Tim Berners-Lee put the first website online in 1991."
+    },
+    {
+      "n": 21,
+      "question": "Which spooky book series for kids did R.L. Stine write?",
+      "answer": "Goosebumps! 👻",
+      "reveal": "It's one of the best-selling children's book series of all time."
+    },
+    {
+      "n": 22,
+      "question": "Which 1996 film follows a girl with magical powers who loves reading?",
+      "answer": "Matilda! 📚",
+      "reveal": "It's based on Roald Dahl's 1988 book.",
+      "movie": true
+    },
+    {
+      "n": 23,
+      "question": "Which 1998 arcade game had you dance on arrows?",
+      "answer": "Dance Dance Revolution! ⬆️",
+      "reveal": "It first appeared in Japanese arcades in 1998."
+    },
+    {
+      "n": 24,
+      "question": "What were the Power Rangers' giant robot machines called?",
+      "answer": "Zords! 🤖",
+      "reveal": "Joined together, they formed the giant Megazord."
+    },
+    {
+      "n": 25,
+      "question": "What does 'CD' stand for?",
+      "answer": "Compact disc! 💿",
+      "reveal": "In the early 90s, CDs overtook cassettes as the top way to buy music in the US."
+    },
+    {
+      "n": 26,
+      "question": "Which 1999 film features a robot that eats metal?",
+      "answer": "The Iron Giant! 🤖",
+      "reveal": "It's set in 1957, at the start of the space race.",
+      "movie": true
+    },
+    {
+      "n": 27,
+      "question": "In Pinky and the Brain, what does the Brain want to do?",
+      "answer": "Take over the world! 🌍",
+      "reveal": "Every episode ends with the plan failing."
+    },
+    {
+      "n": 28,
+      "question": "Which number was in the name of Nintendo's 1996 console?",
+      "answer": "64! 🎮",
+      "reveal": "It was named after its 64-bit processor."
+    },
+    {
+      "n": 29,
+      "question": "Which search engine was founded in a garage in 1998?",
+      "answer": "Google! 🔍",
+      "reveal": "Its name comes from 'googol', a 1 followed by 100 zeros."
+    },
+    {
+      "n": 30,
+      "question": "Which 1999 film features a little white mouse adopted by a family?",
+      "answer": "Stuart Little! 🐭",
+      "reveal": "M. Night Shyamalan co-wrote the screenplay.",
+      "movie": true
+    },
+    {
+      "n": 31,
+      "question": "What colour was the original Game Boy's screen?",
+      "answer": "Green! 💚",
+      "reveal": "It could only show four shades of green-grey."
+    },
+    {
+      "n": 32,
+      "question": "Which PlayStation hero is an orange bandicoot?",
+      "answer": "Crash Bandicoot! 🌀",
+      "reveal": "He was PlayStation's unofficial mascot in the late 90s."
+    },
+    {
+      "n": 33,
+      "question": "In which year did the Channel Tunnel open?",
+      "answer": "1994! 🚄",
+      "reveal": "It runs about 50 kilometres between England and France."
+    },
+    {
+      "n": 34,
+      "question": "Which 1999 website let you adopt and care for virtual pets?",
+      "answer": "Neopets! 🐾",
+      "reveal": "Its pets were paid for with Neopoints."
+    },
+    {
+      "n": 35,
+      "question": "Which music format with tiny discs did Sony launch in 1992?",
+      "answer": "The MiniDisc! 💽",
+      "reveal": "One disc could hold about 74 minutes of music, like a CD."
+    },
+    {
+      "n": 36,
+      "question": "In 1997, which little rover drove on Mars?",
+      "answer": "Sojourner! 🚀",
+      "reveal": "It was the first rover ever to drive on Mars."
+    },
+    {
+      "n": 37,
+      "question": "Which internet company's voice said 'You've got mail'?",
+      "answer": "AOL! 📧",
+      "reveal": "The phrase inspired the 1998 film You've Got Mail."
+    },
+    {
+      "n": 38,
+      "question": "Which fabric hair tie was huge in the 90s?",
+      "answer": "The scrunchie! 🎀",
+      "reveal": "It was patented in 1987 and named Scünci after its inventor's poodle."
+    },
+    {
+      "n": 39,
+      "question": "Which Sega console launched in Japan in 1998?",
+      "answer": "The Dreamcast! 🌀",
+      "reveal": "It was the first console with a built-in modem for online play."
+    },
+    {
+      "n": 40,
+      "question": "How many megabytes did a standard 3.5-inch floppy disk hold?",
+      "answer": "1.44! 💾",
+      "reveal": "That's less than a single photo from a modern phone."
+    },
+    {
+      "n": 41,
+      "question": "Which giggling red toy caused a shopping frenzy at Christmas 1996?",
+      "answer": "Tickle Me Elmo! 😂",
+      "reveal": "Shoppers raced from store to store trying to find one."
+    },
+    {
+      "n": 42,
+      "question": "How many squares make up every Tetris piece?",
+      "answer": "Four! 🟦",
+      "reveal": "The name mixes 'tetra' (four) with tennis, its creator's favourite sport."
+    },
+    {
+      "n": 43,
+      "question": "Which game came free on Nokia phones from 1997?",
+      "answer": "Snake! 🐍",
+      "reveal": "It first appeared on the Nokia 6110."
+    },
+    {
+      "n": 44,
+      "question": "What is the name of Wallace's clever dog?",
+      "answer": "Gromit! 🐶",
+      "reveal": "The Wrong Trousers won the Oscar for Best Animated Short Film in 1994."
+    },
+    {
+      "n": 45,
+      "question": "Which European currency was launched in 1999?",
+      "answer": "The euro! 💶",
+      "reveal": "Euro notes and coins only arrived in 2002."
+    },
+    {
+      "n": 46,
+      "question": "Which robot dog did Sony launch in 1999?",
+      "answer": "AIBO! 🐕",
+      "reveal": "Its name sounds like the Japanese word for 'pal'."
+    },
+    {
+      "n": 47,
+      "question": "In what year was the first text message sent?",
+      "answer": "1992! 💬",
+      "reveal": "It said 'Merry Christmas'."
+    },
+    {
+      "n": 48,
+      "question": "What are the names of the Bananas in Pyjamas?",
+      "answer": "B1 and B2! 🍌",
+      "reveal": "The show began on ABC TV in Australia in 1992."
+    },
+    {
+      "n": 49,
+      "question": "Which Disney theme park opened near Paris in 1992?",
+      "answer": "Euro Disney! 🏰",
+      "reveal": "It's now called Disneyland Paris."
+    },
+    {
+      "n": 50,
+      "question": "Which 1995 Microsoft system introduced the Start button?",
+      "answer": "Windows 95! 🖥️",
+      "reveal": "Its launch advert used the Rolling Stones' 'Start Me Up'."
+    }
+  ]
+}

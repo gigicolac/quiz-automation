@@ -1,0 +1,1071 @@
+{
+  "status": "success",
+  "release_tag": "quiz-24-preview-60",
+  "source_commit": "d364eed2eaa2fbdcf0b9bbcb470dd3604a7717e5",
+  "run_id": "47989598951",
+  "tts": "chatterbox",
+  "report": {
+    "quiz": "quiz-24",
+    "tts": "chatterbox",
+    "duration_s": 962.86,
+    "segments": [
+      {
+        "name": "intro",
+        "start": 0.0,
+        "dur": 11.5
+      },
+      {
+        "name": "rules",
+        "start": 11.5,
+        "dur": 17.53
+      },
+      {
+        "name": "q01",
+        "start": 29.03,
+        "dur": 10.6
+      },
+      {
+        "name": "a01",
+        "start": 39.63,
+        "dur": 8.43
+      },
+      {
+        "name": "q02",
+        "start": 48.07,
+        "dur": 10.6
+      },
+      {
+        "name": "a02",
+        "start": 58.67,
+        "dur": 8.27
+      },
+      {
+        "name": "q03",
+        "start": 66.93,
+        "dur": 10.6
+      },
+      {
+        "name": "a03",
+        "start": 77.53,
+        "dur": 10.1
+      },
+      {
+        "name": "q04",
+        "start": 87.63,
+        "dur": 10.6
+      },
+      {
+        "name": "a04",
+        "start": 98.23,
+        "dur": 8.53
+      },
+      {
+        "name": "q05",
+        "start": 106.77,
+        "dur": 10.6
+      },
+      {
+        "name": "a05",
+        "start": 117.37,
+        "dur": 8.6
+      },
+      {
+        "name": "q06",
+        "start": 125.97,
+        "dur": 10.6
+      },
+      {
+        "name": "a06",
+        "start": 136.57,
+        "dur": 8.6
+      },
+      {
+        "name": "q07",
+        "start": 145.17,
+        "dur": 10.6
+      },
+      {
+        "name": "a07",
+        "start": 155.77,
+        "dur": 8.07
+      },
+      {
+        "name": "q08",
+        "start": 163.83,
+        "dur": 10.6
+      },
+      {
+        "name": "a08",
+        "start": 174.43,
+        "dur": 6.33
+      },
+      {
+        "name": "q09",
+        "start": 180.77,
+        "dur": 10.6
+      },
+      {
+        "name": "a09",
+        "start": 191.37,
+        "dur": 8.3
+      },
+      {
+        "name": "q10",
+        "start": 199.67,
+        "dur": 10.6
+      },
+      {
+        "name": "a10",
+        "start": 210.27,
+        "dur": 9.17
+      },
+      {
+        "name": "q11",
+        "start": 219.43,
+        "dur": 10.6
+      },
+      {
+        "name": "a11",
+        "start": 230.03,
+        "dur": 7.9
+      },
+      {
+        "name": "q12",
+        "start": 237.93,
+        "dur": 10.6
+      },
+      {
+        "name": "a12",
+        "start": 248.53,
+        "dur": 7.63
+      },
+      {
+        "name": "q13",
+        "start": 256.17,
+        "dur": 10.6
+      },
+      {
+        "name": "a13",
+        "start": 266.77,
+        "dur": 5.93
+      },
+      {
+        "name": "q14",
+        "start": 272.7,
+        "dur": 10.6
+      },
+      {
+        "name": "a14",
+        "start": 283.3,
+        "dur": 7.77
+      },
+      {
+        "name": "q15",
+        "start": 291.07,
+        "dur": 10.6
+      },
+      {
+        "name": "a15",
+        "start": 301.67,
+        "dur": 7.93
+      },
+      {
+        "name": "q16",
+        "start": 309.6,
+        "dur": 10.6
+      },
+      {
+        "name": "a16",
+        "start": 320.2,
+        "dur": 7.97
+      },
+      {
+        "name": "q17",
+        "start": 328.17,
+        "dur": 10.6
+      },
+      {
+        "name": "a17",
+        "start": 338.77,
+        "dur": 5.97
+      },
+      {
+        "name": "q18",
+        "start": 344.73,
+        "dur": 10.6
+      },
+      {
+        "name": "a18",
+        "start": 355.33,
+        "dur": 7.03
+      },
+      {
+        "name": "q19",
+        "start": 362.37,
+        "dur": 10.6
+      },
+      {
+        "name": "a19",
+        "start": 372.97,
+        "dur": 7.63
+      },
+      {
+        "name": "q20",
+        "start": 380.6,
+        "dur": 10.6
+      },
+      {
+        "name": "a20",
+        "start": 391.2,
+        "dur": 8.6
+      },
+      {
+        "name": "q21",
+        "start": 399.8,
+        "dur": 10.6
+      },
+      {
+        "name": "a21",
+        "start": 410.4,
+        "dur": 6.6
+      },
+      {
+        "name": "q22",
+        "start": 417.0,
+        "dur": 10.6
+      },
+      {
+        "name": "a22",
+        "start": 427.6,
+        "dur": 6.3
+      },
+      {
+        "name": "q23",
+        "start": 433.9,
+        "dur": 10.6
+      },
+      {
+        "name": "a23",
+        "start": 444.5,
+        "dur": 8.03
+      },
+      {
+        "name": "q24",
+        "start": 452.53,
+        "dur": 10.6
+      },
+      {
+        "name": "a24",
+        "start": 463.13,
+        "dur": 6.97
+      },
+      {
+        "name": "q25",
+        "start": 470.1,
+        "dur": 10.6
+      },
+      {
+        "name": "a25",
+        "start": 480.7,
+        "dur": 9.13
+      },
+      {
+        "name": "q26",
+        "start": 489.83,
+        "dur": 10.6
+      },
+      {
+        "name": "a26",
+        "start": 500.43,
+        "dur": 7.53
+      },
+      {
+        "name": "q27",
+        "start": 507.96,
+        "dur": 10.6
+      },
+      {
+        "name": "a27",
+        "start": 518.56,
+        "dur": 7.5
+      },
+      {
+        "name": "q28",
+        "start": 526.06,
+        "dur": 10.6
+      },
+      {
+        "name": "a28",
+        "start": 536.66,
+        "dur": 6.83
+      },
+      {
+        "name": "q29",
+        "start": 543.5,
+        "dur": 10.6
+      },
+      {
+        "name": "a29",
+        "start": 554.1,
+        "dur": 7.37
+      },
+      {
+        "name": "q30",
+        "start": 561.46,
+        "dur": 10.6
+      },
+      {
+        "name": "a30",
+        "start": 572.06,
+        "dur": 7.1
+      },
+      {
+        "name": "q31",
+        "start": 579.16,
+        "dur": 10.6
+      },
+      {
+        "name": "a31",
+        "start": 589.76,
+        "dur": 5.9
+      },
+      {
+        "name": "q32",
+        "start": 595.66,
+        "dur": 10.6
+      },
+      {
+        "name": "a32",
+        "start": 606.26,
+        "dur": 7.57
+      },
+      {
+        "name": "q33",
+        "start": 613.83,
+        "dur": 10.6
+      },
+      {
+        "name": "a33",
+        "start": 624.43,
+        "dur": 7.8
+      },
+      {
+        "name": "q34",
+        "start": 632.23,
+        "dur": 10.6
+      },
+      {
+        "name": "a34",
+        "start": 642.83,
+        "dur": 6.1
+      },
+      {
+        "name": "q35",
+        "start": 648.93,
+        "dur": 10.6
+      },
+      {
+        "name": "a35",
+        "start": 659.53,
+        "dur": 7.83
+      },
+      {
+        "name": "q36",
+        "start": 667.36,
+        "dur": 10.6
+      },
+      {
+        "name": "a36",
+        "start": 677.96,
+        "dur": 6.6
+      },
+      {
+        "name": "q37",
+        "start": 684.56,
+        "dur": 10.6
+      },
+      {
+        "name": "a37",
+        "start": 695.16,
+        "dur": 8.07
+      },
+      {
+        "name": "q38",
+        "start": 703.23,
+        "dur": 10.6
+      },
+      {
+        "name": "a38",
+        "start": 713.83,
+        "dur": 9.1
+      },
+      {
+        "name": "q39",
+        "start": 722.93,
+        "dur": 10.6
+      },
+      {
+        "name": "a39",
+        "start": 733.53,
+        "dur": 7.9
+      },
+      {
+        "name": "q40",
+        "start": 741.43,
+        "dur": 10.6
+      },
+      {
+        "name": "a40",
+        "start": 752.03,
+        "dur": 6.93
+      },
+      {
+        "name": "q41",
+        "start": 758.96,
+        "dur": 10.6
+      },
+      {
+        "name": "a41",
+        "start": 769.56,
+        "dur": 6.73
+      },
+      {
+        "name": "q42",
+        "start": 776.3,
+        "dur": 10.6
+      },
+      {
+        "name": "a42",
+        "start": 786.9,
+        "dur": 7.8
+      },
+      {
+        "name": "q43",
+        "start": 794.7,
+        "dur": 10.6
+      },
+      {
+        "name": "a43",
+        "start": 805.3,
+        "dur": 7.23
+      },
+      {
+        "name": "q44",
+        "start": 812.53,
+        "dur": 10.6
+      },
+      {
+        "name": "a44",
+        "start": 823.13,
+        "dur": 8.27
+      },
+      {
+        "name": "q45",
+        "start": 831.4,
+        "dur": 10.6
+      },
+      {
+        "name": "a45",
+        "start": 842.0,
+        "dur": 7.73
+      },
+      {
+        "name": "q46",
+        "start": 849.73,
+        "dur": 10.6
+      },
+      {
+        "name": "a46",
+        "start": 860.33,
+        "dur": 6.43
+      },
+      {
+        "name": "q47",
+        "start": 866.76,
+        "dur": 10.6
+      },
+      {
+        "name": "a47",
+        "start": 877.36,
+        "dur": 5.23
+      },
+      {
+        "name": "q48",
+        "start": 882.6,
+        "dur": 10.6
+      },
+      {
+        "name": "a48",
+        "start": 893.2,
+        "dur": 8.33
+      },
+      {
+        "name": "q49",
+        "start": 901.53,
+        "dur": 10.6
+      },
+      {
+        "name": "a49",
+        "start": 912.13,
+        "dur": 6.73
+      },
+      {
+        "name": "q50",
+        "start": 918.86,
+        "dur": 10.6
+      },
+      {
+        "name": "a50",
+        "start": 929.46,
+        "dur": 7.43
+      },
+      {
+        "name": "outro",
+        "start": 936.9,
+        "dur": 25.97
+      }
+    ],
+    "slide_pages": [
+      {
+        "kind": "Q",
+        "start": 0.0,
+        "end": 11.07
+      },
+      {
+        "kind": "A",
+        "start": 11.07,
+        "end": 26.57
+      },
+      {
+        "kind": "Q",
+        "start": 26.57,
+        "end": 37.6
+      },
+      {
+        "kind": "A",
+        "start": 37.6,
+        "end": 45.73
+      },
+      {
+        "kind": "Q",
+        "start": 45.73,
+        "end": 56.77
+      },
+      {
+        "kind": "A",
+        "start": 56.77,
+        "end": 59.2
+      },
+      {
+        "kind": "Q",
+        "start": 59.2,
+        "end": 70.7
+      },
+      {
+        "kind": "A",
+        "start": 70.7,
+        "end": 86.7
+      },
+      {
+        "kind": "Q",
+        "start": 86.7,
+        "end": 97.73
+      },
+      {
+        "kind": "A",
+        "start": 97.73,
+        "end": 104.2
+      },
+      {
+        "kind": "Q",
+        "start": 104.2,
+        "end": 115.23
+      },
+      {
+        "kind": "A",
+        "start": 115.23,
+        "end": 120.43
+      },
+      {
+        "kind": "Q",
+        "start": 120.43,
+        "end": 136.43
+      },
+      {
+        "kind": "A",
+        "start": 136.43,
+        "end": 141.47
+      },
+      {
+        "kind": "Q",
+        "start": 141.47,
+        "end": 152.5
+      },
+      {
+        "kind": "A",
+        "start": 152.5,
+        "end": 159.37
+      },
+      {
+        "kind": "Q",
+        "start": 159.37,
+        "end": 170.4
+      },
+      {
+        "kind": "A",
+        "start": 170.4,
+        "end": 172.67
+      },
+      {
+        "kind": "Q",
+        "start": 172.67,
+        "end": 184.37
+      },
+      {
+        "kind": "A",
+        "start": 184.37,
+        "end": 186.4
+      },
+      {
+        "kind": "Q",
+        "start": 186.4,
+        "end": 197.43
+      },
+      {
+        "kind": "A",
+        "start": 197.43,
+        "end": 202.43
+      },
+      {
+        "kind": "Q",
+        "start": 202.43,
+        "end": 213.47
+      },
+      {
+        "kind": "A",
+        "start": 213.47,
+        "end": 218.4
+      },
+      {
+        "kind": "Q",
+        "start": 218.4,
+        "end": 229.43
+      },
+      {
+        "kind": "A",
+        "start": 229.43,
+        "end": 233.03
+      },
+      {
+        "kind": "Q",
+        "start": 233.03,
+        "end": 244.07
+      },
+      {
+        "kind": "A",
+        "start": 244.07,
+        "end": 249.1
+      },
+      {
+        "kind": "Q",
+        "start": 249.1,
+        "end": 260.13
+      },
+      {
+        "kind": "A",
+        "start": 260.13,
+        "end": 269.4
+      },
+      {
+        "kind": "Q",
+        "start": 269.4,
+        "end": 280.43
+      },
+      {
+        "kind": "A",
+        "start": 280.43,
+        "end": 288.7
+      },
+      {
+        "kind": "Q",
+        "start": 288.7,
+        "end": 299.73
+      },
+      {
+        "kind": "A",
+        "start": 299.73,
+        "end": 303.0
+      },
+      {
+        "kind": "Q",
+        "start": 303.0,
+        "end": 314.03
+      },
+      {
+        "kind": "A",
+        "start": 314.03,
+        "end": 319.07
+      },
+      {
+        "kind": "Q",
+        "start": 319.07,
+        "end": 382.67
+      },
+      {
+        "kind": "A",
+        "start": 382.67,
+        "end": 387.3
+      },
+      {
+        "kind": "Q",
+        "start": 387.3,
+        "end": 398.33
+      },
+      {
+        "kind": "A",
+        "start": 398.33,
+        "end": 410.07
+      },
+      {
+        "kind": "Q",
+        "start": 410.07,
+        "end": 421.1
+      },
+      {
+        "kind": "A",
+        "start": 421.1,
+        "end": 424.9
+      },
+      {
+        "kind": "Q",
+        "start": 424.9,
+        "end": 435.93
+      },
+      {
+        "kind": "A",
+        "start": 435.93,
+        "end": 438.37
+      },
+      {
+        "kind": "Q",
+        "start": 438.37,
+        "end": 449.4
+      },
+      {
+        "kind": "A",
+        "start": 449.4,
+        "end": 454.4
+      },
+      {
+        "kind": "Q",
+        "start": 454.4,
+        "end": 465.43
+      },
+      {
+        "kind": "A",
+        "start": 465.43,
+        "end": 469.33
+      },
+      {
+        "kind": "Q",
+        "start": 469.33,
+        "end": 480.37
+      },
+      {
+        "kind": "A",
+        "start": 480.37,
+        "end": 485.37
+      },
+      {
+        "kind": "Q",
+        "start": 485.37,
+        "end": 496.4
+      },
+      {
+        "kind": "A",
+        "start": 496.4,
+        "end": 499.23
+      },
+      {
+        "kind": "Q",
+        "start": 499.23,
+        "end": 510.27
+      },
+      {
+        "kind": "A",
+        "start": 510.27,
+        "end": 514.47
+      },
+      {
+        "kind": "Q",
+        "start": 514.47,
+        "end": 525.5
+      },
+      {
+        "kind": "A",
+        "start": 525.5,
+        "end": 530.5
+      },
+      {
+        "kind": "Q",
+        "start": 530.5,
+        "end": 541.53
+      },
+      {
+        "kind": "A",
+        "start": 541.53,
+        "end": 543.47
+      },
+      {
+        "kind": "Q",
+        "start": 543.47,
+        "end": 554.5
+      },
+      {
+        "kind": "A",
+        "start": 554.5,
+        "end": 559.5
+      },
+      {
+        "kind": "Q",
+        "start": 559.5,
+        "end": 571.5
+      },
+      {
+        "kind": "A",
+        "start": 571.5,
+        "end": 576.53
+      },
+      {
+        "kind": "Q",
+        "start": 576.53,
+        "end": 587.57
+      },
+      {
+        "kind": "A",
+        "start": 587.57,
+        "end": 595.57
+      },
+      {
+        "kind": "Q",
+        "start": 595.57,
+        "end": 606.6
+      },
+      {
+        "kind": "A",
+        "start": 606.6,
+        "end": 614.6
+      },
+      {
+        "kind": "Q",
+        "start": 614.6,
+        "end": 625.63
+      },
+      {
+        "kind": "A",
+        "start": 625.63,
+        "end": 628.63
+      },
+      {
+        "kind": "Q",
+        "start": 628.63,
+        "end": 639.67
+      },
+      {
+        "kind": "A",
+        "start": 639.67,
+        "end": 642.4
+      },
+      {
+        "kind": "Q",
+        "start": 642.4,
+        "end": 672.47
+      },
+      {
+        "kind": "A",
+        "start": 672.47,
+        "end": 676.23
+      },
+      {
+        "kind": "Q",
+        "start": 676.23,
+        "end": 691.23
+      },
+      {
+        "kind": "A",
+        "start": 691.23,
+        "end": 694.27
+      },
+      {
+        "kind": "Q",
+        "start": 694.27,
+        "end": 705.3
+      },
+      {
+        "kind": "A",
+        "start": 705.3,
+        "end": 709.8
+      },
+      {
+        "kind": "Q",
+        "start": 709.8,
+        "end": 720.83
+      },
+      {
+        "kind": "A",
+        "start": 720.83,
+        "end": 724.43
+      },
+      {
+        "kind": "Q",
+        "start": 724.43,
+        "end": 735.47
+      },
+      {
+        "kind": "A",
+        "start": 735.47,
+        "end": 742.47
+      },
+      {
+        "kind": "Q",
+        "start": 742.47,
+        "end": 753.5
+      },
+      {
+        "kind": "A",
+        "start": 753.5,
+        "end": 758.53
+      },
+      {
+        "kind": "Q",
+        "start": 758.53,
+        "end": 769.57
+      },
+      {
+        "kind": "A",
+        "start": 769.57,
+        "end": 777.97
+      },
+      {
+        "kind": "Q",
+        "start": 777.97,
+        "end": 789.0
+      },
+      {
+        "kind": "A",
+        "start": 789.0,
+        "end": 796.2
+      },
+      {
+        "kind": "Q",
+        "start": 796.2,
+        "end": 807.23
+      },
+      {
+        "kind": "A",
+        "start": 807.23,
+        "end": 813.37
+      },
+      {
+        "kind": "Q",
+        "start": 813.37,
+        "end": 824.4
+      },
+      {
+        "kind": "A",
+        "start": 824.4,
+        "end": 827.43
+      },
+      {
+        "kind": "Q",
+        "start": 827.43,
+        "end": 838.47
+      },
+      {
+        "kind": "A",
+        "start": 838.47,
+        "end": 840.87
+      },
+      {
+        "kind": "Q",
+        "start": 840.87,
+        "end": 851.9
+      },
+      {
+        "kind": "A",
+        "start": 851.9,
+        "end": 856.4
+      },
+      {
+        "kind": "Q",
+        "start": 856.4,
+        "end": 867.43
+      },
+      {
+        "kind": "A",
+        "start": 867.43,
+        "end": 869.53
+      },
+      {
+        "kind": "Q",
+        "start": 869.53,
+        "end": 880.57
+      },
+      {
+        "kind": "A",
+        "start": 880.57,
+        "end": 883.27
+      },
+      {
+        "kind": "Q",
+        "start": 883.27,
+        "end": 894.3
+      },
+      {
+        "kind": "A",
+        "start": 894.3,
+        "end": 897.3
+      }
+    ],
+    "levels_db": {
+      "voice_rms": -20.0,
+      "music_rms": -35.9,
+      "mix_peak": -0.3
+    },
+    "warnings": [
+      "outro2: starts 0.1 s late (previous line ran long)",
+      "q20: no buzzer in the Canva audio; reused q19's",
+      "q21: no buzzer in the Canva audio; reused q19's",
+      "q22: no buzzer in the Canva audio; reused q19's",
+      "q23: no buzzer in the Canva audio; reused q19's",
+      "q24: no buzzer in the Canva audio; reused q19's",
+      "q25: no buzzer in the Canva audio; reused q19's",
+      "q26: no buzzer in the Canva audio; reused q19's",
+      "q27: no buzzer in the Canva audio; reused q19's",
+      "q28: no buzzer in the Canva audio; reused q19's",
+      "q29: no buzzer in the Canva audio; reused q19's",
+      "q30: no buzzer in the Canva audio; reused q19's",
+      "q31: no buzzer in the Canva audio; reused q19's",
+      "q32: no buzzer in the Canva audio; reused q19's",
+      "q33: no buzzer in the Canva audio; reused q19's",
+      "q34: no buzzer in the Canva audio; reused q19's",
+      "q35: no buzzer in the Canva audio; reused q19's",
+      "q36: no buzzer in the Canva audio; reused q19's",
+      "q37: no buzzer in the Canva audio; reused q19's",
+      "q38: no buzzer in the Canva audio; reused q19's",
+      "q39: no buzzer in the Canva audio; reused q19's",
+      "q40: no buzzer in the Canva audio; reused q19's",
+      "q41: no buzzer in the Canva audio; reused q19's",
+      "q42: no buzzer in the Canva audio; reused q19's",
+      "q43: no buzzer in the Canva audio; reused q19's",
+      "q44: no buzzer in the Canva audio; reused q19's",
+      "q45: no buzzer in the Canva audio; reused q19's",
+      "q46: no buzzer in the Canva audio; reused q19's",
+      "q47: no buzzer in the Canva audio; reused q19's",
+      "q48: no buzzer in the Canva audio; reused q19's",
+      "q49: no buzzer in the Canva audio; reused q19's",
+      "q50: no buzzer in the Canva audio; reused q19's"
+    ]
+  },
+  "log_tail": "-rw-r--r-- 1 runner runner      8725 Dec  8 05:05 canva_state.json\n-rw-r--r-- 1 runner runner   2324606 Dec  8 05:06 intro.mp4\n-rw-r--r-- 1 runner runner  16065989 Dec  8 05:07 outro.mp4\ndrwxr-xr-x 2 runner runner      4096 Dec  8 05:07 pairs\n-rw-r--r-- 1 runner runner   8334496 Dec  8 05:06 rules.mp4\n-rw-r--r-- 1 runner runner 336296534 Dec  8 05:05 slides.mp4\n-rw-r--r-- 1 runner runner      2550 Dec  8 05:05 slides.txt\n-rw-r--r-- 1 runner runner        17 Dec  8 05:07 source.sha\n-rw-r--r-- 1 runner runner        17 Dec  8 04:50 stored.sha\n== __run_6\n== __run_7\n== __run_8\nScript: 106 lines\nLoading Chatterbox (CPU)…\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.\n  deprecate(\"LoRACompatibleLinear\", \"1.0.0\", deprecation_message)\nloaded PerthNet (Implicit) at step 250,000\nSlides: 100 pages found\nDone: /home/runner/work/_temp/out/quiz-24.mp4 (16.0 min), 32 warning(s)\n  ! outro2: starts 0.1 s late (previous line ran long)\n  ! q20: no buzzer in the Canva audio; reused q19's\n  ! q21: no buzzer in the Canva audio; reused q19's\n  ! q22: no buzzer in the Canva audio; reused q19's\n  ! q23: no buzzer in the Canva audio; reused q19's\n  ! q24: no buzzer in the Canva audio; reused q19's\n  ! q25: no buzzer in the Canva audio; reused q19's\n  ! q26: no buzzer in the Canva audio; reused q19's\n  ! q27: no buzzer in the Canva audio; reused q19's\n  ! q28: no buzzer in the Canva audio; reused q19's\n  ! q29: no buzzer in the Canva audio; reused q19's\n  ! q30: no buzzer in the Canva audio; reused q19's\n  ! q31: no buzzer in the Canva audio; reused q19's\n  ! q32: no buzzer in the Canva audio; reused q19's\n  ! q33: no buzzer in the Canva audio; reused q19's\n  ! q34: no buzzer in the Canva audio; reused q19's\n  ! q35: no buzzer in the Canva audio; reused q19's\n  ! q36: no buzzer in the Canva audio; reused q19's\n  ! q37: no buzzer in the Canva audio; reused q19's\n  ! q38: no buzzer in the Canva audio; reused q19's\n  ! q39: no buzzer in the Canva audio; reused q19's\n  ! q40: no buzzer in the Canva audio; reused q19's\n  ! q41: no buzzer in the Canva audio; reused q19's\n  ! q42: no buzzer in the Canva audio; reused q19's\n  ! q43: no buzzer in the Canva audio; reused q19's\n  ! q44: no buzzer in the Canva audio; reused q19's\n  ! q45: no buzzer in the Canva audio; reused q19's\n  ! q46: no buzzer in the Canva audio; reused q19's\n  ! q47: no buzzer in the Canva audio; reused q19's\n  ! q48: no buzzer in the Canva audio; reused q19's\n  ! q49: no buzzer in the Canva audio; reused q19's\n  ! q50: no buzzer in the Canva audio; reused q19's\n== __run_10\nhttps://github.com/gigicolac/quiz-automation/releases/tag/untagged-9bcd4b782a5d665bdf14\n== __run_11\n-rw-r--r--+ 1 root root 113328 Dec  8 05:34 /usr/share/fonts/truetype/google-fonts/NunitoSans-Bold.ttf\n-rw-r--r--+ 1 root root 549824 Dec  8 05:34 /usr/share/fonts/truetype/google-fonts/Tinos-Italic.ttf\nthumbnail-a.jpg: 2560x1440, JPEG quality 95, 1.02 MB, band red, layout grid12\nthumbnail-b.jpg: 2560x1440, JPEG quality 95, 0.92 MB, band red, layout grid4\nstudio-thumbnails: quiz-24 unchanged\n"
+}
