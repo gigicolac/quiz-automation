@@ -43,6 +43,15 @@
     "questions": {
       "decision": "auto-approved",
       "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 7 Dec 2026 (weekly run). Pop Culture with a specific era (#13 2000s ran at 3.4% CTR). Q1-3 follow the first-3 rules: under 12 words, picture-led toys and games; Q1 near-certain (Tamagotchi), Q2 famous with a fun reveal (Furby's 'learning' was pre-programmed), Q3 a 'did you know?' twist (Super Mario 64). Most recognisable picture at Q10 (Tarzan). 8 movie questions (Q5, 6, 10, 13, 18, 22, 26, 30). Mostly objects, toys, games and cartoon characters, so few pictures risk real faces. Avoids answers used in #13 (2000s) and #14 (Cartoons), and Pokémon, Harry Potter, Friends and The Simpsons (all quizzed within 365 days)."
+    },
+    "video": {
+      "decision": "approved",
+      "by": "Claude (automated, per Giulia)",
+      "date": "2026-12-08",
+      "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 47989598951 (fourth build, after replacing seven picks with real faces or cover art, then Q19/A47 and Q29 on 7-8 Dec) succeeded: 4K 3840x2160, 962.9 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.9 dB, peak -0.3 dB; warnings are one minor timing note (outro2 starts 0.1 s late) and 'reused q19's' buzzer notes for q20-q50. Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped and tiled into four sheets of 25: toys, consoles and games (Tamagotchi, Furby, Game Boy, PlayStation, N64, Dreamcast/Sega, Tetris, Snake, Crash Bandicoot, Sonic/Knuckles, Super Mario 64, Pogs, Polly Pocket), cartoons and animation (Bugs Bunny, Tarzan, A Bug's Life, Pinky and the Brain, Iron Giant, Wallace and Gromit, Minions, Teletubbies and Bananas in Pyjamas in costume) and objects (floppy disk, CD, MiniDisc-era headphones, euro notes, Nokia, brick phone, Eiffel Tower, Mars, rover). Checked closer with 1 fps strips: Q41 is Santa in costume behind a stack of presents (face hidden), Q24 giant robots, Q05 a cartoon basketball player, A38 scrunchies shown on the back of a head. Hands only in Q08, A35 and Q40. No real people's faces or unsuitable content, and each GIF fits its question. Spot-checked full frames: intro, Q01/A01, Q25/A25 and outro; text fits its boxes. Thumbnails: the build's A and B included a Nintendo 2DS still captioned '2013' (A04) and a Tumblr watermark (A10), so thumbnail_tiles was changed to 1, 2, 31, 9, 3, 7, 12, 14, 32, 40, 5, 44 and the Thumbnails workflow (run 48013713912) re-made A and B on the same release. Checked: heading 'The 90s Quiz #24' and hook 'Only REAL 90s kids would know' full width in Nunito Sans Bold / Tinos Italic; A is a 12-still grid, B a 4-still grid (Tamagotchi, Furby, Game Boy, Knuckles) with the '50 QUESTIONS' badge; no real faces, watermarks or off-era captions. The video itself is unchanged by the tile edit.",
+      "source_commit": "d364eed",
+      "duration_s": 962.9,
+      "release_tag": "quiz-24-preview-60"
     }
   },
   "questions": [
