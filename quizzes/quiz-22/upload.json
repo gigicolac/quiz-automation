@@ -1,0 +1,52 @@
+{
+  "quiz": "quiz-22",
+  "channel": {
+    "id": "UCbP3HMh1h7XAWUruf_M8n7g",
+    "title": "One More Quiz!"
+  },
+  "status": "scheduled",
+  "started_at": "2026-12-08T07:00:18.703936+00:00",
+  "title": "How Well Do You REALLY Know General Knowledge? ❄️ 50 Questions Everyone Should Know | Quiz #22",
+  "intended_publish_at": "2026-12-10T20:00:00Z",
+  "publish_at_local": {
+    "US Eastern": "Thu 10 Dec 2026 15:00 EST",
+    "Sydney": "Fri 11 Dec 2026 07:00 AEDT"
+  },
+  "release_tag": "quiz-22-preview-53",
+  "playlist": "General Knowledge Quizzes",
+  "problems": "0:28 Which black-and-white bird can't fly but swims brilliantly?\n0:45 What are the dancing lights in Arctic skies called?\n1:04 How many sides does a snowflake usually have?\n1:24 What do you call a huge block of ice floating at sea?\n1:42 Which big white bear lives in the Arctic?\n2:00 Which snowy magical land do children reach through a wardrobe?\n2:19 What is the capital city of Norway?\n2:37 What do you call a dome-shaped house made of snow blocks?\n2:54 What is frozen carbon dioxide better known as?\n3:13 Which film stars penguins Skipper, Kowalski, Rico and Private?\n3:31 Which sport is played on ice with stones and brooms?\n3:50 How many degrees are in a right angle?\n4:08 Which country has a red maple leaf on its flag?\n4:26 In Happy Feet, what can Mumble the penguin do that others can't?\n4:45 What is the capital city of Iceland?\n5:03 Which organ pumps blood around your body?\n5:21 What is it called when animals sleep through the winter?\n5:38 Which 1993 film brought dinosaurs back to life on an island?\n5:57 What is H2O better known as?\n6:16 Which city is home to Red Square and the Kremlin?\n6:34 At what temperature in Celsius does water freeze?\n6:54 In Monsters, Inc., where are Mike and Sulley banished to?\n7:12 In which sport do players score with a puck?\n7:31 What is the plural of 'mouse'?\n7:48 Which gas do humans need to breathe in to live?\n8:06 What is the name for a group of lions?\n8:24 What is the longest river in Europe?\n8:43 What is the capital city of Finland?\n9:01 How many legs does a crab have?\n9:17 In Mary Poppins, what does Mary use to fly?\n9:34 Which is the largest member of the deer family?\n9:53 What do you call a baby seal?\n10:10 How many hours are in a week?\n10:28 In Ice Age, what kind of animal is Sid?\n10:47 What is the highest mountain in Africa?\n11:05 Who was granted the first patent for the telephone in 1876?\n11:24 What is the largest country in South America?\n11:41 In what year did the Titanic sink?\n11:58 What is the Japanese art of paper folding called?\n12:15 Which 2014 Disney film features a robot called Baymax?\n12:35 What is the chemical symbol for silver?\n12:52 Which scientist developed the theory of relativity?\n13:12 Which strait separates Russia from Alaska?\n13:30 Which Australian state is an island?\n13:47 How many symphonies did Beethoven complete?\n14:05 What is the capital city of Switzerland?\n14:23 What is the most common gas in Earth's atmosphere?\n14:40 What is the line of 0° longitude called?\n14:56 Which is the smallest of the world's five oceans?\n15:13 Which town hosted the first Winter Olympics in 1924?",
+  "steps": {
+    "captions": "uploaded",
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+      "title": "General Knowledge Quizzes",
+      "created": false
+    }
+  },
+  "video_id": "EJDArlfaco0",
+  "url": "https://youtu.be/EJDArlfaco0",
+  "upload_completed_at": "2026-12-08T07:00:37Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: General Knowledge Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know General Knowledge? ❄️ 50 Questions Everyone Should Know | Quiz #22 + thumbnail A | Think You REALLY Know General Knowledge? 🤔 Prove It in 50 Questions | Quiz #22 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2026-12-10T20:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-10T20:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-08T07:02:17Z"
+}
