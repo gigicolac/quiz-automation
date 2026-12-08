@@ -1,13 +1,13 @@
 {
   "status": "success",
-  "release_tag": "quiz-24-preview-58",
-  "source_commit": "1befd83ce9272a7a312a01f58e8f5a628fed0e31",
-  "run_id": "47938218492",
+  "release_tag": "quiz-24-preview-59",
+  "source_commit": "c8714ab3f93294fe33c2e4bf679fdd261cb431ba",
+  "run_id": "47965630902",
   "tts": "chatterbox",
   "report": {
     "quiz": "quiz-24",
     "tts": "chatterbox",
-    "duration_s": 962.9,
+    "duration_s": 962.86,
     "segments": [
       {
         "name": "intro",
@@ -281,22 +281,22 @@
       },
       {
         "name": "q27",
-        "start": 507.97,
+        "start": 507.96,
         "dur": 10.6
       },
       {
         "name": "a27",
-        "start": 518.57,
+        "start": 518.56,
         "dur": 7.5
       },
       {
         "name": "q28",
-        "start": 526.07,
+        "start": 526.06,
         "dur": 10.6
       },
       {
         "name": "a28",
-        "start": 536.67,
+        "start": 536.66,
         "dur": 6.83
       },
       {
@@ -311,32 +311,32 @@
       },
       {
         "name": "q30",
-        "start": 561.47,
+        "start": 561.46,
         "dur": 10.6
       },
       {
         "name": "a30",
-        "start": 572.07,
+        "start": 572.06,
         "dur": 7.1
       },
       {
         "name": "q31",
-        "start": 579.17,
+        "start": 579.16,
         "dur": 10.6
       },
       {
         "name": "a31",
-        "start": 589.77,
+        "start": 589.76,
         "dur": 5.9
       },
       {
         "name": "q32",
-        "start": 595.67,
+        "start": 595.66,
         "dur": 10.6
       },
       {
         "name": "a32",
-        "start": 606.27,
+        "start": 606.26,
         "dur": 7.57
       },
       {
@@ -487,41 +487,41 @@
       {
         "name": "a47",
         "start": 877.36,
-        "dur": 5.27
+        "dur": 5.23
       },
       {
         "name": "q48",
-        "start": 882.63,
+        "start": 882.6,
         "dur": 10.6
       },
       {
         "name": "a48",
-        "start": 893.23,
+        "start": 893.2,
         "dur": 8.33
       },
       {
         "name": "q49",
-        "start": 901.56,
+        "start": 901.53,
         "dur": 10.6
       },
       {
         "name": "a49",
-        "start": 912.16,
+        "start": 912.13,
         "dur": 6.73
       },
       {
         "name": "q50",
-        "start": 918.9,
+        "start": 918.86,
         "dur": 10.6
       },
       {
         "name": "a50",
-        "start": 929.5,
+        "start": 929.46,
         "dur": 7.43
       },
       {
         "name": "outro",
-        "start": 936.93,
+        "start": 936.9,
         "dur": 25.97
       }
     ],
@@ -709,322 +709,322 @@
       {
         "kind": "Q",
         "start": 319.07,
-        "end": 342.73
+        "end": 382.67
       },
       {
         "kind": "A",
-        "start": 342.73,
-        "end": 347.37
+        "start": 382.67,
+        "end": 387.3
       },
       {
         "kind": "Q",
-        "start": 347.37,
-        "end": 358.4
+        "start": 387.3,
+        "end": 398.33
       },
       {
         "kind": "A",
-        "start": 358.4,
-        "end": 370.17
+        "start": 398.33,
+        "end": 410.07
       },
       {
         "kind": "Q",
-        "start": 370.17,
-        "end": 381.2
+        "start": 410.07,
+        "end": 421.1
       },
       {
         "kind": "A",
-        "start": 381.2,
-        "end": 385.0
+        "start": 421.1,
+        "end": 424.9
       },
       {
         "kind": "Q",
-        "start": 385.0,
-        "end": 396.03
+        "start": 424.9,
+        "end": 435.93
       },
       {
         "kind": "A",
-        "start": 396.03,
-        "end": 398.43
+        "start": 435.93,
+        "end": 438.37
       },
       {
         "kind": "Q",
-        "start": 398.43,
-        "end": 409.47
+        "start": 438.37,
+        "end": 449.4
       },
       {
         "kind": "A",
-        "start": 409.47,
-        "end": 414.5
+        "start": 449.4,
+        "end": 454.4
       },
       {
         "kind": "Q",
-        "start": 414.5,
-        "end": 425.53
+        "start": 454.4,
+        "end": 465.43
       },
       {
         "kind": "A",
-        "start": 425.53,
-        "end": 429.43
+        "start": 465.43,
+        "end": 469.33
       },
       {
         "kind": "Q",
-        "start": 429.43,
-        "end": 440.47
+        "start": 469.33,
+        "end": 480.37
       },
       {
         "kind": "A",
-        "start": 440.47,
-        "end": 445.47
+        "start": 480.37,
+        "end": 485.37
       },
       {
         "kind": "Q",
-        "start": 445.47,
-        "end": 456.5
+        "start": 485.37,
+        "end": 496.4
       },
       {
         "kind": "A",
-        "start": 456.5,
-        "end": 459.3
+        "start": 496.4,
+        "end": 499.23
       },
       {
         "kind": "Q",
-        "start": 459.3,
-        "end": 470.33
+        "start": 499.23,
+        "end": 510.27
       },
       {
         "kind": "A",
-        "start": 470.33,
-        "end": 474.53
+        "start": 510.27,
+        "end": 514.47
       },
       {
         "kind": "Q",
-        "start": 474.53,
-        "end": 485.57
+        "start": 514.47,
+        "end": 525.5
       },
       {
         "kind": "A",
-        "start": 485.57,
-        "end": 490.57
+        "start": 525.5,
+        "end": 530.5
       },
       {
         "kind": "Q",
-        "start": 490.57,
-        "end": 501.6
+        "start": 530.5,
+        "end": 541.53
       },
       {
         "kind": "A",
-        "start": 501.6,
-        "end": 503.53
+        "start": 541.53,
+        "end": 543.47
       },
       {
         "kind": "Q",
-        "start": 503.53,
-        "end": 514.57
+        "start": 543.47,
+        "end": 554.5
       },
       {
         "kind": "A",
-        "start": 514.57,
-        "end": 519.57
+        "start": 554.5,
+        "end": 559.5
       },
       {
         "kind": "Q",
-        "start": 519.57,
-        "end": 531.57
+        "start": 559.5,
+        "end": 571.5
       },
       {
         "kind": "A",
-        "start": 531.57,
-        "end": 536.6
+        "start": 571.5,
+        "end": 576.53
       },
       {
         "kind": "Q",
-        "start": 536.6,
-        "end": 547.63
+        "start": 576.53,
+        "end": 587.57
       },
       {
         "kind": "A",
-        "start": 547.63,
-        "end": 555.63
+        "start": 587.57,
+        "end": 595.57
       },
       {
         "kind": "Q",
-        "start": 555.63,
-        "end": 566.67
+        "start": 595.57,
+        "end": 606.6
       },
       {
         "kind": "A",
-        "start": 566.67,
-        "end": 574.67
+        "start": 606.6,
+        "end": 614.6
       },
       {
         "kind": "Q",
-        "start": 574.67,
-        "end": 585.7
+        "start": 614.6,
+        "end": 625.63
       },
       {
         "kind": "A",
-        "start": 585.7,
-        "end": 588.73
+        "start": 625.63,
+        "end": 628.63
       },
       {
         "kind": "Q",
-        "start": 588.73,
-        "end": 599.77
+        "start": 628.63,
+        "end": 639.67
       },
       {
         "kind": "A",
-        "start": 599.77,
-        "end": 602.5
+        "start": 639.67,
+        "end": 642.4
       },
       {
         "kind": "Q",
-        "start": 602.5,
-        "end": 632.57
+        "start": 642.4,
+        "end": 672.47
       },
       {
         "kind": "A",
-        "start": 632.57,
-        "end": 636.3
+        "start": 672.47,
+        "end": 676.23
       },
       {
         "kind": "Q",
-        "start": 636.3,
-        "end": 651.3
+        "start": 676.23,
+        "end": 691.23
       },
       {
         "kind": "A",
-        "start": 651.3,
-        "end": 654.33
+        "start": 691.23,
+        "end": 694.27
       },
       {
         "kind": "Q",
-        "start": 654.33,
-        "end": 665.37
+        "start": 694.27,
+        "end": 705.3
       },
       {
         "kind": "A",
-        "start": 665.37,
-        "end": 669.9
+        "start": 705.3,
+        "end": 709.8
       },
       {
         "kind": "Q",
-        "start": 669.9,
-        "end": 680.93
+        "start": 709.8,
+        "end": 720.83
       },
       {
         "kind": "A",
-        "start": 680.93,
-        "end": 684.53
+        "start": 720.83,
+        "end": 724.43
       },
       {
         "kind": "Q",
-        "start": 684.53,
-        "end": 695.57
+        "start": 724.43,
+        "end": 735.47
       },
       {
         "kind": "A",
-        "start": 695.57,
-        "end": 702.57
+        "start": 735.47,
+        "end": 742.47
       },
       {
         "kind": "Q",
-        "start": 702.57,
-        "end": 713.6
+        "start": 742.47,
+        "end": 753.5
       },
       {
         "kind": "A",
-        "start": 713.6,
-        "end": 718.6
+        "start": 753.5,
+        "end": 758.53
       },
       {
         "kind": "Q",
-        "start": 718.6,
-        "end": 729.63
+        "start": 758.53,
+        "end": 769.57
       },
       {
         "kind": "A",
-        "start": 729.63,
-        "end": 738.03
+        "start": 769.57,
+        "end": 777.97
       },
       {
         "kind": "Q",
-        "start": 738.03,
-        "end": 749.07
+        "start": 777.97,
+        "end": 789.0
       },
       {
         "kind": "A",
-        "start": 749.07,
-        "end": 756.27
+        "start": 789.0,
+        "end": 796.2
       },
       {
         "kind": "Q",
-        "start": 756.27,
-        "end": 767.3
+        "start": 796.2,
+        "end": 807.23
       },
       {
         "kind": "A",
-        "start": 767.3,
-        "end": 773.47
+        "start": 807.23,
+        "end": 813.37
       },
       {
         "kind": "Q",
-        "start": 773.47,
-        "end": 784.5
+        "start": 813.37,
+        "end": 824.4
       },
       {
         "kind": "A",
-        "start": 784.5,
-        "end": 787.5
+        "start": 824.4,
+        "end": 827.43
       },
       {
         "kind": "Q",
-        "start": 787.5,
-        "end": 798.53
+        "start": 827.43,
+        "end": 838.47
       },
       {
         "kind": "A",
-        "start": 798.53,
-        "end": 800.93
+        "start": 838.47,
+        "end": 840.87
       },
       {
         "kind": "Q",
-        "start": 800.93,
-        "end": 811.97
+        "start": 840.87,
+        "end": 851.9
       },
       {
         "kind": "A",
-        "start": 811.97,
-        "end": 817.7
+        "start": 851.9,
+        "end": 856.4
       },
       {
         "kind": "Q",
-        "start": 817.7,
-        "end": 828.73
+        "start": 856.4,
+        "end": 867.43
       },
       {
         "kind": "A",
-        "start": 828.73,
-        "end": 830.87
+        "start": 867.43,
+        "end": 869.53
       },
       {
         "kind": "Q",
-        "start": 830.87,
-        "end": 841.9
+        "start": 869.53,
+        "end": 880.57
       },
       {
         "kind": "A",
-        "start": 841.9,
-        "end": 844.6
+        "start": 880.57,
+        "end": 883.27
       },
       {
         "kind": "Q",
-        "start": 844.6,
-        "end": 855.63
+        "start": 883.27,
+        "end": 894.3
       },
       {
         "kind": "A",
-        "start": 855.63,
-        "end": 858.63
+        "start": 894.3,
+        "end": 897.3
       }
     ],
     "levels_db": {
@@ -1067,5 +1067,5 @@
       "q50: no buzzer in the Canva audio; reused q19's"
     ]
   },
-  "log_tail": "-rw-r--r-- 1 runner runner      8725 Dec  7 23:05 canva_state.json\n-rw-r--r-- 1 runner runner   2324606 Dec  7 23:06 intro.mp4\n-rw-r--r-- 1 runner runner  16065989 Dec  7 23:07 outro.mp4\ndrwxr-xr-x 2 runner runner      4096 Dec  7 23:07 pairs\n-rw-r--r-- 1 runner runner   8333450 Dec  7 23:07 rules.mp4\n-rw-r--r-- 1 runner runner 318559561 Dec  7 23:05 slides.mp4\n-rw-r--r-- 1 runner runner      2550 Dec  7 23:05 slides.txt\n-rw-r--r-- 1 runner runner        17 Dec  7 23:07 source.sha\n-rw-r--r-- 1 runner runner        17 Dec  7 22:50 stored.sha\n== __run_6\n== __run_7\n== __run_8\nScript: 106 lines\nLoading Chatterbox (CPU)…\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.\n  deprecate(\"LoRACompatibleLinear\", \"1.0.0\", deprecation_message)\nloaded PerthNet (Implicit) at step 250,000\nSlides: 100 pages found\nDone: /home/runner/work/_temp/out/quiz-24.mp4 (16.0 min), 32 warning(s)\n  ! outro2: starts 0.1 s late (previous line ran long)\n  ! q20: no buzzer in the Canva audio; reused q19's\n  ! q21: no buzzer in the Canva audio; reused q19's\n  ! q22: no buzzer in the Canva audio; reused q19's\n  ! q23: no buzzer in the Canva audio; reused q19's\n  ! q24: no buzzer in the Canva audio; reused q19's\n  ! q25: no buzzer in the Canva audio; reused q19's\n  ! q26: no buzzer in the Canva audio; reused q19's\n  ! q27: no buzzer in the Canva audio; reused q19's\n  ! q28: no buzzer in the Canva audio; reused q19's\n  ! q29: no buzzer in the Canva audio; reused q19's\n  ! q30: no buzzer in the Canva audio; reused q19's\n  ! q31: no buzzer in the Canva audio; reused q19's\n  ! q32: no buzzer in the Canva audio; reused q19's\n  ! q33: no buzzer in the Canva audio; reused q19's\n  ! q34: no buzzer in the Canva audio; reused q19's\n  ! q35: no buzzer in the Canva audio; reused q19's\n  ! q36: no buzzer in the Canva audio; reused q19's\n  ! q37: no buzzer in the Canva audio; reused q19's\n  ! q38: no buzzer in the Canva audio; reused q19's\n  ! q39: no buzzer in the Canva audio; reused q19's\n  ! q40: no buzzer in the Canva audio; reused q19's\n  ! q41: no buzzer in the Canva audio; reused q19's\n  ! q42: no buzzer in the Canva audio; reused q19's\n  ! q43: no buzzer in the Canva audio; reused q19's\n  ! q44: no buzzer in the Canva audio; reused q19's\n  ! q45: no buzzer in the Canva audio; reused q19's\n  ! q46: no buzzer in the Canva audio; reused q19's\n  ! q47: no buzzer in the Canva audio; reused q19's\n  ! q48: no buzzer in the Canva audio; reused q19's\n  ! q49: no buzzer in the Canva audio; reused q19's\n  ! q50: no buzzer in the Canva audio; reused q19's\n== __run_10\nhttps://github.com/gigicolac/quiz-automation/releases/tag/untagged-cdc106485e1fb966282b\n== __run_11\n-rw-r--r--+ 1 root root 113328 Dec  7 23:25 /usr/share/fonts/truetype/google-fonts/NunitoSans-Bold.ttf\n-rw-r--r--+ 1 root root 549824 Dec  7 23:25 /usr/share/fonts/truetype/google-fonts/Tinos-Italic.ttf\nthumbnail-a.jpg: 2560x1440, JPEG quality 95, 1.02 MB, band red, layout grid12\nthumbnail-b.jpg: 2560x1440, JPEG quality 95, 0.92 MB, band red, layout grid4\nstudio-thumbnails: quiz-24 published\n"
+  "log_tail": "-rw-r--r-- 1 runner runner      8725 Dec  8 02:08 canva_state.json\n-rw-r--r-- 1 runner runner   2324606 Dec  8 02:08 intro.mp4\n-rw-r--r-- 1 runner runner  16065989 Dec  8 02:09 outro.mp4\ndrwxr-xr-x 2 runner runner      4096 Dec  8 02:09 pairs\n-rw-r--r-- 1 runner runner   8334496 Dec  8 02:09 rules.mp4\n-rw-r--r-- 1 runner runner 334898164 Dec  8 02:07 slides.mp4\n-rw-r--r-- 1 runner runner      2550 Dec  8 02:07 slides.txt\n-rw-r--r-- 1 runner runner        17 Dec  8 02:09 source.sha\n-rw-r--r-- 1 runner runner        17 Dec  8 01:48 stored.sha\n== __run_6\n== __run_7\n== __run_8\nScript: 106 lines\nLoading Chatterbox (CPU)…\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.\n  deprecate(\"LoRACompatibleLinear\", \"1.0.0\", deprecation_message)\nloaded PerthNet (Implicit) at step 250,000\nSlides: 100 pages found\nDone: /home/runner/work/_temp/out/quiz-24.mp4 (16.0 min), 32 warning(s)\n  ! outro2: starts 0.1 s late (previous line ran long)\n  ! q20: no buzzer in the Canva audio; reused q19's\n  ! q21: no buzzer in the Canva audio; reused q19's\n  ! q22: no buzzer in the Canva audio; reused q19's\n  ! q23: no buzzer in the Canva audio; reused q19's\n  ! q24: no buzzer in the Canva audio; reused q19's\n  ! q25: no buzzer in the Canva audio; reused q19's\n  ! q26: no buzzer in the Canva audio; reused q19's\n  ! q27: no buzzer in the Canva audio; reused q19's\n  ! q28: no buzzer in the Canva audio; reused q19's\n  ! q29: no buzzer in the Canva audio; reused q19's\n  ! q30: no buzzer in the Canva audio; reused q19's\n  ! q31: no buzzer in the Canva audio; reused q19's\n  ! q32: no buzzer in the Canva audio; reused q19's\n  ! q33: no buzzer in the Canva audio; reused q19's\n  ! q34: no buzzer in the Canva audio; reused q19's\n  ! q35: no buzzer in the Canva audio; reused q19's\n  ! q36: no buzzer in the Canva audio; reused q19's\n  ! q37: no buzzer in the Canva audio; reused q19's\n  ! q38: no buzzer in the Canva audio; reused q19's\n  ! q39: no buzzer in the Canva audio; reused q19's\n  ! q40: no buzzer in the Canva audio; reused q19's\n  ! q41: no buzzer in the Canva audio; reused q19's\n  ! q42: no buzzer in the Canva audio; reused q19's\n  ! q43: no buzzer in the Canva audio; reused q19's\n  ! q44: no buzzer in the Canva audio; reused q19's\n  ! q45: no buzzer in the Canva audio; reused q19's\n  ! q46: no buzzer in the Canva audio; reused q19's\n  ! q47: no buzzer in the Canva audio; reused q19's\n  ! q48: no buzzer in the Canva audio; reused q19's\n  ! q49: no buzzer in the Canva audio; reused q19's\n  ! q50: no buzzer in the Canva audio; reused q19's\n== __run_10\nhttps://github.com/gigicolac/quiz-automation/releases/tag/untagged-53681edf70298b169ac1\n== __run_11\n-rw-r--r--+ 1 root root 113328 Dec  8 02:32 /usr/share/fonts/truetype/google-fonts/NunitoSans-Bold.ttf\n-rw-r--r--+ 1 root root 549824 Dec  8 02:32 /usr/share/fonts/truetype/google-fonts/Tinos-Italic.ttf\nthumbnail-a.jpg: 2560x1440, JPEG quality 95, 1.02 MB, band red, layout grid12\nthumbnail-b.jpg: 2560x1440, JPEG quality 95, 0.92 MB, band red, layout grid4\nstudio-thumbnails: quiz-24 unchanged\n"
 }
