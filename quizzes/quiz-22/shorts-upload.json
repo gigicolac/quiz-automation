@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-22",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-22-short-1.jpg",
+        "playlist": {
+          "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+          "title": "General Knowledge Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-04T00:00:00Z",
+      "problems": "0:00 Which snowy magical land do children reach through a wardrobe?\n0:19 Which film stars penguins Skipper, Kowalski, Rico and Private?\n0:39 In Happy Feet, what can Mumble the penguin do that others can't?\n1:00 Which 1993 film brought dinosaurs back to life on an island?\n1:21 In Monsters, Inc., where are Mike and Sulley banished to?\n1:41 In Mary Poppins, what does Mary use to fly?\n1:59 In Ice Age, what kind of animal is Sid?",
+      "video_id": "6cFUK4QbCvI",
+      "url": "https://youtube.com/shorts/6cFUK4QbCvI",
+      "title": "Can you beat the average score? 🧠 General Knowledge Quiz #22",
+      "description": "Sneak peek 👀 7 questions. Can you beat the average score?\n\nThis is just a taste of this week's General Knowledge Quiz #22, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/EJDArlfaco0\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #generalknowledge #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-08T07:54:56Z",
+      "questions": [
+        6,
+        10,
+        14,
+        18,
+        22,
+        30,
+        34
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/EJDArlfaco0.",
+        "Playlist: check it is in 'General Knowledge Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-12T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Sat 12 Dec 2026 18:00 EST",
+        "Sydney": "Sun 13 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-22-short-2.jpg",
+        "playlist": {
+          "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+          "title": "General Knowledge Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-01T00:00:00Z",
+      "problems": "0:00 What do you call a dome-shaped house made of snow blocks?\n0:18 What is frozen carbon dioxide better known as?\n0:37 Which film stars penguins Skipper, Kowalski, Rico and Private?\n0:57 Which sport is played on ice with stones and brooms?\n1:17 How many degrees are in a right angle?\n1:34 Which country has a red maple leaf on its flag?\n1:52 In Happy Feet, what can Mumble the penguin do that others can't?",
+      "video_id": "jnrP5GwnT5I",
+      "url": "https://youtube.com/shorts/jnrP5GwnT5I",
+      "title": "No multiple choice. No hints. Can you get them all? 🧠 General Knowledge Quiz #22",
+      "description": "Sneak peek 👀 No multiple choice, no hints, five seconds each. Can you get all 7?\n\nThis is just a taste of this week's General Knowledge Quiz #22, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/EJDArlfaco0\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #generalknowledge #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-08T07:55:04Z",
+      "questions": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/EJDArlfaco0.",
+        "Playlist: check it is in 'General Knowledge Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-13T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Sun 13 Dec 2026 18:00 EST",
+        "Sydney": "Mon 14 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}
