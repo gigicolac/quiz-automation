@@ -128,7 +128,8 @@
       "n": 19,
       "question_query": "toy compact",
       "answer_query": "polly pocket",
-      "match": []
+      "match": [],
+      "question_pick": "11543"
     },
     {
       "n": 20,
@@ -316,7 +317,8 @@
       "question_query": "text message animation",
       "answer_query": "text message",
       "match": [],
-      "question_pick": "VeerK4hE9sjoB8e6OQ"
+      "question_pick": "VeerK4hE9sjoB8e6OQ",
+      "answer_pick": "GjWgHB1qaD7KP1V90d"
     },
     {
       "n": 48,
