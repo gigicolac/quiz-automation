@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-23",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-23-short-1.jpg",
+        "playlist": {
+          "id": "PLQqkoPSuWpdU",
+          "title": "Movie Songs Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-05T00:00:00Z",
+      "problems": "0:00 Which Frozen song says the cold never bothered her anyway?\n0:18 Which song opens The Lion King?\n0:35 In Encanto, 'We don't talk about...' whom?\n0:54 In The Jungle Book, which song does Baloo sing?\n1:14 In Moana, which song does the demigod Maui sing?\n1:32 Which song do Aladdin and Jasmine sing on a magic carpet?\n1:51 Which Despicable Me 2 song makes everyone clap along?",
+      "video_id": "5YPrXWo6UlI",
+      "url": "https://youtube.com/shorts/5YPrXWo6UlI",
+      "title": "No multiple choice. No hints. Can you get them all? 🧠 Movie Songs Quiz #23",
+      "description": "Sneak peek 👀 No multiple choice, no hints, five seconds each. Can you get all 7?\n\nThis is just a taste of this week's Movie Songs Quiz #23, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/KtiPhTWy8XU\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #moviesongs #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-10T10:44:37Z",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/KtiPhTWy8XU.",
+        "Playlist: check it is in 'Movie Songs Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-14T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Mon 14 Dec 2026 18:00 EST",
+        "Sydney": "Tue 15 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-23-short-2.jpg",
+        "playlist": {
+          "id": "PLQqkoPSuWpdU",
+          "title": "Movie Songs Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-07T00:00:00Z",
+      "problems": "0:00 Which Frozen song says the cold never bothered her anyway?\n0:18 Which song opens The Lion King?\n0:35 In Encanto, 'We don't talk about...' whom?\n0:54 In The Jungle Book, which song does Baloo sing?\n1:14 In Moana, which song does the demigod Maui sing?\n1:32 Which song do Aladdin and Jasmine sing on a magic carpet?\n1:51 Which Despicable Me 2 song makes everyone clap along?",
+      "video_id": "PbByvGLVOOw",
+      "url": "https://youtube.com/shorts/PbByvGLVOOw",
+      "title": "Think you're smart? Prove it in 7 questions ⏱️ Movie Songs Quiz #23",
+      "description": "Sneak peek 👀 Think you're smart? 7 questions, five seconds each. Prove it.\n\nThis is just a taste of this week's Movie Songs Quiz #23, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/KtiPhTWy8XU\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #moviesongs #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-10T10:44:43Z",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/KtiPhTWy8XU.",
+        "Playlist: check it is in 'Movie Songs Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-15T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Tue 15 Dec 2026 18:00 EST",
+        "Sydney": "Wed 16 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}
