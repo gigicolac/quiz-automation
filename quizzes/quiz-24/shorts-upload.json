@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-24",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-24-short-1.jpg",
+        "playlist": {
+          "id": "PLPFkP0iWKyFM",
+          "title": "The 90s Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-10T00:00:00Z",
+      "problems": "0:00 In Space Jam, which cartoon rabbit plays basketball?\n0:19 Which 1995 film has a board game that unleashes a jungle?\n0:40 Which 1999 Disney film features a man raised by gorillas?\n1:02 In 1998's A Bug's Life, what kind of insect is Flik?\n1:21 Which 1995 film features a pig who wants to be a sheepdog?\n1:40 Which 1996 film follows a girl with magical powers who loves reading?\n1:59 Which 1999 film features a robot that eats metal?",
+      "video_id": "yIsTr_yH4Y8",
+      "url": "https://youtube.com/shorts/yIsTr_yH4Y8",
+      "title": "Think you're smart? Prove it in 7 questions ⏱️ The 90s Quiz #24",
+      "description": "Sneak peek 👀 Think you're smart? 7 questions, five seconds each. Prove it.\n\nThis is just a taste of this week's The 90s Quiz #24, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/j5GyOWLWx7U\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #the90s #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-12T12:01:09Z",
+      "questions": [
+        5,
+        6,
+        10,
+        13,
+        18,
+        22,
+        26
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/j5GyOWLWx7U.",
+        "Playlist: check it is in 'The 90s Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-16T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Wed 16 Dec 2026 18:00 EST",
+        "Sydney": "Thu 17 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-24-short-2.jpg",
+        "playlist": {
+          "id": "PLPFkP0iWKyFM",
+          "title": "The 90s Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-10T00:00:00Z",
+      "problems": "0:00 Which digital pet did 90s kids keep alive on a keyring?\n0:20 Which furry talking toy was the craze of 1998?\n0:39 Which 1996 game put Mario in a 3D world?\n1:00 What was Nintendo's famous 1989 handheld console called?\n1:21 In Space Jam, which cartoon rabbit plays basketball?\n1:41 Which 1995 film has a board game that unleashes a jungle?\n2:02 What were the collectable cardboard discs of the 90s called?",
+      "video_id": "ozjHy_4fetQ",
+      "url": "https://youtube.com/shorts/ozjHy_4fetQ",
+      "title": "7 questions, 5 seconds each. Can you keep up? ⏱️ The 90s Quiz #24",
+      "description": "Sneak peek 👀 7 questions, five seconds each, no warm-up. Can you keep up?\n\nThis is just a taste of this week's The 90s Quiz #24, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/j5GyOWLWx7U\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #the90s #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-12T12:01:18Z",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/j5GyOWLWx7U.",
+        "Playlist: check it is in 'The 90s Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-17T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Thu 17 Dec 2026 18:00 EST",
+        "Sydney": "Fri 18 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}
