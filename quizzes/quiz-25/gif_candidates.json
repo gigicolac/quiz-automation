@@ -1943,87 +1943,87 @@
     "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1OXduZ3BkZTQ3OHQ3djFuZDQwcmV3Z2p1em81czhtNmx4NzI1aHJhdyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/U3qYN8S0j3bpK/giphy_s.gif"
    }
   ],
-  "answer_query": "sun",
+  "answer_query": "sun space",
   "answer_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "3ROGCp62zakRW",
+    "id": "l378xGKOFPkHM2Vxe",
+    "user": "nasa",
+    "title": "Space Sun GIF by NASA",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l378xGKOFPkHM2Vxe/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/l378xGKOFPkHM2Vxe/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l378xGKOFPkHM2Vxe/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "APq0WQXgQQrKFcBbjP",
+    "user": "nasa",
+    "title": "Sun Planets GIF by NASA",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/APq0WQXgQQrKFcBbjP/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/APq0WQXgQQrKFcBbjP/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/APq0WQXgQQrKFcBbjP/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "VGbUTteIsJG4QwCUen",
+    "user": "brainpop",
+    "title": "Sun Earth GIF by BrainPOP",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VGbUTteIsJG4QwCUen/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/VGbUTteIsJG4QwCUen/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VGbUTteIsJG4QwCUen/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "h8sRbOtj55JACfGn8R",
+    "user": "europeanspaceagency",
+    "title": "Cartoon Stars GIF by European Space Agency - ESA",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h8sRbOtj55JACfGn8R/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/h8sRbOtj55JACfGn8R/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h8sRbOtj55JACfGn8R/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "3ogwG0cKu7x87xU6VG",
+    "user": "feistmusic",
+    "title": "Space Sun GIF by Feist",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ogwG0cKu7x87xU6VG/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/3ogwG0cKu7x87xU6VG/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ogwG0cKu7x87xU6VG/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "PFjus8wMwErfO",
     "user": "",
-    "title": "Day Sunshine GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ROGCp62zakRW/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/3ROGCp62zakRW/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ROGCp62zakRW/giphy_s.gif"
+    "title": "Nasa Astronomy GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PFjus8wMwErfO/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/PFjus8wMwErfO/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PFjus8wMwErfO/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "ctGFLebG1AqK4",
+    "id": "l2Sq7UcchYPqoR3vq",
+    "user": "nasa",
+    "title": "Solar Storm Space GIF by NASA",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2Sq7UcchYPqoR3vq/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/l2Sq7UcchYPqoR3vq/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2Sq7UcchYPqoR3vq/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "V1OxFHwOezao0",
     "user": "",
-    "title": "Sun On Fire GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ctGFLebG1AqK4/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/ctGFLebG1AqK4/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ctGFLebG1AqK4/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "e2dQRsvD8gqn6bdXJy",
-    "user": "teletubbiesofficial",
-    "title": "Fun Summer GIF by Teletubbies",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/e2dQRsvD8gqn6bdXJy/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/e2dQRsvD8gqn6bdXJy/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/e2dQRsvD8gqn6bdXJy/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "pKg7w5TkppQFuWhVw6",
-    "user": "mockofun",
-    "title": "Happy Summer GIF by MockoFun",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pKg7w5TkppQFuWhVw6/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/pKg7w5TkppQFuWhVw6/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pKg7w5TkppQFuWhVw6/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "c5b5njSO9L14hkXVQj",
-    "user": "canekzapatap",
-    "title": "Dua Lipa Art GIF by Canek",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/c5b5njSO9L14hkXVQj/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/c5b5njSO9L14hkXVQj/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/c5b5njSO9L14hkXVQj/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "JRgjhKV4UvgCpcue0q",
-    "user": "workingtitlefilms",
-    "title": "Mr Bean Beach GIF by Working Title",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JRgjhKV4UvgCpcue0q/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/JRgjhKV4UvgCpcue0q/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JRgjhKV4UvgCpcue0q/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "loUqCMSfXHcsVb3cUZ",
-    "user": "tessieng",
-    "title": "Digital Art Illustration GIF by Tessi Eng",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/loUqCMSfXHcsVb3cUZ/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/loUqCMSfXHcsVb3cUZ/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/loUqCMSfXHcsVb3cUZ/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "oROqN3ME6vvDpkzbdX",
-    "user": "twistedgif",
-    "title": "Happy Good Morning GIF by TwistedGif",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oROqN3ME6vvDpkzbdX/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/oROqN3ME6vvDpkzbdX/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cnlvczgzNGtvNnc4YThwZWtjenBkMWpsY212ZXJ2M252Y3FsdGVmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oROqN3ME6vvDpkzbdX/giphy_s.gif"
+    "title": "Sun Solar Flare GIF",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/V1OxFHwOezao0/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/V1OxFHwOezao0/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWl0amg5bG5kczJ3ZDdtamNqN3Zmc2VlN24yemxxOHM5aTJtdGtoYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/V1OxFHwOezao0/giphy_s.gif"
    }
   ]
  },
@@ -3971,87 +3971,87 @@
     "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1YTJ3YWg5eTlnaHYzMXFydXRoeTBuMWM2cnpmYnRvYm5vaWp5NzdpayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oCNtss9CTgsLIxl0pA/giphy_s.gif"
    }
   ],
-  "answer_query": "kimchi",
+  "answer_query": "korea flag",
   "answer_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "yaGesCHhS6Z0xv94Bh",
-    "user": "himart_koreanmarket",
-    "title": "Dance Love GIF by Himart_Koreanmarket",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yaGesCHhS6Z0xv94Bh/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/yaGesCHhS6Z0xv94Bh/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yaGesCHhS6Z0xv94Bh/giphy_s.gif"
+    "id": "274oCYbGZUQKUEW5rH",
+    "user": "xponentialdesign",
+    "title": "South Korea Loop GIF by xponentialdesign",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/274oCYbGZUQKUEW5rH/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/274oCYbGZUQKUEW5rH/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/274oCYbGZUQKUEW5rH/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "3ogwFVA3v6rYcnO5cA",
-    "user": "",
-    "title": "Korean GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ogwFVA3v6rYcnO5cA/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/3ogwFVA3v6rYcnO5cA/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ogwFVA3v6rYcnO5cA/giphy_s.gif"
+    "id": "nPkDRTgcTxu84elFBf",
+    "user": "xponentialdesign",
+    "title": "South Korea Loop GIF by xponentialdesign",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nPkDRTgcTxu84elFBf/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/nPkDRTgcTxu84elFBf/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nPkDRTgcTxu84elFBf/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "RxGgksAWr3SkjBUXGf",
-    "user": "ricerobot",
-    "title": "Rice Cooker Cooking GIF by Rice Robot",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RxGgksAWr3SkjBUXGf/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/RxGgksAWr3SkjBUXGf/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RxGgksAWr3SkjBUXGf/giphy_s.gif"
+    "id": "4SHBfu2nmZGT0UAHQr",
+    "user": "bostonuprising",
+    "title": "South Korea Esports GIF by Boston Uprising",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4SHBfu2nmZGT0UAHQr/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/4SHBfu2nmZGT0UAHQr/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4SHBfu2nmZGT0UAHQr/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "JLC0SlpQzb1Av5Qnjw",
-    "user": "ricerobot",
-    "title": "Hungry Rice Cooker GIF by Rice Robot",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JLC0SlpQzb1Av5Qnjw/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/JLC0SlpQzb1Av5Qnjw/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JLC0SlpQzb1Av5Qnjw/giphy_s.gif"
+    "id": "gfBNilOCH4BmM7rSBV",
+    "user": "fiba",
+    "title": "Waving Fiba World Cup GIF by FIBA",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gfBNilOCH4BmM7rSBV/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/gfBNilOCH4BmM7rSBV/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gfBNilOCH4BmM7rSBV/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "WrrjZGRSAavW8",
-    "user": "katwalla",
-    "title": "Coffee Break GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WrrjZGRSAavW8/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/WrrjZGRSAavW8/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WrrjZGRSAavW8/giphy_s.gif"
+    "id": "BvEdo6pO84LPKhf47j",
+    "user": "seoul_4k",
+    "title": "South Korea Flag GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/BvEdo6pO84LPKhf47j/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/BvEdo6pO84LPKhf47j/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/BvEdo6pO84LPKhf47j/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "xUPJPg2ybhf3F0Taec",
-    "user": "",
-    "title": "Korean GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUPJPg2ybhf3F0Taec/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/xUPJPg2ybhf3F0Taec/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUPJPg2ybhf3F0Taec/giphy_s.gif"
+    "id": "3If2VC0Tt9MFbYL8wq",
+    "user": "pacerwellness",
+    "title": "Happy South Korea GIF by Pacer Wellness",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3If2VC0Tt9MFbYL8wq/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/3If2VC0Tt9MFbYL8wq/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3If2VC0Tt9MFbYL8wq/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "XV3FbHC8XSJyg",
-    "user": "",
-    "title": "Kimchi Dancing GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XV3FbHC8XSJyg/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/XV3FbHC8XSJyg/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XV3FbHC8XSJyg/giphy_s.gif"
+    "id": "lMQvEG4oPuQUGphutp",
+    "user": "seoul_4k",
+    "title": "South Korea Flag GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lMQvEG4oPuQUGphutp/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/lMQvEG4oPuQUGphutp/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lMQvEG4oPuQUGphutp/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "h0CbmgC7ZaFEld9aiL",
-    "user": "hellofats",
-    "title": "\uc138\ube10\ud2f4 Kimchi GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h0CbmgC7ZaFEld9aiL/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/h0CbmgC7ZaFEld9aiL/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1aXY0Ymwwd3N2ZTZ1dGhhOXJkeGk4ZWZ3ejl4aWxqYnV6NWRyejc4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h0CbmgC7ZaFEld9aiL/giphy_s.gif"
+    "id": "Tg17L4cJtgQIFyPLtd",
+    "user": "lovegeun",
+    "title": "Korea Seoul GIF by geun",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Tg17L4cJtgQIFyPLtd/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/Tg17L4cJtgQIFyPLtd/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1c25oaWEzam82bHVldHJyZHhzYXRxaHNudGVrdWtxamh6dHVwaDRwNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Tg17L4cJtgQIFyPLtd/giphy_s.gif"
    }
   ]
  },
@@ -4478,87 +4478,87 @@
     "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnhvNm1uaTAza2xra3kzYXpmdWc3b2dzNmNza3Q3YTg5a25iMm1oMyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dOfZNxdeIKMgg/giphy_s.gif"
    }
   ],
-  "answer_query": "golden ticket",
+  "answer_query": "chocolate factory",
   "answer_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "DGZVi7pqVq7rq",
+    "id": "LeQ4gz6XOhla8",
     "user": "",
-    "title": "Golden Ticket Winner GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DGZVi7pqVq7rq/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/DGZVi7pqVq7rq/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DGZVi7pqVq7rq/giphy_s.gif"
+    "title": "Umpa Lumpa Oompa Loompas GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LeQ4gz6XOhla8/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/LeQ4gz6XOhla8/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LeQ4gz6XOhla8/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "VlZ2gfjYNxdVS",
+    "id": "PVfSR2nddzGz6",
     "user": "",
-    "title": "Freddie Highmore GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VlZ2gfjYNxdVS/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/VlZ2gfjYNxdVS/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VlZ2gfjYNxdVS/giphy_s.gif"
+    "title": "Sarcastic Charlie And The Chocolate Factory GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PVfSR2nddzGz6/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/PVfSR2nddzGz6/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PVfSR2nddzGz6/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "vM00jSJxSO6N0W0htn",
-    "user": "smokebuddydenmark",
-    "title": "Golden Ticket GIF by Allan SmokeBuddy",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vM00jSJxSO6N0W0htn/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/vM00jSJxSO6N0W0htn/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vM00jSJxSO6N0W0htn/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "3oEjHIzVGrgmjr9j0I",
+    "id": "JKSaYOkCHcblK",
     "user": "",
-    "title": "Golden Ticket Charlie GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oEjHIzVGrgmjr9j0I/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/3oEjHIzVGrgmjr9j0I/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oEjHIzVGrgmjr9j0I/giphy_s.gif"
+    "title": "Eat I Love Lucy GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JKSaYOkCHcblK/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/JKSaYOkCHcblK/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JKSaYOkCHcblK/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "p0KXTozbXjktO",
+    "id": "nXFof5gBI02BL71F7a",
+    "user": "warnerbrosde",
+    "title": "Magic Omg GIF by Warner Bros. Deutschland",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nXFof5gBI02BL71F7a/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/nXFof5gBI02BL71F7a/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nXFof5gBI02BL71F7a/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "26FPrOaapGPQE8JfG",
+    "user": "boomunderground",
+    "title": "Hostess Cupcakes GIF",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/26FPrOaapGPQE8JfG/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/26FPrOaapGPQE8JfG/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/26FPrOaapGPQE8JfG/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "14f2HfZuKw9BLi",
     "user": "",
-    "title": "Golden Ticket Charlie GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/p0KXTozbXjktO/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/p0KXTozbXjktO/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/p0KXTozbXjktO/giphy_s.gif"
+    "title": "Black And White Eating GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/14f2HfZuKw9BLi/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/14f2HfZuKw9BLi/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/14f2HfZuKw9BLi/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "l2SqeqTMuA2h2QKic",
-    "user": "charlieonbway",
-    "title": "Golden Ticket Winner GIF by Charlie and the Chocolate Factory ",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2SqeqTMuA2h2QKic/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/l2SqeqTMuA2h2QKic/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2SqeqTMuA2h2QKic/giphy_s.gif"
+    "id": "10foawSSAG5OnK",
+    "user": "",
+    "title": "Gene Wilder Oompa Loompa GIF",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/10foawSSAG5OnK/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/10foawSSAG5OnK/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/10foawSSAG5OnK/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "B6aGX9APNw3jGkoD3G",
-    "user": "aboutyou",
-    "title": "Ayshoppery GIF by ABOUT YOU",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/B6aGX9APNw3jGkoD3G/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/B6aGX9APNw3jGkoD3G/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/B6aGX9APNw3jGkoD3G/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "8mWv2PywuDmrwgy5AQ",
-    "user": "masterchefau",
-    "title": "Australia GIF by MasterChefAU",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mWv2PywuDmrwgy5AQ/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/8mWv2PywuDmrwgy5AQ/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NWZxaTMxZmprOWNzaDduMGp4Yzlzdzg0eTZmcG15ZXdvNXNuZjc2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mWv2PywuDmrwgy5AQ/giphy_s.gif"
+    "id": "Gyq7W6H3AklvG",
+    "user": "",
+    "title": "Charlie And The Chocolate Factory GIF",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Gyq7W6H3AklvG/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/Gyq7W6H3AklvG/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ejQxdWJuenh4ODVucWNybWl4am9keDJrZ2ExZWZjdjF0aGludzNiNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Gyq7W6H3AklvG/giphy_s.gif"
    }
   ]
  },
@@ -4816,77 +4816,27 @@
     "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1c3pqaTF6ZzBxMTk5NjB3dDBlNWgyemsxaTZrdzB6NW1jMm8yZnVmZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RWbjuGHoH7w8k7UmS9/giphy_s.gif"
    }
   ],
-  "answer_query": "bald eagle",
+  "answer_query": "eagle bird",
   "answer_candidates": [
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "eXBHkhdeMWZphHsIw8",
-    "user": "electionorg",
-    "title": "Intensifies American GIF by Election",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/eXBHkhdeMWZphHsIw8/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/eXBHkhdeMWZphHsIw8/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/eXBHkhdeMWZphHsIw8/giphy_s.gif"
-   },
    {
     "source": "giphy",
     "type": "gif",
     "id": "oW5jUnmzZYKOmi3psd",
     "user": "swag",
     "title": "Game Day Football GIF by Sealed With A GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oW5jUnmzZYKOmi3psd/giphy.mp4",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oW5jUnmzZYKOmi3psd/giphy.mp4",
     "clean_mp4": "https://media.giphy.com/media/oW5jUnmzZYKOmi3psd/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oW5jUnmzZYKOmi3psd/giphy_s.gif"
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oW5jUnmzZYKOmi3psd/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "hygghaO91j6RNiz57G",
-    "user": "tulyo_zinga",
-    "title": "Its Me GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hygghaO91j6RNiz57G/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/hygghaO91j6RNiz57G/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hygghaO91j6RNiz57G/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "IyVBsIiRGhaso",
-    "user": "",
-    "title": "American Flag GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IyVBsIiRGhaso/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/IyVBsIiRGhaso/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IyVBsIiRGhaso/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "Vgn1xgYYyOhMc",
-    "user": "",
-    "title": "Kill Wildlife GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Vgn1xgYYyOhMc/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/Vgn1xgYYyOhMc/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Vgn1xgYYyOhMc/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "6BiC8e8sypeow",
-    "user": "",
-    "title": "Usa Usa Freedom GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6BiC8e8sypeow/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/6BiC8e8sypeow/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6BiC8e8sypeow/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "d7vbmoGrHfmuc",
-    "user": "",
-    "title": "Independence Day Flag GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d7vbmoGrHfmuc/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/d7vbmoGrHfmuc/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d7vbmoGrHfmuc/giphy_s.gif"
+    "id": "A1d9iJMc0JTvQvekYJ",
+    "user": "erennren",
+    "title": "Angry Birds GIF",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/A1d9iJMc0JTvQvekYJ/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/A1d9iJMc0JTvQvekYJ/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/A1d9iJMc0JTvQvekYJ/giphy_s.gif"
    },
    {
     "source": "giphy",
@@ -4894,9 +4844,59 @@
     "id": "QWepZMZmFiljWadyYS",
     "user": "chrisfinesse111",
     "title": "Bird Ayooo GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QWepZMZmFiljWadyYS/giphy.mp4",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QWepZMZmFiljWadyYS/giphy.mp4",
     "clean_mp4": "https://media.giphy.com/media/QWepZMZmFiljWadyYS/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3Nkd2NxZmcxdG5ub3hwMzN4ZWJ1eWpudXgxOGFoc2Y0OHliemtvMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QWepZMZmFiljWadyYS/giphy_s.gif"
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QWepZMZmFiljWadyYS/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "U8EWCL55pHrGOfAZ7s",
+    "user": "suchgoodbirds",
+    "title": "Super Bowl Football GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/U8EWCL55pHrGOfAZ7s/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/U8EWCL55pHrGOfAZ7s/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/U8EWCL55pHrGOfAZ7s/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "IguMF2IyZ2hCL8eMOr",
+    "user": "",
+    "title": "Philadelphia Eagles Go Birds GIF",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IguMF2IyZ2hCL8eMOr/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/IguMF2IyZ2hCL8eMOr/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IguMF2IyZ2hCL8eMOr/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "hygghaO91j6RNiz57G",
+    "user": "tulyo_zinga",
+    "title": "Its Me GIF",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hygghaO91j6RNiz57G/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/hygghaO91j6RNiz57G/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hygghaO91j6RNiz57G/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "ZcUnFOgjxK6VlfmGjA",
+    "user": "yourbliss",
+    "title": "Angry Birds Animated Bird GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZcUnFOgjxK6VlfmGjA/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/ZcUnFOgjxK6VlfmGjA/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZcUnFOgjxK6VlfmGjA/giphy_s.gif"
+   },
+   {
+    "source": "giphy",
+    "type": "gif",
+    "id": "VBVY9IJKDxwHK",
+    "user": "",
+    "title": "Hungry Bird GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VBVY9IJKDxwHK/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/VBVY9IJKDxwHK/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Njc0aTJueHBxY2VsZDgyZ2EyOXExb2xlYXRuaWplemRjcjJqZ2N5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VBVY9IJKDxwHK/giphy_s.gif"
    }
   ]
  },
@@ -6254,87 +6254,87 @@
  },
  {
   "n": 38,
-  "question_query": "milan",
+  "question_query": "christmas cake",
   "question_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "DXPpGu4aKCHJN9hBcS",
-    "user": "med1405",
-    "title": "Ac Milan GIF",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DXPpGu4aKCHJN9hBcS/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/DXPpGu4aKCHJN9hBcS/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DXPpGu4aKCHJN9hBcS/giphy_s.gif"
+    "id": "OHvFCm2U5KpzTjp8ah",
+    "user": "allieranae",
+    "title": "Celebrate Happy Birthday GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OHvFCm2U5KpzTjp8ah/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/OHvFCm2U5KpzTjp8ah/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OHvFCm2U5KpzTjp8ah/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "fFEimpHK0prH1HbYnR",
-    "user": "iesabroad",
-    "title": "I Heart Travel GIF by IES Abroad",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fFEimpHK0prH1HbYnR/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/fFEimpHK0prH1HbYnR/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fFEimpHK0prH1HbYnR/giphy_s.gif"
+    "id": "XZko07vqikA3Z6bCPD",
+    "user": "yoyohama",
+    "title": "Merry Christmas Party GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XZko07vqikA3Z6bCPD/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/XZko07vqikA3Z6bCPD/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XZko07vqikA3Z6bCPD/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "ByBm23SG3oUkX4C5rt",
-    "user": "mannenilsson",
-    "title": "Uefa Champions League Italia GIF by Manne Nilsson",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ByBm23SG3oUkX4C5rt/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/ByBm23SG3oUkX4C5rt/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ByBm23SG3oUkX4C5rt/giphy_s.gif"
+    "id": "g1mwwAwl7WIx3N4QWX",
+    "user": "dotdave",
+    "title": "Merry Christmas GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/g1mwwAwl7WIx3N4QWX/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/g1mwwAwl7WIx3N4QWX/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/g1mwwAwl7WIx3N4QWX/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "fS7JafkC78M9y",
-    "user": "",
-    "title": "Ac Milan GIF",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fS7JafkC78M9y/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/fS7JafkC78M9y/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fS7JafkC78M9y/giphy_s.gif"
+    "id": "RKsz7uYW7gLRJ9XO5k",
+    "user": "ainostri",
+    "title": "Drop It Home Alone GIF by Ai Nostri",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RKsz7uYW7gLRJ9XO5k/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/RKsz7uYW7gLRJ9XO5k/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RKsz7uYW7gLRJ9XO5k/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "KGwCJvNXpq1u4o3KPE",
-    "user": "elevensportsbe",
-    "title": "Happy Ac Milan GIF by DAZN Belgium",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KGwCJvNXpq1u4o3KPE/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/KGwCJvNXpq1u4o3KPE/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KGwCJvNXpq1u4o3KPE/giphy_s.gif"
+    "id": "lxEgDk5EtWBjjUlHeH",
+    "user": "dotdave",
+    "title": "Merry Christmas GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lxEgDk5EtWBjjUlHeH/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/lxEgDk5EtWBjjUlHeH/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lxEgDk5EtWBjjUlHeH/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "DFXpHhC4qBq3abef7k",
-    "user": "med1405",
-    "title": "2 Stars Milan GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DFXpHhC4qBq3abef7k/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/DFXpHhC4qBq3abef7k/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DFXpHhC4qBq3abef7k/giphy_s.gif"
+    "id": "VJ9HW4ZjycbhKWemT5",
+    "user": "wiltoncakes",
+    "title": "Baking Christmas Cookies GIF by Wilton",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VJ9HW4ZjycbhKWemT5/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/VJ9HW4ZjycbhKWemT5/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VJ9HW4ZjycbhKWemT5/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "IBzvr0mhU21d6",
-    "user": "",
-    "title": "Ac Milan Logo GIF",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IBzvr0mhU21d6/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/IBzvr0mhU21d6/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IBzvr0mhU21d6/giphy_s.gif"
+    "id": "3UMCt6eSw8Uig773ax",
+    "user": "brzzyweather",
+    "title": "Merry Christmas GIF by Brzzy",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3UMCt6eSw8Uig773ax/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/3UMCt6eSw8Uig773ax/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3UMCt6eSw8Uig773ax/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "kEzlOBeraGfYJkhXUH",
-    "user": "elevensportsbe",
-    "title": "Happy Serie A GIF by DAZN Belgium",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kEzlOBeraGfYJkhXUH/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/kEzlOBeraGfYJkhXUH/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1aHd1enE5bzRzNHNmcHR1N2NyeHJ6aHRtcTFnY20wdG44cjh6djByNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kEzlOBeraGfYJkhXUH/giphy_s.gif"
+    "id": "iA2k5WfUFE12i7O16K",
+    "user": "nutella",
+    "title": "Happy I Love You GIF by Nutella",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iA2k5WfUFE12i7O16K/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/iA2k5WfUFE12i7O16K/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZTFsOHF4MjRjejB6Mm5ycWNwbXg3em5wbzhhNHp6d3dhcHFvN2Z5ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iA2k5WfUFE12i7O16K/giphy_s.gif"
    }
   ],
   "answer_query": "panettone",
@@ -7013,77 +7013,67 @@
     "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1dGVqNDA3cW54dzhwcnNsZmVpdDQwcXV4N2ZjazI2YThkZDlzejJuaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TfwKshaJX4YnZ7Ytyr/giphy_s.gif"
    }
   ],
-  "answer_query": "nairobi",
+  "answer_query": "giraffe savanna",
   "answer_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "nPFkimzKmdMqgPQ4Jh",
-    "user": "sidharthsagar",
-    "title": "Comedy Show Dubai GIF by SIDHARTH SAGAR",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nPFkimzKmdMqgPQ4Jh/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/nPFkimzKmdMqgPQ4Jh/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nPFkimzKmdMqgPQ4Jh/giphy_s.gif"
+    "id": "4OGlbIxAbOuS4LSuIw",
+    "user": "conceptholidayz",
+    "title": "East Africa GIF by Concept Holidayz",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4OGlbIxAbOuS4LSuIw/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/4OGlbIxAbOuS4LSuIw/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4OGlbIxAbOuS4LSuIw/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "feZa7akgNZKG5RU8l7",
-    "user": "chinoassettracker",
-    "title": "Chinogps GIF by chino asset tracker",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/feZa7akgNZKG5RU8l7/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/feZa7akgNZKG5RU8l7/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/feZa7akgNZKG5RU8l7/giphy_s.gif"
+    "id": "Ll31lpgz3650m2bikR",
+    "user": "zooatl",
+    "title": "Atlanta Zoo GIF by ZooATL",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ll31lpgz3650m2bikR/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/Ll31lpgz3650m2bikR/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ll31lpgz3650m2bikR/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "9zi0YJDh2wExVqW9zf",
-    "user": "officialwrc",
-    "title": "Safari Rally Smiling GIF by FIA World Rally Championship",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9zi0YJDh2wExVqW9zf/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/9zi0YJDh2wExVqW9zf/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9zi0YJDh2wExVqW9zf/giphy_s.gif"
+    "id": "ZdClmtJmjtOYKt9u5R",
+    "user": "silvae",
+    "title": "Flowers Plants GIF by silvae",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZdClmtJmjtOYKt9u5R/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/ZdClmtJmjtOYKt9u5R/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZdClmtJmjtOYKt9u5R/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "jsmPbet2lrV6M",
-    "user": "",
-    "title": "Breakfast Hotel GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jsmPbet2lrV6M/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/jsmPbet2lrV6M/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jsmPbet2lrV6M/giphy_s.gif"
+    "id": "3o7btLM0I40PAQikrS",
+    "user": "thebrownrecluse",
+    "title": "Illustration Drawing GIF by Ansel Oommen",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o7btLM0I40PAQikrS/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/3o7btLM0I40PAQikrS/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o7btLM0I40PAQikrS/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "Td3eGykIWsT1wRIkre",
-    "user": "estrellagalicia",
-    "title": "La Casa De Papel Beer GIF by Estrella Galicia",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Td3eGykIWsT1wRIkre/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/Td3eGykIWsT1wRIkre/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Td3eGykIWsT1wRIkre/giphy_s.gif"
+    "id": "IbBHaAeLCFv7f8vpZf",
+    "user": "zooatl",
+    "title": "Atlanta Zoo GIF by ZooATL",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IbBHaAeLCFv7f8vpZf/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/IbBHaAeLCFv7f8vpZf/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IbBHaAeLCFv7f8vpZf/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "S8H75iALmRWbU2xEwJ",
-    "user": "hoskatour",
-    "title": "Abu Dhabi Dubai GIF by CK HO\u0160KA TOUR",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/S8H75iALmRWbU2xEwJ/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/S8H75iALmRWbU2xEwJ/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/S8H75iALmRWbU2xEwJ/giphy_s.gif"
-   },
-   {
-    "source": "giphy",
-    "type": "gif",
-    "id": "RdIe1pQa1KDE8Yl9g4",
-    "user": "",
-    "title": "City Park GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RdIe1pQa1KDE8Yl9g4/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/RdIe1pQa1KDE8Yl9g4/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MWZlZGMzcWFvYXhjaXNkMjFrMzB0ZDhubzV2MW9lOTVjMHM2amJ6YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RdIe1pQa1KDE8Yl9g4/giphy_s.gif"
+    "id": "VDHBDycQh5xDgK1hcH",
+    "user": "zooatl",
+    "title": "Atlanta Zoo GIF by ZooATL",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VDHBDycQh5xDgK1hcH/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/VDHBDycQh5xDgK1hcH/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1N2VzMGl1eTlyMzhyZmlvMW5seW1xOXo5NmNjam9haXZxMjF4cDkwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VDHBDycQh5xDgK1hcH/giphy_s.gif"
    }
   ]
  },
@@ -7765,170 +7755,170 @@
  },
  {
   "n": 47,
-  "question_query": "art gallery",
+  "question_query": "paint palette",
   "question_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "ZAkyVfPSNKocPjw5Ny",
-    "user": "kunsthalle_ka",
-    "title": "Art Museum GIF by Staatliche Kunsthalle Karlsruhe",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZAkyVfPSNKocPjw5Ny/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/ZAkyVfPSNKocPjw5Ny/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZAkyVfPSNKocPjw5Ny/giphy_s.gif"
+    "id": "vvxP56uvS9S6ADC2BH",
+    "user": "telinunu",
+    "title": "Art Drawing GIF by Tania Tania",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vvxP56uvS9S6ADC2BH/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/vvxP56uvS9S6ADC2BH/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vvxP56uvS9S6ADC2BH/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "ckjrFSjVx5pwctyEyy",
-    "user": "thevizual",
-    "title": "Art Exhibition Photography GIF by the vizual",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ckjrFSjVx5pwctyEyy/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/ckjrFSjVx5pwctyEyy/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ckjrFSjVx5pwctyEyy/giphy_s.gif"
+    "id": "Wt7k5lvtuLJgDDQSBD",
+    "user": "isomat",
+    "title": "Color GIF by ISOMAT",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Wt7k5lvtuLJgDDQSBD/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/Wt7k5lvtuLJgDDQSBD/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Wt7k5lvtuLJgDDQSBD/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "hsvb8U4WrafS90SE0O",
-    "user": "thedogefrens",
-    "title": "Art Travel GIF",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hsvb8U4WrafS90SE0O/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/hsvb8U4WrafS90SE0O/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hsvb8U4WrafS90SE0O/giphy_s.gif"
+    "id": "W6R6X1OMHHrHf4sjrT",
+    "user": "artsofgrief",
+    "title": "Colors Create GIF by arts of GrIeF",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/W6R6X1OMHHrHf4sjrT/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/W6R6X1OMHHrHf4sjrT/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/W6R6X1OMHHrHf4sjrT/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "l3vRe93yIsX6bTKlW",
-    "user": "perrier",
-    "title": "Art Gallery GIF by Perrier",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3vRe93yIsX6bTKlW/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/l3vRe93yIsX6bTKlW/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3vRe93yIsX6bTKlW/giphy_s.gif"
+    "id": "lvNnqe33gBmY37HhUf",
+    "user": "litoarte",
+    "title": "Artista Artesanato GIF by Litoarte",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lvNnqe33gBmY37HhUf/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/lvNnqe33gBmY37HhUf/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lvNnqe33gBmY37HhUf/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "cRLhKFCmCfMFQmzHjd",
-    "user": "konczakowski",
-    "title": "Looking Daft Punk GIF by Feliks Tomasz Konczakowski",
-    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cRLhKFCmCfMFQmzHjd/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/cRLhKFCmCfMFQmzHjd/giphy.mp4",
-    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cRLhKFCmCfMFQmzHjd/giphy_s.gif"
+    "id": "PH8gHFw2YJPaM",
+    "user": "",
+    "title": "Color Satisfying GIF",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PH8gHFw2YJPaM/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/PH8gHFw2YJPaM/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PH8gHFw2YJPaM/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "0xCUGn70qR9m8l6n7e",
-    "user": "samomo",
-    "title": "Looking Art Gallery GIF by Sam Omo",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/0xCUGn70qR9m8l6n7e/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/0xCUGn70qR9m8l6n7e/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/0xCUGn70qR9m8l6n7e/giphy_s.gif"
+    "id": "XF3fUkclCC1SmiEhGM",
+    "user": "artloungein",
+    "title": "Create Work In Progress GIF by Art Lounge",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XF3fUkclCC1SmiEhGM/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/XF3fUkclCC1SmiEhGM/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XF3fUkclCC1SmiEhGM/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "GiHcPAqTcVHhkp7lSY",
-    "user": "odinelpierre",
-    "title": "Art Illustration GIF by Odinel pierre",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GiHcPAqTcVHhkp7lSY/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/GiHcPAqTcVHhkp7lSY/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GiHcPAqTcVHhkp7lSY/giphy_s.gif"
+    "id": "QTxz30Hy2dVYHrthwN",
+    "user": "artloungein",
+    "title": "Create Work In Progress GIF by Art Lounge",
+    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QTxz30Hy2dVYHrthwN/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/QTxz30Hy2dVYHrthwN/giphy.mp4",
+    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QTxz30Hy2dVYHrthwN/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "tpmvBlfkuSTBDmhPpN",
-    "user": "visitfortworth",
-    "title": "Art Gallery Texas GIF by Visit Fort Worth",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tpmvBlfkuSTBDmhPpN/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/tpmvBlfkuSTBDmhPpN/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dzh3dnkwNmp6NHJlN2lqaTduZ3M2N3VvbnN0dHRndXVuZmQ5ZW1zcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tpmvBlfkuSTBDmhPpN/giphy_s.gif"
+    "id": "03ICEWtFytqoZOqHzp",
+    "user": "grlu1221",
+    "title": "Art Painting GIF",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/03ICEWtFytqoZOqHzp/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/03ICEWtFytqoZOqHzp/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MXFqODEyMTZnbHBlMG4xenF5d2RweDhwYnVidWg5dGtyN2JsaGZpbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/03ICEWtFytqoZOqHzp/giphy_s.gif"
    }
   ],
-  "answer_query": "painting easel",
+  "answer_query": "mona lisa painting",
   "answer_candidates": [
    {
     "source": "giphy",
     "type": "gif",
-    "id": "AuGVOCQyGJl2uZ4jFY",
-    "user": "timothywinchester",
-    "title": "People I Know Art GIF by Timothy Winchester",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AuGVOCQyGJl2uZ4jFY/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/AuGVOCQyGJl2uZ4jFY/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AuGVOCQyGJl2uZ4jFY/giphy_s.gif"
+    "id": "rLYJgfbX4Fy6I",
+    "user": "",
+    "title": "Mona Lisa Meme GIF",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rLYJgfbX4Fy6I/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/rLYJgfbX4Fy6I/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rLYJgfbX4Fy6I/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "AuC0EOhbJvgrIdGlDo",
-    "user": "tuanimationindustryclub",
-    "title": "Dance Love GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AuC0EOhbJvgrIdGlDo/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/AuC0EOhbJvgrIdGlDo/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AuC0EOhbJvgrIdGlDo/giphy_s.gif"
+    "id": "14gBJdEfZMX0YM",
+    "user": "",
+    "title": "Mona Lisa GIF",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/14gBJdEfZMX0YM/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/14gBJdEfZMX0YM/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/14gBJdEfZMX0YM/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "YGQ1VdwRRrMqPql1kF",
-    "user": "jason-clarke",
-    "title": "William Wegman Dog GIF",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YGQ1VdwRRrMqPql1kF/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/YGQ1VdwRRrMqPql1kF/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YGQ1VdwRRrMqPql1kF/giphy_s.gif"
+    "id": "PmoyprrDzmpOVtFWJX",
+    "user": "jeanscuderi",
+    "title": "Mona Lisa Art GIF by Jean Scuderi",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PmoyprrDzmpOVtFWJX/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/PmoyprrDzmpOVtFWJX/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PmoyprrDzmpOVtFWJX/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "dvNwhVCMyvEwSLPRem",
-    "user": "rach-foster",
-    "title": "Art Illustration GIF by itsrach",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dvNwhVCMyvEwSLPRem/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/dvNwhVCMyvEwSLPRem/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dvNwhVCMyvEwSLPRem/giphy_s.gif"
+    "id": "l2JI2Y9sNcA8CCtGM",
+    "user": "ndge",
+    "title": "Mona Lisa Smile GIF by NESCAF\u00c9 Dolce Gusto Ecuador",
+    "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2JI2Y9sNcA8CCtGM/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/l2JI2Y9sNcA8CCtGM/giphy.mp4",
+    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2JI2Y9sNcA8CCtGM/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "Pzk83iA7U5W0TMFsOi",
-    "user": "musepaintbar",
-    "title": "Art Painting GIF by Muse Paintbar",
-    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Pzk83iA7U5W0TMFsOi/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/Pzk83iA7U5W0TMFsOi/giphy.mp4",
-    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Pzk83iA7U5W0TMFsOi/giphy_s.gif"
+    "id": "pJewxDQLE8iZi",
+    "user": "",
+    "title": "Mona Lisa Animation GIF",
+    "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pJewxDQLE8iZi/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/pJewxDQLE8iZi/giphy.mp4",
+    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pJewxDQLE8iZi/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "fQuUS4A8fDqo5775Ts",
-    "user": "xdelacra",
-    "title": "Pop Art GIF by Xinanimodelacra",
-    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fQuUS4A8fDqo5775Ts/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/fQuUS4A8fDqo5775Ts/giphy.mp4",
-    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fQuUS4A8fDqo5775Ts/giphy_s.gif"
+    "id": "mb8VRdVz2wlNTWhQps",
+    "user": "anomalikuniang",
+    "title": "The Mona Lisa Portrait Gif GIF",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mb8VRdVz2wlNTWhQps/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/mb8VRdVz2wlNTWhQps/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mb8VRdVz2wlNTWhQps/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "XQOsa3FjZeX9VTuD1M",
-    "user": "pbsamericanmasters",
-    "title": "Art Studio GIF by American Masters on PBS",
-    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XQOsa3FjZeX9VTuD1M/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/XQOsa3FjZeX9VTuD1M/giphy.mp4",
-    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XQOsa3FjZeX9VTuD1M/giphy_s.gif"
+    "id": "m9aRXsUFGdDuRsCdvo",
+    "user": "romuloroyo",
+    "title": "Mona Lisa Painting GIF",
+    "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/m9aRXsUFGdDuRsCdvo/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/m9aRXsUFGdDuRsCdvo/giphy.mp4",
+    "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/m9aRXsUFGdDuRsCdvo/giphy_s.gif"
    },
    {
     "source": "giphy",
     "type": "gif",
-    "id": "3mxpGaRX8jMGBihbpH",
-    "user": "minipiacminimag",
-    "title": "Paint Brush GIF by MinipiacMinimag",
-    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3mxpGaRX8jMGBihbpH/giphy.mp4",
-    "clean_mp4": "https://media.giphy.com/media/3mxpGaRX8jMGBihbpH/giphy.mp4",
-    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjRlcTJhend2OXRobnc5cXhjZWt2d3M3Z3hkNzd4eTUycXpyNXJwZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3mxpGaRX8jMGBihbpH/giphy_s.gif"
+    "id": "13tOryWtn1ClPi",
+    "user": "",
+    "title": "Mona Lisa Art GIF",
+    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/13tOryWtn1ClPi/giphy.mp4",
+    "clean_mp4": "https://media.giphy.com/media/13tOryWtn1ClPi/giphy.mp4",
+    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjg2dDI2ejVzNmZweTZ3ZGp0ZWlvcHFoNWF0a3psZzI5ZmNxajY2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/13tOryWtn1ClPi/giphy_s.gif"
    }
   ]
  },
