@@ -845,14 +845,12 @@
    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cjJrb2hwZ29iOGJ4b2hveGw3ejc5aTBzaWM5MnBpbWV3aDlyamNoZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VJ9HW4ZjycbhKWemT5/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "YUrgd7FkhvDUmpSQk7",
-   "user": "loisonpanettone",
-   "title": "Bakery Panettone GIF by Loison Pasticceri",
-   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3N4MDdqdWdldDNzbWR0OG5yamU5MHB4ZjRxZTM3amVvYjk3eHc1NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YUrgd7FkhvDUmpSQk7/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/YUrgd7FkhvDUmpSQk7/giphy.mp4",
-   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1b3N4MDdqdWdldDNzbWR0OG5yamU5MHB4ZjRxZTM3amVvYjk3eHc1NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YUrgd7FkhvDUmpSQk7/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "26tPgDlMRQ9K3VaAU",
+   "user": "tkmaxx",
+   "title": "Christmas Cake Panettone GIF by TK Maxx",
+   "url": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NXg0bXNtYjRqbDA3OGd6YWJ1dzBlN2NicG9kNm1hcnB1bm1jY2Y2dyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/26tPgDlMRQ9K3VaAU/giphy_s.gif"
   }
  },
  {
