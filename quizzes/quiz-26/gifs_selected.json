@@ -489,6 +489,16 @@
    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Z3k4MXJkaWp6bXpxYTIyNDE1MTlnaGxvamN6NndubGRjMGNiM21yMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mdOc0RSKg3ReqUWNxa/giphy.mp4",
    "clean_mp4": "https://media.giphy.com/media/mdOc0RSKg3ReqUWNxa/giphy.mp4",
    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Z3k4MXJkaWp6bXpxYTIyNDE1MTlnaGxvamN6NndubGRjMGNiM21yMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mdOc0RSKg3ReqUWNxa/giphy_s.gif"
+  },
+  "answer_gif": {
+   "source": "giphy",
+   "type": "gif",
+   "id": "3ohuP8aeBbWmR4Ac7u",
+   "user": "spongebob",
+   "title": "Season 4 Clarinet GIF by SpongeBob SquarePants",
+   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjRoaW43cGJ1Z2Z6a2l5dGEwM2pyOHA0em5wem9rOXZhdjh3dXJzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohuP8aeBbWmR4Ac7u/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/3ohuP8aeBbWmR4Ac7u/giphy.mp4",
+   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bjRoaW43cGJ1Z2Z6a2l5dGEwM2pyOHA0em5wem9rOXZhdjh3dXJzMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohuP8aeBbWmR4Ac7u/giphy_s.gif"
   }
  },
  {
@@ -920,6 +930,16 @@
  },
  {
   "n": 42,
+  "question_gif": {
+   "source": "giphy",
+   "type": "gif",
+   "id": "3ohzAnnaoDBfqs4MQ8",
+   "user": "spongebob",
+   "title": "Season 6 House Fancy GIF by SpongeBob SquarePants",
+   "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nm5mM2F1eDJpeTdxYXpvbWozdW91NGJrbW11em9ud3hoN2xmNXIzayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohzAnnaoDBfqs4MQ8/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/3ohzAnnaoDBfqs4MQ8/giphy.mp4",
+   "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Nm5mM2F1eDJpeTdxYXpvbWozdW91NGJrbW11em9ud3hoN2xmNXIzayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohzAnnaoDBfqs4MQ8/giphy_s.gif"
+  },
   "answer_gif": {
    "source": "giphy",
    "type": "gif",
