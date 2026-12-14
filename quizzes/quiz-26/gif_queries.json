@@ -197,10 +197,9 @@
     {
       "n": 22,
       "question_query": "squidward",
-      "answer_query": "squidward tentacles",
+      "answer_query": "clarinet",
       "match": [
-        "squidward",
-        "spongebob"
+        "squidward"
       ]
     },
     {
@@ -383,11 +382,10 @@
     },
     {
       "n": 42,
-      "question_query": "plankton evil",
-      "answer_query": "plankton laugh",
+      "question_query": "door knock",
+      "answer_query": "chocolate",
       "match": [
-        "plankton",
-        "spongebob"
+        "chocolate"
       ]
     },
     {
@@ -401,8 +399,8 @@
     },
     {
       "n": 44,
-      "question_query": "spongebob family",
-      "answer_query": "spongebob parents",
+      "question_query": "spongebob scared",
+      "answer_query": "nosferatu spongebob",
       "match": [
         "spongebob"
       ]
@@ -418,13 +416,11 @@
     },
     {
       "n": 46,
-      "question_query": "ghost ship",
-      "answer_query": "flying dutchman spongebob",
+      "question_query": "spongebob jellyfish",
+      "answer_query": "jellyfish dance",
       "match": [
-        "dutchman",
-        "spongebob"
-      ],
-      "question_pick": "iJmqUSDbDVWJchGZqY"
+        "jellyfish"
+      ]
     },
     {
       "n": 47,

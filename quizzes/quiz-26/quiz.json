@@ -10,9 +10,9 @@
   "description_hook": "🍍 From the Krusty Krab to the Chum Bucket: 50 SpongeBob questions on Bikini Bottom, the films and the Christmas specials. How many can you get right?",
   "thumbnail_tagline": "Only REAL fans would know",
   "thumbnail_tiles": [
+    10,
     1,
     2,
-    10,
     5,
     17,
     7,
@@ -42,7 +42,7 @@
   "review": {
     "questions": {
       "decision": "auto-approved",
-      "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 14 Dec 2026 (weekly run). Medium, what a real fan knows; hardest Q36-50, with lighter famous ones (Sweet Victory, Flying Dutchman, Squidward's six tentacles) mixed in so no 5 in a row are all hard. Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led; Q1 near-certain (fry cook at the Krusty Krab), Q2 famous with a fun reveal (Patrick was first pictured as a grumpy bar owner), Q3 a 'did you know?' twist (the creator taught marine biology). Most recognisable picture at Q10 (the 'Imagination' rainbow meme), with Mrs Puff, Pearl and Patrick's rock at Q11-13. Six movie questions: Q19 and Q33 (2004 film), Q23 (Sponge Out of Water, 2015), Q28 and Q41 (Sponge on the Run, 2020), Q46 (Search for SquarePants, 2025). Festive: Q16 'Christmas Who?' (2000) and Q32/Q39 'It's a SpongeBob Christmas!' (2012). Avoids quiz-14's SpongeBob answers (A pineapple, Gary, Squidward, Texas) as answers. Leaves out Patchy the Pirate, the live-action film segments, Saving Bikini Bottom (part live-action) and the Broadway musical. Sources: Wikipedia (Christmas Who?, It's a SpongeBob Christmas!, Stephen Hillenburg, the three films, Band Geeks, Pizza Delivery, Plankton and Karen, character list), Wikiwand (character, Krusty Krab, Kamp Koral, Help Wanted, Search for SquarePants), NPR (25th anniversary), Mental Floss (SpongeBoy, Squidward's tentacles), IMDb (Sponge on the Run plot), Encyclopedia SpongeBobia (124 Conch Street, Graveyard Shift), Know Your Meme (Bold and Brash, Imagination), Daily Dot (No, this is Patrick), TVmaze (Ripped Pants), TV Tropes (Prehibernation Week), ComicBook.com (Frankendoodle)."
+      "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 14 Dec 2026 (weekly run). Medium, what a real fan knows; hardest Q36-50, with lighter famous ones (Sweet Victory, Flying Dutchman, Squidward's six tentacles) mixed in so no 5 in a row are all hard. Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led; Q1 near-certain (fry cook at the Krusty Krab), Q2 famous with a fun reveal (Patrick was first pictured as a grumpy bar owner), Q3 a 'did you know?' twist (the creator taught marine biology). Most recognisable picture at Q10 (the 'Imagination' rainbow meme), with Mrs Puff, Pearl and Patrick's rock at Q11-13. Six movie questions: Q19 and Q33 (2004 film), Q23 (Sponge Out of Water, 2015), Q28 and Q41 (Sponge on the Run, 2020), Q46 (Search for SquarePants, 2025). Festive: Q16 'Christmas Who?' (2000) and Q32/Q39 'It's a SpongeBob Christmas!' (2012). Avoids quiz-14's SpongeBob answers (A pineapple, Gary, Squidward, Texas) as answers. Leaves out Patchy the Pirate, the live-action film segments, Saving Bikini Bottom (part live-action) and the Broadway musical. Sources: Wikipedia (Christmas Who?, It's a SpongeBob Christmas!, Stephen Hillenburg, the three films, Band Geeks, Pizza Delivery, Plankton and Karen, character list), Wikiwand (character, Krusty Krab, Kamp Koral, Help Wanted, Search for SquarePants), NPR (25th anniversary), Mental Floss (SpongeBoy, Squidward's tentacles), IMDb (Sponge on the Run plot), Encyclopedia SpongeBobia (124 Conch Street, Graveyard Shift), Know Your Meme (Bold and Brash, Imagination), Daily Dot (No, this is Patrick), TVmaze (Ripped Pants), TV Tropes (Prehibernation Week), ComicBook.com (Frankendoodle). 14 Dec 2026 (Giulia's feedback on Marvel #20: true-fan details, not names): Q22 (Squidward's surname), Q42 (Plankton's first name) and Q44 (SpongeBob's parents) swapped for episode details (Squidward's clarinet, 'Chocolate with Nuts', the 'Graveyard Shift' twist), and Q46 (a video-game question) for 'Jellyfish Jam'; naming questions now 8 of 50 (Q2, 5, 6, 8, 15, 17, 27, 30)."
     }
   },
   "questions": [
@@ -175,9 +175,9 @@
     },
     {
       "n": 22,
-      "question": "What is Squidward's surname?",
-      "answer": "Tentacles! 🐙",
-      "reveal": "Roger Bumpass has voiced the grumpy cashier since 1999."
+      "question": "Which instrument does Squidward play?",
+      "answer": "The clarinet! 🎶",
+      "reveal": "He's sure he's a musical genius. Bikini Bottom disagrees."
     },
     {
       "n": 23,
@@ -299,9 +299,9 @@
     },
     {
       "n": 42,
-      "question": "What is Plankton's first name?",
-      "answer": "Sheldon! 🧪",
-      "reveal": "His full name is Sheldon J. Plankton."
+      "question": "In 'Chocolate with Nuts', what do SpongeBob and Patrick sell door to door?",
+      "answer": "Chocolate bars! 🍫",
+      "reveal": "One customer screams 'CHOCOLATE!' and chases them down the street."
     },
     {
       "n": 43,
@@ -311,9 +311,9 @@
     },
     {
       "n": 44,
-      "question": "What are the names of SpongeBob's parents?",
-      "answer": "Harold and Margaret! 👪",
-      "reveal": "Both are sponges, and they seem to live outside Bikini Bottom."
+      "question": "In 'Graveyard Shift', who is really flickering the lights?",
+      "answer": "Nosferatu! 🧛",
+      "reveal": "The reveal comes in the very last seconds of the episode."
     },
     {
       "n": 45,
@@ -323,9 +323,9 @@
     },
     {
       "n": 46,
-      "question": "Which ghost pirate does SpongeBob face in Search for SquarePants?",
-      "answer": "The Flying Dutchman! 👻",
-      "reveal": "The 2025 film reached US cinemas on 19 December 2025.",
+      "question": "Which song gets jellyfish dancing at SpongeBob's house party?",
+      "answer": "The Jellyfish Jam! 🪼",
+      "reveal": "The party gets so wild it nearly wrecks his pineapple.",
       "movie": true
     },
     {
@@ -352,5 +352,6 @@
       "answer": "124 Conch Street! 🍍",
       "reveal": "He shares the pineapple with his pet snail, Gary."
     }
-  ]
+  ],
+  "thumbnail_question": 10
 }
