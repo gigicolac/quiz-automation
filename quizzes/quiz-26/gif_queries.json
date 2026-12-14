@@ -32,7 +32,8 @@
       "match": [
         "krabby",
         "spongebob"
-      ]
+      ],
+      "question_pick": "zNsrnGVpCJMOc"
     },
     {
       "n": 5,
@@ -124,7 +125,8 @@
       "match": [
         "squidward",
         "spongebob"
-      ]
+      ],
+      "answer_pick": "SbdDzU2QYWA24"
     },
     {
       "n": 15,
@@ -166,8 +168,8 @@
     },
     {
       "n": 19,
-      "question_query": "king neptune crown",
-      "answer_query": "spongebob movie shell city",
+      "question_query": "spongebob crown",
+      "answer_query": "spongebob movie",
       "match": [
         "spongebob",
         "neptune"
@@ -189,7 +191,8 @@
       "match": [
         "nickelodeon",
         "spongebob"
-      ]
+      ],
+      "question_pick": "u5BzptR1OTZ04"
     },
     {
       "n": 22,
@@ -225,7 +228,8 @@
       "match": [
         "krusty",
         "spongebob"
-      ]
+      ],
+      "answer_pick": "o1Dej3PynfRxS"
     },
     {
       "n": 26,
@@ -307,7 +311,8 @@
       "match": [
         "spongebob",
         "pizza"
-      ]
+      ],
+      "question_pick": "26nfpmhBxBuiwhwCk"
     },
     {
       "n": 35,
@@ -316,7 +321,8 @@
       "match": [
         "sandy",
         "spongebob"
-      ]
+      ],
+      "question_pick": "2sdMbsyiSogDxMnfd5"
     },
     {
       "n": 36,
@@ -333,12 +339,13 @@
       "match": [
         "doodlebob",
         "spongebob"
-      ]
+      ],
+      "question_pick": "PnbMbq2k4HNisBBJ9g"
     },
     {
       "n": 38,
       "question_query": "spongebob band geeks",
-      "answer_query": "sweet victory",
+      "answer_query": "spongebob guitar",
       "match": [
         "spongebob",
         "squidward"
@@ -352,7 +359,8 @@
         "plankton",
         "spongebob",
         "christmas"
-      ]
+      ],
+      "answer_pick": "3oKHWDuuLVg2xHCnw4"
     },
     {
       "n": 40,
@@ -415,7 +423,8 @@
       "match": [
         "dutchman",
         "spongebob"
-      ]
+      ],
+      "question_pick": "iJmqUSDbDVWJchGZqY"
     },
     {
       "n": 47,
@@ -425,7 +434,7 @@
     },
     {
       "n": 48,
-      "question_query": "summer camp",
+      "question_query": "campfire",
       "answer_query": "kamp koral",
       "match": [
         "spongebob",
