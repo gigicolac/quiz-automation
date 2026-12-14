@@ -22,6 +22,11 @@ The Monday run reads this file and covers each open item in the report emailed t
 - **This week's quizzes (14 Dec run):** GK #25 (food-and-drink picture run), TV #26 SpongeBob, Pop Culture #27 The 2010s. All three use title B 'You Don't REALLY Know {series} Until You Pass This Quiz' (next in `title_b_queue`). Report their CTR against the 2.7% long-video baseline once each has about 1,000 impressions, and say whether an animated fandom (#26) does better in Suggested than #21 The Simpsons (0.7%).
 - **Idle A/B tests (from the 14 Dec report):** #9, #17, #18 and #20 have no test running because their grid B thumbnails aren't on the `thumbnails` release yet. Not done by the 14 Dec weekly run; still to do.
 
+## Open (added 14 Dec 2026, Giulia's feedback)
+- **Changes made 14 Dec, check on 21 Dec:** (1) thumbnails from #25: A = 4 big pictures + "50 QUESTIONS", B = one big picture + a real question (12 small tiles were unreadable on a phone); (2) GK #25 has 20 Good Weekend-style pub questions; (3) SpongeBob #26 has at most 8 naming questions; (4) Christmas Movies #28 added for the Thu 24 Dec slot (search demand: FunQuizQuestions' Christmas quiz 100K views in 8 days, QuizBlitz's 254K in 4 weeks). Report CTR for #25–#28 against the 1.6% of 6–12 Dec and the 2.7% baseline, Suggested vs Browse vs Search.
+- **The 21 Dec writing run writes two quizzes, not three:** #28 Christmas Movies already takes Thu 24 Dec. One should be General Knowledge.
+- **Competitor packaging (14 Dec, channel pages):** FunQuizQuestions and QuizBlitz get 100K–400K views with 20–30 minute quizzes of 75–101 questions, titles like "Can You Pass This … Quiz?" and "General Knowledge Trivia Quiz #11 🧠 | 100 Questions EVERYONE Should Know", and "Guess the …" formats (logos, movie by scene, song by emoji). Consider a 100-question GK quiz as a test once the 50-question format's CTR recovers.
+
 ## Done
 - Quiz #16 hook test (27 Nov–3 Dec): A 'Everyone should know this' 49% vs B 'Can you score 40+?' 51%, a draw; A kept. Reported 7 Dec; the next test is the '50 QUESTIONS' grid.
 - Quiz #9 title test, final (ended 16 Nov): B "50 questions every dummy should know" 56.2% vs A 43.8% watch-time share; YouTube reported "They all performed well" and kept A. Reported 23 Nov.
