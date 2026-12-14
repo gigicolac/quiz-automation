@@ -1,0 +1,358 @@
+{
+  "id": "quiz-27",
+  "number": 27,
+  "series": "The 2010s",
+  "category": "Pop Culture",
+  "topic": "2010s pop culture (apps, games, gadgets, crazes, films and TV)",
+  "difficulty": "medium",
+  "title": "How Well Do You REALLY Know The 2010s? 📱 50 2010s Trivia Questions | The 2010s Quiz #27",
+  "title_b_variant": "You Don't REALLY Know {series} Until You Pass This Quiz 🧠 {count} Questions | Quiz #{number}",
+  "description_hook": "📱 Angry Birds, fidget spinners and Grumpy Cat: 50 questions on the apps, games, crazes and films of the 2010s. How many can you get right?",
+  "thumbnail_tagline": "Only REAL 2010s kids would know",
+  "thumbnail_tiles": [
+    1,
+    3,
+    10,
+    9,
+    2,
+    12,
+    8,
+    29,
+    30,
+    6,
+    5,
+    21
+  ],
+  "tags": [
+    "2010s quiz",
+    "2010s trivia",
+    "2010s pop culture quiz",
+    "2010s movie quiz",
+    "2010s nostalgia quiz",
+    "nostalgia quiz",
+    "pop culture quiz",
+    "pop culture quiz hard",
+    "pop culture trivia",
+    "pop culture quiz questions",
+    "movie quiz",
+    "how well do you know"
+  ],
+  "tags_research": "14 Dec 2026: vidIQ had 4 credits (keyword research costs 5), so YouTube autocomplete (TubeAlfred): '2010s quiz', '2010s music quiz', '2010s movie quiz', '2010s cartoon theme songs quiz'; 'pop culture quiz', '… hard', '… questions' from the 14 Dec weekly report. Competitor demand (YouTube search by popularity, '2010s pop culture quiz'): Smosh Pit 'How Well Do We Remember the 2010's?' (nDB4aMUk4_0, 3.4M), The Quiz Channel 'Guess the Song 2010-2020' (hvpZlpsU564, 6.4M; a format we don't make), Extra Medium '11 People vs 2010's Song Quiz' (-On0j4dLhXc, 0.76M). Same era format as #24 The 90s and #13 2000s (2000s at 5.1% CTR in the week to 12 Dec).",
+  "status": "questions_written",
+  "review": {
+    "questions": {
+      "decision": "auto-approved",
+      "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 14 Dec 2026 (weekly run). Pop Culture with a specific era, in the format of #24 The 90s and #13 2000s. Q1-3 follow the first-3 rules: under 12 words, picture-led games; Q1 near-certain (Minecraft), Q2 famous with a fun reveal (Flappy Bird pulled for being too addictive), Q3 a 'did you know?' twist (why the Angry Birds are angry; the game is from December 2009). Most recognisable picture at Q10 (Despicable Me, shown with the Minions). 8 movie questions (Q5, 7, 10, 17, 23, 28, 30, 40). Mostly apps, games, gadgets, animated characters and animals, so pictures avoid real faces; the two song questions (Q25, Q39) use object and cartoon pictures. Avoids answers used in recent quizzes (e.g. Olaf, Moana, Minions, Inside Out, Coco, Frozen, Bluey, Toy Story 3, Happy, Gangnam Style, Uptown Funk, Shape of You, Big Hero 6), and avoids Pokémon (#17), The Simpsons (#21), Marvel (#20), Adventure Time (#14), Game of Thrones and Stranger Things."
+    }
+  },
+  "questions": [
+    {
+      "n": 1,
+      "question": "Which blocky game lets you build anything out of cubes?",
+      "answer": "Minecraft! ⛏️",
+      "reveal": "It's the best-selling video game ever, with more than 300 million copies sold."
+    },
+    {
+      "n": 2,
+      "question": "Which tap-to-fly bird game vanished from app stores in 2014?",
+      "answer": "Flappy Bird! 🐤",
+      "reveal": "Its creator pulled it in February 2014, saying it had become too addictive."
+    },
+    {
+      "n": 3,
+      "question": "In Angry Birds, why are the birds so angry?",
+      "answer": "Pigs stole their eggs! 🥚",
+      "reveal": "The first Angry Birds game came out on the iPhone in December 2009."
+    },
+    {
+      "n": 4,
+      "question": "Which app's logo is a white ghost on yellow?",
+      "answer": "Snapchat! 👻",
+      "reveal": "Snapchat launched in 2011, and its ghost mascot is called Ghostface Chillah."
+    },
+    {
+      "n": 5,
+      "question": "What is the name of Elsa's younger sister in Frozen?",
+      "answer": "Anna! ❄️",
+      "reveal": "Frozen (2013) won Oscars for Best Animated Feature and Best Original Song.",
+      "movie": true
+    },
+    {
+      "n": 6,
+      "question": "Which three-armed spinning toy was the big craze of 2017?",
+      "answer": "The fidget spinner! 🌀",
+      "reveal": "In May 2017, most of Amazon's 20 best-selling toys were fidget spinners."
+    },
+    {
+      "n": 7,
+      "question": "Which strawberry-scented pink bear runs Sunnyside in Toy Story 3?",
+      "answer": "Lotso! 🧸",
+      "reveal": "Toy Story 3 (2010) was the first animated film to earn over $1 billion.",
+      "movie": true
+    },
+    {
+      "n": 8,
+      "question": "Which frowning cat became an internet star in 2012?",
+      "answer": "Grumpy Cat! 😾",
+      "reveal": "Her real name was Tardar Sauce; her frown came from feline dwarfism."
+    },
+    {
+      "n": 9,
+      "question": "Which flying cat with a Pop-Tart body leaves a rainbow trail?",
+      "answer": "Nyan Cat! 🌈",
+      "reveal": "In 2021 the original Nyan Cat animation sold as an NFT for about $590,000."
+    },
+    {
+      "n": 10,
+      "question": "Which villain adopts three girls in Despicable Me?",
+      "answer": "Gru! 🍌",
+      "reveal": "Despicable Me (2010) also introduced the world to the Minions.",
+      "movie": true
+    },
+    {
+      "n": 11,
+      "question": "Which tablet did Apple launch in 2010?",
+      "answer": "The iPad! 📱",
+      "reveal": "Steve Jobs unveiled it in January 2010, and it went on sale that April."
+    },
+    {
+      "n": 12,
+      "question": "Which Shiba Inu dog meme says 'such wow, much amaze'?",
+      "answer": "Doge! 🐕",
+      "reveal": "The real dog was Kabosu, adopted from a shelter in Japan in 2008."
+    },
+    {
+      "n": 13,
+      "question": "Which self-balancing two-wheeled board was 2015's must-have gadget?",
+      "answer": "The hoverboard! 🛹",
+      "reveal": "Despite the name, they never hovered: they rolled along on two wheels."
+    },
+    {
+      "n": 14,
+      "question": "In Bluey, what is the name of Bluey's little sister?",
+      "answer": "Bingo! 🐶",
+      "reveal": "Bluey first aired on ABC Kids in Australia in October 2018."
+    },
+    {
+      "n": 15,
+      "question": "What did people pour over their heads in 2014's viral charity challenge?",
+      "answer": "Icy water! 🧊",
+      "reveal": "The Ice Bucket Challenge raised over $115 million for the ALS Association."
+    },
+    {
+      "n": 16,
+      "question": "Which photo app, famous for its filters, launched in 2010?",
+      "answer": "Instagram! 📸",
+      "reveal": "Facebook bought Instagram in 2012 for $1 billion."
+    },
+    {
+      "n": 17,
+      "question": "In Zootopia, what animal is con artist Nick Wilde?",
+      "answer": "A fox! 🦊",
+      "reveal": "In the UK and some other countries, the film was called Zootropolis.",
+      "movie": true
+    },
+    {
+      "n": 18,
+      "question": "Which video app limited clips to just six seconds?",
+      "answer": "Vine! 🍃",
+      "reveal": "Vine launched in 2013, and Twitter shut it down in 2017."
+    },
+    {
+      "n": 19,
+      "question": "Which sweet match-three puzzle game took over phones from 2012?",
+      "answer": "Candy Crush Saga! 🍬",
+      "reveal": "It started on Facebook in April 2012 and reached phones that November."
+    },
+    {
+      "n": 20,
+      "question": "Which colourful rubber band bracelets were a playground craze in 2014?",
+      "answer": "Loom bands! 🌈",
+      "reveal": "The Rainbow Loom was invented by engineer Cheong Choon Ng in Michigan."
+    },
+    {
+      "n": 21,
+      "question": "Which battle royale game drops 100 players from a flying bus?",
+      "answer": "Fortnite! 🚌",
+      "reveal": "Its free Battle Royale mode came out in September 2017."
+    },
+    {
+      "n": 22,
+      "question": "In 2015, was 'the dress' blue and black, or white and gold?",
+      "answer": "Blue and black! 👗",
+      "reveal": "The real dress was blue and black; the photo's lighting fooled millions."
+    },
+    {
+      "n": 23,
+      "question": "In Moana, what is Maui's magical weapon?",
+      "answer": "A giant fish hook! 🪝",
+      "reveal": "Moana's clueless pet rooster is called Heihei.",
+      "movie": true
+    },
+    {
+      "n": 24,
+      "question": "Which 2010 phone game has you swipe to slice flying fruit?",
+      "answer": "Fruit Ninja! 🍉",
+      "reveal": "Fruit Ninja was made by Halfbrick, a games studio in Brisbane, Australia."
+    },
+    {
+      "n": 25,
+      "question": "Which 2012 hit begins 'I threw a wish in the well'?",
+      "answer": "Call Me Maybe! ☎️",
+      "reveal": "It spent nine weeks at number one in the US in 2012."
+    },
+    {
+      "n": 26,
+      "question": "Which emoji was Oxford Dictionaries' Word of the Year 2015?",
+      "answer": "Face with tears of joy! 😂",
+      "reveal": "It was the first time a pictograph was chosen as Word of the Year."
+    },
+    {
+      "n": 27,
+      "question": "Which app cat repeats everything you say in a squeaky voice?",
+      "answer": "Talking Tom! 🐱",
+      "reveal": "Talking Tom Cat was released by the studio Outfit7 in 2010."
+    },
+    {
+      "n": 28,
+      "question": "Who is the ordinary construction worker hero of The Lego Movie?",
+      "answer": "Emmet! 🧱",
+      "reveal": "The film's song 'Everything Is Awesome' was nominated for an Oscar.",
+      "movie": true
+    },
+    {
+      "n": 29,
+      "question": "Which spaceship game has crewmates hunting for an impostor?",
+      "answer": "Among Us! 🚀",
+      "reveal": "It came out in 2018 but exploded in popularity in 2020."
+    },
+    {
+      "n": 30,
+      "question": "Which round orange-and-white droid debuted in Star Wars: The Force Awakens?",
+      "answer": "BB-8! 🤖",
+      "reveal": "The Force Awakens (2015) earned over $2 billion worldwide.",
+      "movie": true
+    },
+    {
+      "n": 31,
+      "question": "Which 2017 Nintendo console works on the TV and as a handheld?",
+      "answer": "The Nintendo Switch! 🎮",
+      "reveal": "It launched in March 2017 alongside The Legend of Zelda: Breath of the Wild."
+    },
+    {
+      "n": 32,
+      "question": "In Cut the Rope, what is the little green candy-eating creature called?",
+      "answer": "Om Nom! 🍬",
+      "reveal": "Cut the Rope was released by ZeptoLab in October 2010."
+    },
+    {
+      "n": 33,
+      "question": "Lying stiff as a board in odd places was which 2011 craze?",
+      "answer": "Planking! 🪵",
+      "reveal": "The craze took off in Australia in 2011 before spreading worldwide."
+    },
+    {
+      "n": 34,
+      "question": "What is the name of the voice assistant Apple launched in 2011?",
+      "answer": "Siri! 🗣️",
+      "reveal": "Siri arrived on the iPhone 4S in October 2011."
+    },
+    {
+      "n": 35,
+      "question": "Which 2011 phone game has you fleeing demon monkeys from a temple?",
+      "answer": "Temple Run! 🐒",
+      "reveal": "Temple Run was made by Imangi Studios, a husband-and-wife team."
+    },
+    {
+      "n": 36,
+      "question": "In Minecraft, which green mob sneaks up and explodes?",
+      "answer": "The Creeper! 💥",
+      "reveal": "The Creeper came from a coding mistake when Notch was making a pig."
+    },
+    {
+      "n": 37,
+      "question": "What is Amazon's voice assistant, launched in 2014, called?",
+      "answer": "Alexa! 🔊",
+      "reveal": "Alexa launched with the Amazon Echo speaker in November 2014."
+    },
+    {
+      "n": 38,
+      "question": "'Selfie' was Oxford Dictionaries' Word of the Year in which year?",
+      "answer": "2013! 🤳",
+      "reveal": "Oxford said use of the word had grown by about 17,000% in a year."
+    },
+    {
+      "n": 39,
+      "question": "Which 2017 song's video was first to reach 5 billion YouTube views?",
+      "answer": "Despacito! 🎵",
+      "reveal": "It hit five billion views in April 2018, a Guinness World Record."
+    },
+    {
+      "n": 40,
+      "question": "In Inside Out, what is Riley's long-lost imaginary friend called?",
+      "answer": "Bing Bong! 🐘",
+      "reveal": "He's part elephant, part cat, part dolphin, and he cries sweets.",
+      "movie": true
+    },
+    {
+      "n": 41,
+      "question": "Which tech giant bought Minecraft's maker, Mojang, in 2014?",
+      "answer": "Microsoft! 💻",
+      "reveal": "Microsoft paid $2.5 billion for Mojang."
+    },
+    {
+      "n": 42,
+      "question": "Which 2010 Xbox add-on let you play without a controller?",
+      "answer": "Kinect! 🕺",
+      "reveal": "It sold 8 million in 60 days, a Guinness record for the fastest-selling gadget."
+    },
+    {
+      "n": 43,
+      "question": "In 2017, Twitter doubled its 140-character limit to what?",
+      "answer": "280! 🐦",
+      "reveal": "The longer limit arrived for most users in November 2017."
+    },
+    {
+      "n": 44,
+      "question": "What did Apple call its wireless earbuds, launched in 2016?",
+      "answer": "AirPods! 🎧",
+      "reveal": "They arrived alongside the iPhone 7, the first iPhone without a headphone jack."
+    },
+    {
+      "n": 45,
+      "question": "Which train-dodging graffiti game was first to a billion Google Play downloads?",
+      "answer": "Subway Surfers! 🚆",
+      "reveal": "It passed one billion downloads on Google Play in 2018."
+    },
+    {
+      "n": 46,
+      "question": "Which messaging app did Facebook buy for about $19 billion in 2014?",
+      "answer": "WhatsApp! 💬",
+      "reveal": "WhatsApp was founded in 2009 by two former Yahoo employees."
+    },
+    {
+      "n": 47,
+      "question": "In Splatoon, the Inklings can change between kids and what?",
+      "answer": "Squids! 🦑",
+      "reveal": "Splatoon launched on the Wii U in 2015."
+    },
+    {
+      "n": 48,
+      "question": "Which 2012 phone game from Finland has Barbarians raiding villages?",
+      "answer": "Clash of Clans! ⚔️",
+      "reveal": "It was made by Supercell, a games studio in Helsinki."
+    },
+    {
+      "n": 49,
+      "question": "Which 2011 game put toy figures on a 'Portal of Power'?",
+      "answer": "Skylanders! 🐉",
+      "reveal": "The first game, Spyro's Adventure, starred Spyro the Dragon."
+    },
+    {
+      "n": 50,
+      "question": "In Gravity Falls, which twins spend summer at the Mystery Shack?",
+      "answer": "Dipper and Mabel! 🌲",
+      "reveal": "Gravity Falls ran on Disney from 2012 to 2016."
+    }
+  ]
+}
