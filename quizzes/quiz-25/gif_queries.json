@@ -38,7 +38,8 @@
       "n": 6,
       "question_query": "space ranger",
       "answer_query": "to infinity and beyond",
-      "match": []
+      "match": [],
+      "question_pick": "AUinHb6bQ5f4k"
     },
     {
       "n": 7,
@@ -106,7 +107,8 @@
       "n": 16,
       "question_query": "swiss alps",
       "answer_query": "cheese fondue",
-      "match": []
+      "match": [],
+      "question_pick": "kNESkdVa88HLO"
     },
     {
       "n": 17,
@@ -178,7 +180,8 @@
         "australia",
         "map",
         "cake"
-      ]
+      ],
+      "question_pick": "0FHSUMaKZWRjfmEO9x"
     },
     {
       "n": 27,
@@ -191,7 +194,8 @@
       "n": 28,
       "question_query": "invention",
       "answer_query": "vintage airplane",
-      "match": []
+      "match": [],
+      "question_pick": "pM0cqxUmZqkow"
     },
     {
       "n": 29,
@@ -247,7 +251,7 @@
       "question_query": "roman numerals",
       "answer_query": "roman",
       "match": [],
-      "answer_pick": "Xy8cgGRs1nDBayurmV"
+      "answer_pick": "YadrWWUR43mFO"
     },
     {
       "n": 36,
@@ -267,7 +271,8 @@
       "question_query": "christmas cake",
       "answer_query": "panettone",
       "match": [],
-      "question_pick": "VJ9HW4ZjycbhKWemT5"
+      "question_pick": "VJ9HW4ZjycbhKWemT5",
+      "answer_pick": "YUrgd7FkhvDUmpSQk7"
     },
     {
       "n": 39,
