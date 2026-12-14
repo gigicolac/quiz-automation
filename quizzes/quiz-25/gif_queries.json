@@ -1,0 +1,356 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "italy flag",
+      "answer_query": "pizza",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "fruit tree",
+      "answer_query": "banana",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "vegetables",
+      "answer_query": "tomato",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "jungle",
+      "answer_query": "tiger",
+      "match": [],
+      "question_pick": "Zzn4BxkUX6ir8m5Jhn"
+    },
+    {
+      "n": 5,
+      "question_query": "desert sand dunes",
+      "answer_query": "camel",
+      "match": [],
+      "question_pick": "y2o7O2HsUmozm",
+      "answer_pick": "qYr8p3Dzbet5S"
+    },
+    {
+      "n": 6,
+      "question_query": "space ranger",
+      "answer_query": "to infinity and beyond",
+      "match": [],
+      "question_pick": "AUinHb6bQ5f4k"
+    },
+    {
+      "n": 7,
+      "question_query": "ancient wall",
+      "answer_query": "great wall of china",
+      "match": [],
+      "question_pick": "l2YWoMdBq9kbgvX7W"
+    },
+    {
+      "n": 8,
+      "question_query": "christmas baking",
+      "answer_query": "gingerbread",
+      "match": []
+    },
+    {
+      "n": 9,
+      "question_query": "outer space",
+      "answer_query": "saturn",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "cartoon dogs",
+      "answer_query": "lady and the tramp spaghetti",
+      "match": []
+    },
+    {
+      "n": 11,
+      "question_query": "seafood",
+      "answer_query": "spain flag",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "stars night sky",
+      "answer_query": "sun space",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "sandwich",
+      "answer_query": "marmalade",
+      "match": [],
+      "question_pick": "TQt1xVuNhc9hK"
+    },
+    {
+      "n": 14,
+      "question_query": "airplane flying clouds",
+      "answer_query": "orange",
+      "match": [
+        "plane",
+        "airplane",
+        "flight"
+      ]
+    },
+    {
+      "n": 15,
+      "question_query": "ocean underwater",
+      "answer_query": "octopus",
+      "match": [
+        "octopus"
+      ]
+    },
+    {
+      "n": 16,
+      "question_query": "swiss alps",
+      "answer_query": "cheese fondue",
+      "match": [],
+      "question_pick": "kNESkdVa88HLO"
+    },
+    {
+      "n": 17,
+      "question_query": "canal boat",
+      "answer_query": "venice gondola",
+      "match": [],
+      "answer_pick": "xBfyIGXRZnsOY"
+    },
+    {
+      "n": 18,
+      "question_query": "superhero cartoon",
+      "answer_query": "shawarma",
+      "match": []
+    },
+    {
+      "n": 19,
+      "question_query": "black birds",
+      "answer_query": "crow",
+      "match": [],
+      "question_pick": "g0AEuz1hHha4oKABlV",
+      "answer_pick": "1yy7hDxWMLOG4"
+    },
+    {
+      "n": 20,
+      "question_query": "christmas dessert",
+      "answer_query": "mince pies",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "tennis ball",
+      "answer_query": "love heart",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "american flag waving",
+      "answer_query": "letter q",
+      "match": [
+        "letter"
+      ]
+    },
+    {
+      "n": 23,
+      "question_query": "panda cartoon",
+      "answer_query": "noodles",
+      "match": [],
+      "answer_pick": "MpaTLh1DewiWwYft24"
+    },
+    {
+      "n": 24,
+      "question_query": "cabbage",
+      "answer_query": "korea flag",
+      "match": [],
+      "question_pick": "rJiHOSZaB72kfvwWip"
+    },
+    {
+      "n": 25,
+      "question_query": "sunlight leaves",
+      "answer_query": "plant growing",
+      "match": [],
+      "question_pick": "5PGOG2uWtJikU"
+    },
+    {
+      "n": 26,
+      "question_query": "chocolate cake",
+      "answer_query": "australia map",
+      "match": [
+        "australia",
+        "map",
+        "cake"
+      ],
+      "question_pick": "0FHSUMaKZWRjfmEO9x"
+    },
+    {
+      "n": 27,
+      "question_query": "chocolate bar",
+      "answer_query": "golden ticket",
+      "match": [],
+      "answer_pick": "vM00jSJxSO6N0W0htn"
+    },
+    {
+      "n": 28,
+      "question_query": "invention",
+      "answer_query": "vintage airplane",
+      "match": [],
+      "question_pick": "pM0cqxUmZqkow"
+    },
+    {
+      "n": 29,
+      "question_query": "scottish highlands castle",
+      "answer_query": "unicorn",
+      "match": [
+        "unicorn",
+        "scotland",
+        "highlands",
+        "castle"
+      ]
+    },
+    {
+      "n": 30,
+      "question_query": "ballerina",
+      "answer_query": "pavlova",
+      "match": []
+    },
+    {
+      "n": 31,
+      "question_query": "toast breakfast",
+      "answer_query": "melbourne",
+      "match": [
+        "melbourne"
+      ]
+    },
+    {
+      "n": 32,
+      "question_query": "robot",
+      "answer_query": "c3po",
+      "match": [],
+      "question_pick": "mIZ9rPeMKefm0"
+    },
+    {
+      "n": 33,
+      "question_query": "solar system",
+      "answer_query": "pluto",
+      "match": [],
+      "answer_pick": "MDa6dnB0CABmv9N1X4"
+    },
+    {
+      "n": 34,
+      "question_query": "space shuttle",
+      "answer_query": "potato cartoon",
+      "match": [
+        "potato",
+        "space",
+        "shuttle"
+      ]
+    },
+    {
+      "n": 35,
+      "question_query": "roman numerals",
+      "answer_query": "roman",
+      "match": [],
+      "answer_pick": "YadrWWUR43mFO"
+    },
+    {
+      "n": 36,
+      "question_query": "spices",
+      "answer_query": "saffron",
+      "match": [],
+      "question_pick": "iJa9O4CPi5kYg"
+    },
+    {
+      "n": 37,
+      "question_query": "rocket launch",
+      "answer_query": "earth from space",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "christmas cake",
+      "answer_query": "panettone",
+      "match": [],
+      "question_pick": "VJ9HW4ZjycbhKWemT5",
+      "answer_pick": "26tPgDlMRQ9K3VaAU"
+    },
+    {
+      "n": 39,
+      "question_query": "mountains clouds",
+      "answer_query": "machu picchu",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "magic sweets",
+      "answer_query": "jelly beans",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "chemistry",
+      "answer_query": "periodic table",
+      "match": []
+    },
+    {
+      "n": 42,
+      "question_query": "painting art",
+      "answer_query": "starry night",
+      "match": [
+        "van gogh"
+      ]
+    },
+    {
+      "n": 43,
+      "question_query": "shipyard",
+      "answer_query": "belfast",
+      "match": [],
+      "question_pick": "xUPGcIKdcmAtPwtj7a",
+      "answer_pick": "OkD3iEPEi6haa8rKoz"
+    },
+    {
+      "n": 44,
+      "question_query": "alphabet letters",
+      "answer_query": "race car",
+      "match": [],
+      "answer_pick": "ksaO2FlAq79r6e7h8o"
+    },
+    {
+      "n": 45,
+      "question_query": "night sky",
+      "answer_query": "comet",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "world map",
+      "answer_query": "mountain range",
+      "match": []
+    },
+    {
+      "n": 47,
+      "question_query": "paint palette",
+      "answer_query": "mona lisa painting",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "space",
+      "answer_query": "satellite",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "argentina flag",
+      "answer_query": "buenos aires",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "jar",
+      "answer_query": "honey",
+      "match": [],
+      "answer_pick": "6ibzuu5IacUWk"
+    }
+  ]
+}
