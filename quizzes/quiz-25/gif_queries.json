@@ -86,10 +86,12 @@
     },
     {
       "n": 14,
-      "question_query": "airplane cockpit",
+      "question_query": "airplane flying clouds",
       "answer_query": "orange",
       "match": [
-        "flight recorder"
+        "plane",
+        "airplane",
+        "flight"
       ]
     },
     {
@@ -171,8 +173,10 @@
     {
       "n": 26,
       "question_query": "chocolate cake",
-      "answer_query": "queensland",
+      "answer_query": "australia map",
       "match": [
+        "australia",
+        "map",
         "cake"
       ]
     },
@@ -191,10 +195,13 @@
     },
     {
       "n": 29,
-      "question_query": "scotland",
+      "question_query": "scottish highlands castle",
       "answer_query": "unicorn",
       "match": [
-        "unicorn"
+        "unicorn",
+        "scotland",
+        "highlands",
+        "castle"
       ]
     },
     {
@@ -228,9 +235,11 @@
     {
       "n": 34,
       "question_query": "space shuttle",
-      "answer_query": "potato",
+      "answer_query": "potato cartoon",
       "match": [
-        "potato"
+        "potato",
+        "space",
+        "shuttle"
       ]
     },
     {
