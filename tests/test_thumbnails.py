@@ -53,6 +53,15 @@ class Thumbnails(unittest.TestCase):
             q, n = mt.save(img, Path(d) / "b.jpg")
             self.assertLessEqual(n, mt.MAX_BYTES)
 
+    def test_hero_with_question_card(self):
+        img = mt.render({"series": "SpongeBob", "number": 26}, self.tiles(), "red", "Only REAL fans would know",
+                        "hero", None, "What is the name of Plankton's computer wife?")
+        self.assertEqual(img.size, (2560, 1440))
+        # the white question card covers a big part of the picture row
+        mid = img.crop((0, mt.TOP, mt.W, mt.BOTTOM))
+        white = dict((c, n) for n, c in mid.getcolors(1 << 22)).get((255, 255, 255), 0)
+        self.assertGreater(white, 200000)
+
 
 if __name__ == "__main__":
     unittest.main()

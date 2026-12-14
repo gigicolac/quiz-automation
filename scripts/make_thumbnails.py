@@ -181,16 +181,57 @@ def draw_badge(img, text):
     d.text(((W - lw) / 2, y0 + pad_y - box[1]), text, font=f, fill=(20, 10, 40))
 
 
-def render(quiz, tiles, style, line, layout="grid12", badge=None):
+def wrap(text, font_path, max_w, max_h, max_lines=3):
+    """Largest font size at which `text` wraps into at most `max_lines` lines inside max_w x max_h."""
+    for size in range(int(max_h), 20, -4):
+        f = ImageFont.truetype(font_path, size)
+        lines, cur = [], ""
+        for word in text.split():
+            trial = f"{cur} {word}".strip()
+            if f.getlength(trial) <= max_w:
+                cur = trial
+            else:
+                lines.append(cur)
+                cur = word
+        lines.append(cur)
+        lh = size * 1.12
+        if len(lines) <= max_lines and all(f.getlength(l) <= max_w for l in lines) and lh * len(lines) <= max_h:
+            return f, lines, lh
+    f = ImageFont.truetype(font_path, 24)
+    return f, [text], 28
+
+
+def draw_question(img, question):
+    """Hero layout (14 Dec 2026): one real question on a white card over the left of the picture, so the
+    thumbnail shows the viewer what they'd be playing (the last item in the thumbnail_test queue)."""
+    cw, ch = W * 0.50, (BOTTOM - TOP) * 0.80
+    x0, y0 = MARGIN, TOP + (BOTTOM - TOP - ch) / 2
+    shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle((x0 + 10, y0 + 14, x0 + cw + 10, y0 + ch + 14), radius=40, fill=(0, 0, 0, 160))
+    img.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(12)))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((x0, y0, x0 + cw, y0 + ch), radius=40, fill=(255, 255, 255), outline=(20, 10, 40), width=8)
+    pad = 50
+    f, lines, lh = wrap(question, SANS, cw - 2 * pad, ch - 2 * pad)
+    y = y0 + (ch - lh * len(lines)) / 2
+    for l in lines:
+        d.text((x0 + pad, y - f.getbbox(l)[1] + (lh - f.size) / 2), l, font=f, fill=(20, 10, 40))
+        y += lh
+
+
+def render(quiz, tiles, style, line, layout="grid12", badge=None, question=None):
     img = Image.new("RGBA", (W, H), (26, 16, 53, 255))
-    # tiles: 2 rows x 6 (grid12, the original layout) or 1 row of 4 big pictures (grid4), thin dark gaps
-    cols, rows, gap = (4, 1, 8) if layout == "grid4" else (6, 2, 6)
+    # tiles: 2 rows x 6 (grid12, the original layout), 1 row of 4 big pictures (grid4), or one big picture
+    # across the whole row (hero), thin dark gaps
+    cols, rows, gap = {"grid4": (4, 1, 8), "hero": (1, 1, 0)}.get(layout, (6, 2, 6))
     tw, th = (W - gap * (cols - 1)) / cols, (BOTTOM - TOP - gap * (rows - 1)) / rows
     pics = (tiles * 12)[:cols * rows] if tiles else []
     for i, pic in enumerate(pics):
         r, c = divmod(i, cols)
         x, y = round(c * (tw + gap)), round(TOP + r * (th + gap))
         img.paste(cover(pic, round(tw), round(th)), (x, y))
+    if question:
+        draw_question(img, question)
     if badge:
         draw_badge(img, badge)
     # top band + heading, fitted to the full width
@@ -244,8 +285,12 @@ def main():
         badge = spec.get("badge")
         if badge:
             badge = badge.format(count=len(quiz.get("questions", [])) or 50)
+        question = None
+        if spec.get("question"):  # the quiz's chosen thumbnail question (quiz.json thumbnail_question), else Q1
+            n = quiz.get("thumbnail_question") or 1
+            question = next((q["question"] for q in quiz.get("questions", []) if q.get("n") == n), None)
         img = render(quiz, tiles, spec.get("band", "red"), spec.get("tagline") or line,
-                     spec.get("layout", "grid12"), badge)
+                     spec.get("layout", "grid12"), badge, question)
         q, n = save(img, out / f"thumbnail-{v}.jpg")
         print(f"thumbnail-{v}.jpg: {W}x{H}, JPEG quality {q}, {n / 1e6:.2f} MB, band {spec.get('band')}, layout {spec.get('layout', 'grid12')}")
 
