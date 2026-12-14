@@ -1,0 +1,366 @@
+{
+  "id": "quiz-26",
+  "number": 26,
+  "series": "SpongeBob",
+  "category": "TV",
+  "topic": "SpongeBob SquarePants",
+  "difficulty": "medium",
+  "title": "How Well Do You REALLY Know SpongeBob? 🍍 50 SpongeBob Trivia Questions | SpongeBob Quiz #26",
+  "title_b_variant": "You Don't REALLY Know {series} Until You Pass This Quiz 🧠 {count} Questions | Quiz #{number}",
+  "description_hook": "🍍 From the Krusty Krab to the Chum Bucket: 50 SpongeBob questions on Bikini Bottom, the films and the Christmas specials. How many can you get right?",
+  "thumbnail_tagline": "Only REAL fans would know",
+  "thumbnail_tiles": [
+    10,
+    1,
+    2,
+    5,
+    17,
+    7,
+    4,
+    9,
+    14,
+    11,
+    13,
+    15
+  ],
+  "tags": [
+    "spongebob quiz",
+    "spongebob trivia",
+    "spongebob quiz hard",
+    "spongebob quizzes",
+    "spongebob squarepants quiz",
+    "spongebob trivia questions",
+    "how well do you know spongebob",
+    "cartoon quiz",
+    "tv show quiz",
+    "tv show quiz hard",
+    "nickelodeon quiz",
+    "quiz"
+  ],
+  "tags_research": "14 Dec 2026: vidIQ had 4 credits (keyword research costs 5), so YouTube autocomplete (TubeAlfred): 'spongebob quiz', 'spongebob quizzes', 'spongebob quiz hard', 'spongebob quiz game'; 'tv show quiz', 'tv show quiz hard'. Competitor demand (YouTube search by popularity): SpongeBob official 'Superfan Megaquiz Part 2' (VzizZCkWSH0, 7.2M) and 'Superfan Megaquiz' (7vKHjmOMNus, 4.8M), Detormentis 'Only a true fan can pass this Spongebob quiz' (SZQ39cAIsBs, 3.1M).",
+  "status": "questions_written",
+  "review": {
+    "questions": {
+      "decision": "auto-approved",
+      "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 14 Dec 2026 (weekly run). Medium, what a real fan knows; hardest Q36-50, with lighter famous ones (Sweet Victory, Flying Dutchman, Squidward's six tentacles) mixed in so no 5 in a row are all hard. Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led; Q1 near-certain (fry cook at the Krusty Krab), Q2 famous with a fun reveal (Patrick was first pictured as a grumpy bar owner), Q3 a 'did you know?' twist (the creator taught marine biology). Most recognisable picture at Q10 (the 'Imagination' rainbow meme), with Mrs Puff, Pearl and Patrick's rock at Q11-13. Six movie questions: Q19 and Q33 (2004 film), Q23 (Sponge Out of Water, 2015), Q28 and Q41 (Sponge on the Run, 2020), Q46 (Search for SquarePants, 2025). Festive: Q16 'Christmas Who?' (2000) and Q32/Q39 'It's a SpongeBob Christmas!' (2012). Avoids quiz-14's SpongeBob answers (A pineapple, Gary, Squidward, Texas) as answers. Leaves out Patchy the Pirate, the live-action film segments, Saving Bikini Bottom (part live-action) and the Broadway musical. Sources: Wikipedia (Christmas Who?, It's a SpongeBob Christmas!, Stephen Hillenburg, the three films, Band Geeks, Pizza Delivery, Plankton and Karen, character list), Wikiwand (character, Krusty Krab, Kamp Koral, Help Wanted, Search for SquarePants), NPR (25th anniversary), Mental Floss (SpongeBoy, Squidward's tentacles), IMDb (Sponge on the Run plot), Encyclopedia SpongeBobia (124 Conch Street, Graveyard Shift), Know Your Meme (Bold and Brash, Imagination), Daily Dot (No, this is Patrick), TVmaze (Ripped Pants), TV Tropes (Prehibernation Week), ComicBook.com (Frankendoodle). 14 Dec 2026 (Giulia's feedback on Marvel #20: true-fan details, not names): Q22 (Squidward's surname), Q42 (Plankton's first name) and Q44 (SpongeBob's parents) swapped for episode details (Squidward's clarinet, 'Chocolate with Nuts', the 'Graveyard Shift' twist), and Q46 (a video-game question) for 'Jellyfish Jam'; naming questions now 8 of 50 (Q2, 5, 6, 8, 15, 17, 27, 30)."
+    },
+    "video": {
+      "decision": "approved",
+      "by": "Claude (automated, per Giulia)",
+      "date": "2026-12-15",
+      "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 49300059231 (source 9896595) succeeded: 4K 3840x2160, 1001.4 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.9 dB, peak -0.3 dB; one warning only, 'outro2: starts 0.4 s late' (minor timing note under 1 s). Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped and tiled into ten sheets of 10 segments: nearly all are SpongeBob animation (SpongeBob, Patrick, Squidward, Sandy, Mr Krabs, Plankton and Karen, Mrs Puff, Pearl, Gary, Larry, Mermaid Man and Barnacle Boy, Squilliam, the Krusty Krab, the pineapple, Squidward's house, the stop-motion Christmas special, the 2004 and Sponge Out of Water/Sponge on the Run CGI films, Kamp Koral). Non-cartoon picks: A03 aquarium fish, A14 a moai being 'walked' with tiny distant figures, A25 an animated crayfish, A39 a fruitcake, A47 an octopus on a reef, Q47 a comic book held by hands only, Q35 a glass dome. Checked closer with a 1 fps strip: A48 is CGI SpongeBob and Patrick's feet (Kamp Koral), no real person. No real people's faces or unsuitable content, and each GIF fits its question. Spot-checked full frames: intro ('SpongeBob Quiz / Quiz # 26', the standard intro template), Q01/A01, Q25/A25 and outro (the channel's standard outro clip); text fits its boxes. Thumbnails: A is the 12-tile grid (thumbnail_tiles 10, 1, 2, 5, 17, 7, 4, 9, 14, 11, 13, 15) and B the 4-tile grid (Imagination SpongeBob, Le Spatula, Patrick, Plankton) with the 50 QUESTIONS badge; heading 'SpongeBob Quiz #26' and hook 'Only REAL fans would know' are full width and readable in Nunito Sans Bold / Tinos Italic; no real faces. Minor: A's tile for Q09 shows a generic graphic-equaliser GIF (GIFSOUP watermark) rather than a jellyfishing scene, and the Q14 tile is the real moai; both judged acceptable rather than spend another 3-hour rebuild, noted for future tile picks.",
+      "source_commit": "9896595",
+      "duration_s": 1001.4,
+      "release_tag": "quiz-26-preview-67"
+    }
+  },
+  "questions": [
+    {
+      "n": 1,
+      "question": "What is SpongeBob's job at the Krusty Krab?",
+      "answer": "Fry cook! 🍳",
+      "reveal": "He flips Krabby Patties and has won Employee of the Month there again and again."
+    },
+    {
+      "n": 2,
+      "question": "Who is SpongeBob's pink starfish best friend?",
+      "answer": "Patrick Star! ⭐",
+      "reveal": "Patrick has been voiced by Bill Fagerbakke since the very first episode."
+    },
+    {
+      "n": 3,
+      "question": "SpongeBob's creator first taught which science?",
+      "answer": "Marine biology! 🐠",
+      "reveal": "Stephen Hillenburg taught marine biology and first drew a sponge in a comic for his students."
+    },
+    {
+      "n": 4,
+      "question": "What is the Krusty Krab's famous burger called?",
+      "answer": "The Krabby Patty! 🍔",
+      "reveal": "Plankton has spent the whole series failing to steal its secret formula."
+    },
+    {
+      "n": 5,
+      "question": "Which tiny green villain runs the Chum Bucket?",
+      "answer": "Plankton! 🦠",
+      "reveal": "His Chum Bucket sits directly across the street from the Krusty Krab."
+    },
+    {
+      "n": 6,
+      "question": "What is SpongeBob's underwater hometown called?",
+      "answer": "Bikini Bottom! 🏝️",
+      "reveal": "The Krusty Krab and the Chum Bucket face each other across one of its streets."
+    },
+    {
+      "n": 7,
+      "question": "What kind of animal is Sandy Cheeks?",
+      "answer": "A squirrel! 🐿️",
+      "reveal": "She wears an air helmet underwater so she can breathe."
+    },
+    {
+      "n": 8,
+      "question": "What is the name of Plankton's computer wife?",
+      "answer": "Karen! 💻",
+      "reveal": "Plankton says W.I.F.E. stands for 'Wired Integrated Female Electroencephalograph'."
+    },
+    {
+      "n": 9,
+      "question": "What do SpongeBob and Patrick love catching with nets?",
+      "answer": "Jellyfish! 🪼",
+      "reveal": "Jellyfishing in Jellyfish Fields is one of SpongeBob's favourite hobbies."
+    },
+    {
+      "n": 10,
+      "question": "SpongeBob makes a rainbow with his hands while saying what?",
+      "answer": "Imagination! 🌈",
+      "reveal": "The famous meme comes from the 2002 episode 'The Idiot Box'."
+    },
+    {
+      "n": 11,
+      "question": "Who runs the boating school SpongeBob keeps failing?",
+      "answer": "Mrs Puff! 🐡",
+      "reveal": "She's a pufferfish who puffs up into a ball when she's scared."
+    },
+    {
+      "n": 12,
+      "question": "What kind of animal is Mr Krabs's daughter, Pearl?",
+      "answer": "A whale! 🐋",
+      "reveal": "Pearl is a sperm whale, so she's far bigger than her crab dad."
+    },
+    {
+      "n": 13,
+      "question": "Where does Patrick Star live?",
+      "answer": "Under a rock! 🪨",
+      "reveal": "His whole home is a single rock that flips up like a lid."
+    },
+    {
+      "n": 14,
+      "question": "What shape is Squidward's house?",
+      "answer": "An Easter Island head! 🗿",
+      "reveal": "His home is shaped like a moai, the giant stone heads of Easter Island."
+    },
+    {
+      "n": 15,
+      "question": "Which superhero duo do SpongeBob and Patrick idolise?",
+      "answer": "Mermaid Man & Barnacle Boy! 🦸",
+      "reveal": "The two elderly heroes live at the Shady Shoals retirement home."
+    },
+    {
+      "n": 16,
+      "question": "In 'Christmas Who?', who teaches SpongeBob about Christmas?",
+      "answer": "Sandy! 🎄",
+      "reveal": "It was the show's first holiday special, first shown on Nickelodeon in December 2000."
+    },
+    {
+      "n": 17,
+      "question": "What is Mr Krabs's first name?",
+      "answer": "Eugene! 💰",
+      "reveal": "Clancy Brown has voiced the money-loving crab since the show began in 1999."
+    },
+    {
+      "n": 18,
+      "question": "What sound does Gary the snail make?",
+      "answer": "Meow! 🐌",
+      "reveal": "Gary sounds like a cat, and he's voiced by SpongeBob's own voice actor, Tom Kenny."
+    },
+    {
+      "n": 19,
+      "question": "In the 2004 movie, where is King Neptune's stolen crown taken?",
+      "answer": "Shell City! 👑",
+      "reveal": "Plankton stole the crown and framed Mr Krabs for it.",
+      "movie": true
+    },
+    {
+      "n": 20,
+      "question": "Which martial art do SpongeBob and Sandy love?",
+      "answer": "Karate! 🥋",
+      "reveal": "Karate is one of Sandy's favourite hobbies, and SpongeBob is always up for a match."
+    },
+    {
+      "n": 21,
+      "question": "Which TV channel first aired SpongeBob in 1999?",
+      "answer": "Nickelodeon! 📺",
+      "reveal": "A preview aired on 1 May 1999; the series officially began on 17 July 1999."
+    },
+    {
+      "n": 22,
+      "question": "Which instrument does Squidward play?",
+      "answer": "The clarinet! 🎶",
+      "reveal": "He's sure he's a musical genius. Bikini Bottom disagrees."
+    },
+    {
+      "n": 23,
+      "question": "In Sponge Out of Water, what vanishes from the Krusty Krab?",
+      "answer": "The secret formula! 📜",
+      "reveal": "A pirate called Burger Beard had stolen it using a magic book.",
+      "movie": true
+    },
+    {
+      "n": 24,
+      "question": "Which item of clothing does SpongeBob rip at the beach?",
+      "answer": "His pants! 👖",
+      "reveal": "He tore them trying to impress Sandy, then took the joke too far."
+    },
+    {
+      "n": 25,
+      "question": "What is the Krusty Krab building based on?",
+      "answer": "A lobster trap! 🦞",
+      "reveal": "It used to be a run-down retirement home called the Rusty Krab."
+    },
+    {
+      "n": 26,
+      "question": "What colour is SpongeBob's tie?",
+      "answer": "Red! 👔",
+      "reveal": "He wears it with a white shirt and brown square pants."
+    },
+    {
+      "n": 27,
+      "question": "Which muscly lobster is Bikini Bottom's lifeguard?",
+      "answer": "Larry the Lobster! 💪",
+      "reveal": "Larry is a bodybuilder who loves lifting heavy weights."
+    },
+    {
+      "n": 28,
+      "question": "In Sponge on the Run, who kidnaps Gary?",
+      "answer": "King Poseidon! 🔱",
+      "reveal": "He wanted snail slime to smooth a wrinkle on his face!",
+      "movie": true
+    },
+    {
+      "n": 29,
+      "question": "How does Patrick answer the Krusty Krab phone?",
+      "answer": "No, this is Patrick! ☎️",
+      "reveal": "It's from 'Big Pink Loser', when Patrick tries to copy SpongeBob."
+    },
+    {
+      "n": 30,
+      "question": "What is the name of Squidward's rich, show-off rival?",
+      "answer": "Squilliam Fancyson! 🎩",
+      "reveal": "In 'Band Geeks', Squilliam dares Squidward's band to play the Bubble Bowl."
+    },
+    {
+      "n": 31,
+      "question": "In 'Band Geeks', which condiment does Patrick ask is an instrument?",
+      "answer": "Mayonnaise! 🫙",
+      "reveal": "Patrick also asks if a horseradish is an instrument."
+    },
+    {
+      "n": 32,
+      "question": "Which animation style did 'It's a SpongeBob Christmas!' use?",
+      "answer": "Stop-motion! 🎄",
+      "reveal": "It was the show's first full-length stop-motion episode, inspired by Rankin/Bass specials."
+    },
+    {
+      "n": 33,
+      "question": "In the 2004 movie, what kind of place is Goofy Goober's?",
+      "answer": "An ice cream parlour! 🍨",
+      "reveal": "SpongeBob and Patrick drown their sorrows in ice cream there.",
+      "movie": true
+    },
+    {
+      "n": 34,
+      "question": "In 'Pizza Delivery', what does the customer say is missing?",
+      "answer": "His drink! 🥤",
+      "reveal": "He never seemed to order one, so Squidward smashes the pizza in his face."
+    },
+    {
+      "n": 35,
+      "question": "What is Sandy's air-filled glass home called?",
+      "answer": "The treedome! 🌳",
+      "reveal": "Sea creatures visiting need a water-filled helmet to breathe inside it."
+    },
+    {
+      "n": 36,
+      "question": "What was SpongeBob originally going to be called?",
+      "answer": "SpongeBoy! 🧽",
+      "reveal": "The name was already taken by a mop, so 'Boy' became 'Bob'."
+    },
+    {
+      "n": 37,
+      "question": "In 'Frankendoodle', what's the name of SpongeBob's evil drawing?",
+      "answer": "DoodleBob! ✏️",
+      "reveal": "A magic pencil dropped by a fisherman brings SpongeBob's doodles to life."
+    },
+    {
+      "n": 38,
+      "question": "In 'Band Geeks', which song wins over the Bubble Bowl crowd?",
+      "answer": "Sweet Victory! 🎸",
+      "reveal": "The rock anthem was written and sung by David Glen Eisley."
+    },
+    {
+      "n": 39,
+      "question": "In 'It's a SpongeBob Christmas!', what does Plankton bake?",
+      "answer": "Fruitcake! 🍰",
+      "reveal": "It's laced with jerktonium, which turns nice people into jerks."
+    },
+    {
+      "n": 40,
+      "question": "Which spooky legend does Squidward tell on the night shift?",
+      "answer": "The Hash-Slinging Slasher! 🌙",
+      "reveal": "In the story, the Slasher's lost hand was replaced with a rusty spatula."
+    },
+    {
+      "n": 41,
+      "question": "In Sponge on the Run, where do SpongeBob and Patrick rescue Gary?",
+      "answer": "Atlantic City! 🎰",
+      "reveal": "King Poseidon's palace is in the Lost City of Atlantic City.",
+      "movie": true
+    },
+    {
+      "n": 42,
+      "question": "In 'Chocolate with Nuts', what do SpongeBob and Patrick sell door to door?",
+      "answer": "Chocolate bars! 🍫",
+      "reveal": "One customer screams 'CHOCOLATE!' and chases them down the street."
+    },
+    {
+      "n": 43,
+      "question": "In the very first episode, which fish swarm the Krusty Krab?",
+      "answer": "Anchovies! 🐟",
+      "reveal": "SpongeBob feeds them all and wins the fry cook job."
+    },
+    {
+      "n": 44,
+      "question": "In 'Graveyard Shift', who is really flickering the lights?",
+      "answer": "Nosferatu! 🧛",
+      "reveal": "The reveal comes in the very last seconds of the episode."
+    },
+    {
+      "n": 45,
+      "question": "Which Squidward painting gets called 'belongs in the trash'?",
+      "answer": "Bold and Brash! 🎨",
+      "reveal": "It's from 'Artist Unknown' (2001), when Squidward teaches SpongeBob art."
+    },
+    {
+      "n": 46,
+      "question": "Which song gets jellyfish dancing at SpongeBob's house party?",
+      "answer": "The Jellyfish Jam! 🪼",
+      "reveal": "The party gets so wild it nearly wrecks his pineapple.",
+      "movie": true
+    },
+    {
+      "n": 47,
+      "question": "Hillenburg's early sponge first appeared in which educational comic?",
+      "answer": "The Intertidal Zone! 🌊",
+      "reveal": "He drew it around 1989 to teach students about tide-pool life."
+    },
+    {
+      "n": 48,
+      "question": "Which 2021 spin-off shows a 10-year-old SpongeBob at summer camp?",
+      "answer": "Kamp Koral! 🏕️",
+      "reveal": "Kamp Koral: SpongeBob's Under Years premiered on Paramount+ in March 2021."
+    },
+    {
+      "n": 49,
+      "question": "How many tentacles does Squidward have?",
+      "answer": "Six! 🦑",
+      "reveal": "Animators felt more tentacles would weigh him down visually."
+    },
+    {
+      "n": 50,
+      "question": "What is SpongeBob's pineapple address?",
+      "answer": "124 Conch Street! 🍍",
+      "reveal": "He shares the pineapple with his pet snail, Gary."
+    }
+  ],
+  "thumbnail_question": 10
+}
