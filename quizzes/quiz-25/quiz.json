@@ -1,0 +1,389 @@
+{
+  "id": "quiz-25",
+  "number": 25,
+  "series": "General Knowledge",
+  "category": "General Knowledge",
+  "topic": "General knowledge (with a food and drink around the world picture run)",
+  "difficulty": "medium",
+  "title": "How Well Do You REALLY Know General Knowledge? 🍕 50 Questions Everyone Should Know | Quiz #25",
+  "title_b_variant": "You Don't REALLY Know {series} Until You Pass This Quiz 🧠 {count} Questions | Quiz #{number}",
+  "description_hook": "🍕 From pizza and paella to panettone and pavlova: 50 general knowledge questions with a food-around-the-world twist. How many can you get right?",
+  "thumbnail_tagline": "Can you get 50/50?",
+  "thumbnail_tiles": [
+    15,
+    1,
+    10,
+    8,
+    2,
+    23,
+    16,
+    3,
+    20,
+    11,
+    7,
+    4
+  ],
+  "tags": [
+    "general knowledge quiz",
+    "general knowledge questions",
+    "general knowledge quiz with answers",
+    "general knowledge quiz 100 questions",
+    "general knowledge quiz hard",
+    "trivia quiz",
+    "food quiz",
+    "food trivia",
+    "food quiz questions",
+    "guess the food",
+    "pub quiz",
+    "quiz night",
+    "50 questions"
+  ],
+  "tags_research": "14 Dec 2026: vidIQ had 4 credits (keyword research costs 5), so YouTube autocomplete as listed in the 14 Dec weekly report (general knowledge quiz, … hard, … with answers, … 100 questions) plus 'food quiz' terms; competitor pattern: 'everyone should know' grid (Fun Quiz Questions 3ShqXh5tI1s 5.5M, GRqQD4n0UVc 3.3M).",
+  "status": "questions_written",
+  "review": {
+    "questions": {
+      "decision": "auto-approved",
+      "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 14 Dec 2026 (weekly run). Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led food; Q1 near-certain (pizza), Q2 famous with a fun reveal (banana: botanically a berry, strawberries aren't), Q3 a 'did you know?' twist (a tomato is botanically a fruit; the US Supreme Court ruled it a vegetable in 1893). Most recognisable picture at Q10 (Lady and the Tramp's spaghetti scene). 8 movie questions (Q6, 10, 13, 18, 23, 27, 32, 40), 6 of them with a food angle. Food and drink run of 18 (Q1, 2, 3, 8, 10, 11, 13, 16, 18, 20, 23, 24, 27, 30, 36, 38, 40, 50), with a light December angle (gingerbread, mince pies, pavlova, panettone) but kept general knowledge, not Christmas. Checked against GK quizzes #9, #16, #19 and #22 and the Movies quiz #12 so no answer repeats (Ratatouille, Rome, Japan, Titanic avoided as answers). Wow reveals spread through (Q3 tomato ruling, Q7 Great Wall not visible from space, Q14 Big Ben is the bell, Q23 Po's dad is a goose, Q33 Pluto smaller than the Moon, Q50 honey in Egyptian tombs); easier breathers at Q44 and Q47 so no five hard questions run together. 14 Dec 2026 (Giulia's feedback): Q14, 15, 22, 26, 29, 31, 34 and 42 replaced with pub-quiz questions in the Good Weekend style (black box colour, octopus hearts, the letter missing from US state names, the lamington's Queensland governor, Scotland's unicorn, Vegemite's Melbourne origin, the first vegetable grown in space, van Gogh's ear), written in our own words; with the existing Q19, 21, 30, 35, 36, 37, 41, 43, 44, 45, 46 and 48 there are 20 pub-style questions, marked style 'pub'. Facts checked: Lord Lamington was Governor of Queensland 1896-1901; Vegemite launched in Melbourne in 1923 (Fred Walker & Co., Cyril Callister); potatoes grown on STS-73 Columbia, Oct 1995 (NASA/University of Wisconsin); the letter Q appears in no US state name; octopuses have three hearts; flight recorders are painted orange; van Gogh, Arles, December 1888; the unicorn is Scotland's national animal."
+    },
+    "video": {
+      "decision": "approved",
+      "by": "Claude (automated, per Giulia)",
+      "date": "2026-12-15",
+      "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 49268964995 (fourth successful build; source fbad05b, after a059516's eight new pub questions and after replacing seven picks showing real faces: Q06, Q16, Q26, Q28, A35 and A38 twice) succeeded: 4K 3840x2160, 971.1 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.8 dB, peak -0.3 dB, no warnings. Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped and tiled into ten sheets of 10 segments: food (pizza dog, bananas, tomato cat, fondue, kebab, crawfish boil, noodles, pavlova, panettone, gingerbread, mince pies with The Simpsons, jelly beans, honey), flags (Italy, Spain, USA, South Korea, Argentina), places (Great Wall, Venice, Matterhorn, Machu Picchu, Belfast aerial, Swiss valley, Loch Ness with a cartoon Nessie), space (Saturn, sun, Pluto, Earth, shuttle and Ariane launches, satellite, comet), animals and cartoons (tiger, camel, octopus, goat, raven, Buzz Lightyear, Lady and the Tramp, Shaggy, Elmo, Bender, C-3PO, Teletubby in costume, Kung Fu Panda-style panda, anime, Winnie the Pooh) and art (Starry Night, Mona Lisa painting, painted Roman statue). Checked closer with 1 fps strips: Q28 an archive aircraft engine with the man's head out of frame throughout, Q48 a suited astronaut figure. Hands only in Q02, A13 and A36; Q15 a tiny distant diver. No real people's faces or unsuitable content, and each GIF fits its question. Spot-checked full frames: intro, Q01/A01, Q25/A25 and outro (the channel's standard outro clip, as in earlier approved quizzes); text fits its boxes. Thumbnails: A is the 12-tile grid (thumbnail_tiles 15, 1, 10, 8, 2, 23, 16, 3, 20, 11, 7, 4) and B the 4-tile grid (octopus, pizza dog, Lady and the Tramp, gingerbread house) with the '50 QUESTIONS' badge; heading 'General Knowledge Quiz #25' and hook 'Can you get 50/50?' full width in Nunito Sans Bold / Tinos Italic; no real faces. Minor: B's octopus tile carries a faint broadcaster watermark in its top-left corner and the gingerbread tile includes a car, both judged acceptable.",
+      "source_commit": "fbad05b",
+      "duration_s": 971.13,
+      "release_tag": "quiz-25-preview-66"
+    }
+  },
+  "questions": [
+    {
+      "n": 1,
+      "question": "Which Italian dish has a crispy base, tomato and cheese?",
+      "answer": "Pizza! 🍕",
+      "reveal": "The art of Neapolitan pizza-making is on UNESCO's cultural heritage list."
+    },
+    {
+      "n": 2,
+      "question": "Which curved yellow fruit grows in big bunches?",
+      "answer": "A banana! 🍌",
+      "reveal": "Botanists class bananas as berries, but strawberries aren't!"
+    },
+    {
+      "n": 3,
+      "question": "Botanically, is a tomato a fruit or a vegetable?",
+      "answer": "A fruit! 🍅",
+      "reveal": "In 1893 the US Supreme Court ruled it a vegetable, for tax purposes."
+    },
+    {
+      "n": 4,
+      "question": "Which big cat has an orange coat with black stripes?",
+      "answer": "The tiger! 🐅",
+      "reveal": "A tiger's skin is striped too, not just its fur."
+    },
+    {
+      "n": 5,
+      "question": "Which animal is called the 'ship of the desert'?",
+      "answer": "The camel! 🐪",
+      "reveal": "A camel's hump stores fat, not water."
+    },
+    {
+      "n": 6,
+      "question": "What is Buzz Lightyear's famous catchphrase?",
+      "answer": "To infinity and beyond! 🚀",
+      "reveal": "Buzz was named after Apollo 11 astronaut Buzz Aldrin.",
+      "movie": true
+    },
+    {
+      "n": 7,
+      "question": "Which famous wall stretches across northern China?",
+      "answer": "The Great Wall! 🧱",
+      "reveal": "Despite the myth, you can't see it from space with the naked eye."
+    },
+    {
+      "n": 8,
+      "question": "Which spiced biscuit is baked as little men and houses?",
+      "answer": "Gingerbread! 🍪",
+      "reveal": "Bergen in Norway builds a whole gingerbread town every Christmas."
+    },
+    {
+      "n": 9,
+      "question": "Which planet is famous for its bright rings?",
+      "answer": "Saturn! 🪐",
+      "reveal": "Saturn is less dense than water, so in theory it could float."
+    },
+    {
+      "n": 10,
+      "question": "In Lady and the Tramp, which dish do the dogs share?",
+      "answer": "Spaghetti! 🍝",
+      "reveal": "Tony serves it outside his Italian restaurant while singing 'Bella Notte'.",
+      "movie": true
+    },
+    {
+      "n": 11,
+      "question": "Paella is a famous rice dish from which country?",
+      "answer": "Spain! 🇪🇸",
+      "reveal": "It comes from Valencia, and 'paella' means 'frying pan' in Valencian."
+    },
+    {
+      "n": 12,
+      "question": "What is the closest star to Earth?",
+      "answer": "The Sun! ☀️",
+      "reveal": "The Sun holds about 99.8% of all the mass in our solar system."
+    },
+    {
+      "n": 13,
+      "question": "What is Paddington Bear's favourite sandwich filling?",
+      "answer": "Marmalade! 🍊",
+      "reveal": "He keeps a marmalade sandwich under his hat in case of emergencies.",
+      "movie": true
+    },
+    {
+      "n": 14,
+      "question": "What colour is a plane's 'black box' flight recorder?",
+      "answer": "Orange! 🟠",
+      "reveal": "It's painted bright orange so searchers can spot it in wreckage.",
+      "style": "pub"
+    },
+    {
+      "n": 15,
+      "question": "How many hearts does an octopus have?",
+      "answer": "Three! 🐙",
+      "reveal": "Two pump blood through the gills and one pumps it round the body.",
+      "style": "pub"
+    },
+    {
+      "n": 16,
+      "question": "Which Swiss dish is melted cheese you dip bread into?",
+      "answer": "Fondue! 🧀",
+      "reveal": "Its name comes from the French 'fondre', meaning 'to melt'."
+    },
+    {
+      "n": 17,
+      "question": "Which Italian city has canals instead of streets?",
+      "answer": "Venice! 🛶",
+      "reveal": "Venice is built on more than 100 small islands linked by bridges."
+    },
+    {
+      "n": 18,
+      "question": "Which food do the Avengers eat in the first film's end scene?",
+      "answer": "Shawarma! 🥙",
+      "reveal": "The scene was filmed after the film's world premiere.",
+      "movie": true
+    },
+    {
+      "n": 19,
+      "question": "What is a group of crows called?",
+      "answer": "A murder! 🐦‍⬛",
+      "reveal": "Crows can recognise and remember individual human faces.",
+      "style": "pub"
+    },
+    {
+      "n": 20,
+      "question": "Which small fruit-filled pies are a British Christmas favourite?",
+      "answer": "Mince pies! 🥧",
+      "reveal": "They were once filled with real minced meat, hence the name."
+    },
+    {
+      "n": 21,
+      "question": "In tennis, what word means a score of zero?",
+      "answer": "Love! 🎾",
+      "reveal": "One theory says it comes from the French 'l'œuf', meaning 'egg'.",
+      "style": "pub"
+    },
+    {
+      "n": 22,
+      "question": "Which letter is the only one missing from every US state's name?",
+      "answer": "Q! 🔤",
+      "reveal": "Every other letter of the alphabet appears in at least one state.",
+      "style": "pub"
+    },
+    {
+      "n": 23,
+      "question": "In Kung Fu Panda, what does Po's dad sell?",
+      "answer": "Noodles! 🍜",
+      "reveal": "His dad, Mr Ping, is a goose, not a panda!",
+      "movie": true
+    },
+    {
+      "n": 24,
+      "question": "Kimchi, spicy fermented cabbage, comes from which country?",
+      "answer": "Korea! 🇰🇷",
+      "reveal": "Making kimchi together each autumn, called kimjang, is on UNESCO's heritage list."
+    },
+    {
+      "n": 25,
+      "question": "What is the process plants use to make food from sunlight?",
+      "answer": "Photosynthesis! 🌱",
+      "reveal": "Tiny ocean plants called phytoplankton make about half the world's oxygen."
+    },
+    {
+      "n": 26,
+      "question": "The lamington is named after a governor of which Australian state?",
+      "answer": "Queensland! 🇦🇺",
+      "reveal": "Lord Lamington was Governor of Queensland from 1896 to 1901.",
+      "style": "pub"
+    },
+    {
+      "n": 27,
+      "question": "Which chocolate maker hides five golden tickets in his bars?",
+      "answer": "Willy Wonka! 🍫",
+      "reveal": "Roald Dahl tested Cadbury chocolates as a schoolboy, which inspired the story.",
+      "movie": true
+    },
+    {
+      "n": 28,
+      "question": "What did the Wright brothers famously fly in 1903?",
+      "answer": "An aeroplane! ✈️",
+      "reveal": "Their very first flight lasted just 12 seconds."
+    },
+    {
+      "n": 29,
+      "question": "What is Scotland's national animal?",
+      "answer": "The unicorn! 🦄",
+      "reveal": "It has been a symbol on Scotland's royal coat of arms for centuries.",
+      "style": "pub"
+    },
+    {
+      "n": 30,
+      "question": "Which meringue dessert is named after a Russian ballerina?",
+      "answer": "Pavlova! 🍓",
+      "reveal": "Australia and New Zealand both claim it, and it's a Christmas favourite there.",
+      "style": "pub"
+    },
+    {
+      "n": 31,
+      "question": "In which Australian city was Vegemite first made?",
+      "answer": "Melbourne! 🥪",
+      "reveal": "It first went on sale in 1923, made from leftover brewer's yeast.",
+      "style": "pub"
+    },
+    {
+      "n": 32,
+      "question": "Which golden Star Wars droid is fluent in over six million forms of communication?",
+      "answer": "C-3PO! 🤖",
+      "reveal": "C-3PO appears in all nine main Skywalker saga films.",
+      "movie": true
+    },
+    {
+      "n": 33,
+      "question": "What was Pluto reclassified as in 2006?",
+      "answer": "A dwarf planet! 🪐",
+      "reveal": "Pluto is smaller than Earth's Moon."
+    },
+    {
+      "n": 34,
+      "question": "Which vegetable became the first grown in space, in 1995?",
+      "answer": "The potato! 🥔",
+      "reveal": "Potato plants were grown on the Space Shuttle Columbia.",
+      "style": "pub"
+    },
+    {
+      "n": 35,
+      "question": "Which letter is 50 in Roman numerals?",
+      "answer": "L! 🏛️",
+      "reveal": "The Romans had no numeral for zero.",
+      "style": "pub"
+    },
+    {
+      "n": 36,
+      "question": "Which costly spice comes from crocus flowers?",
+      "answer": "Saffron! 🌸",
+      "reveal": "Each flower gives just three red threads, picked by hand.",
+      "style": "pub"
+    },
+    {
+      "n": 37,
+      "question": "Who was the first person to travel into space?",
+      "answer": "Yuri Gagarin! 🚀",
+      "reveal": "His 1961 flight circled Earth once in about 108 minutes.",
+      "style": "pub"
+    },
+    {
+      "n": 38,
+      "question": "Which tall, fruity Christmas cake comes from Milan?",
+      "answer": "Panettone! 🍞",
+      "reveal": "Since 2005, Italian law has set out what can be sold as panettone."
+    },
+    {
+      "n": 39,
+      "question": "Which ancient civilisation built Machu Picchu?",
+      "answer": "The Inca! ⛰️",
+      "reveal": "It sits about 2,400 metres up in Peru's Andes mountains."
+    },
+    {
+      "n": 40,
+      "question": "Which Harry Potter sweets come in every flavour, even earwax?",
+      "answer": "Bertie Bott's Beans! 🫘",
+      "reveal": "Dumbledore says he once ate a vomit-flavoured one in his youth.",
+      "movie": true
+    },
+    {
+      "n": 41,
+      "question": "What is the chemical symbol for lead?",
+      "answer": "Pb! 🧪",
+      "reveal": "It comes from the Latin 'plumbum', which also gave us 'plumber'.",
+      "style": "pub"
+    },
+    {
+      "n": 42,
+      "question": "Which artist cut off part of his own ear in 1888?",
+      "answer": "Vincent van Gogh! 🎨",
+      "reveal": "He did it in Arles, then painted a self-portrait with the bandage.",
+      "style": "pub"
+    },
+    {
+      "n": 43,
+      "question": "In which city was the Titanic built?",
+      "answer": "Belfast! 🚢",
+      "reveal": "The Titanic Belfast museum stands beside the slipways where she was built.",
+      "style": "pub"
+    },
+    {
+      "n": 44,
+      "question": "What is a word that reads the same backwards called?",
+      "answer": "A palindrome! 🔁",
+      "reveal": "'Racecar', 'level' and 'kayak' are all palindromes.",
+      "style": "pub"
+    },
+    {
+      "n": 45,
+      "question": "Roughly how often does Halley's Comet return?",
+      "answer": "Every 76 years! ☄️",
+      "reveal": "It's next due back in 2061.",
+      "style": "pub"
+    },
+    {
+      "n": 46,
+      "question": "Which mountain range is the traditional border between Europe and Asia?",
+      "answer": "The Ural Mountains! ⛰️",
+      "reveal": "They stretch about 2,500 kilometres through Russia.",
+      "style": "pub"
+    },
+    {
+      "n": 47,
+      "question": "Who painted the Mona Lisa?",
+      "answer": "Leonardo da Vinci! 🎨",
+      "reveal": "Leonardo also sketched designs for flying machines."
+    },
+    {
+      "n": 48,
+      "question": "What was the name of the first artificial satellite?",
+      "answer": "Sputnik 1! 🛰️",
+      "reveal": "The Soviet Union launched it in 1957; it was about the size of a beach ball.",
+      "style": "pub"
+    },
+    {
+      "n": 49,
+      "question": "What is the capital of Argentina?",
+      "answer": "Buenos Aires! 🇦🇷",
+      "reveal": "Its name means 'good airs' or 'fair winds' in Spanish."
+    },
+    {
+      "n": 50,
+      "question": "Which sweet food can stay edible for thousands of years if sealed?",
+      "answer": "Honey! 🍯",
+      "reveal": "Pots of honey thousands of years old have been found in Egyptian tombs."
+    }
+  ],
+  "thumbnail_question": 15
+}
