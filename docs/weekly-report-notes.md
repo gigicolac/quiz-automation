@@ -18,6 +18,10 @@ The Monday run reads this file and covers each open item in the report emailed t
 - **'50 QUESTIONS' grid thumbnail test (from 7 Dec).** Thumbnail B is now the big '50 QUESTIONS' badge + 4-picture grid with the quiz's own hook (config/youtube.json `thumbnail_test`), from Quiz #22 on, and on #11, #12, #15 and #16 once their new B thumbnails are on the `thumbnails` release. Report the watch-time shares as each test finishes.
 - **Category re-rank 7 Dec.** Music moved above Fandom in `performance_rank` (similar first-week views, much longer viewing). This week: GK #22, Music #23 (Movie Songs), Pop Culture #24 (90s). Say how Music and Pop Culture do against Fandom.
 
+## Open (added 14 Dec 2026)
+- **This week's quizzes (14 Dec run):** GK #25 (food-and-drink picture run), TV #26 SpongeBob, Pop Culture #27 The 2010s. All three use title B 'You Don't REALLY Know {series} Until You Pass This Quiz' (next in `title_b_queue`). Report their CTR against the 2.7% long-video baseline once each has about 1,000 impressions, and say whether an animated fandom (#26) does better in Suggested than #21 The Simpsons (0.7%).
+- **Idle A/B tests (from the 14 Dec report):** #9, #17, #18 and #20 have no test running because their grid B thumbnails aren't on the `thumbnails` release yet. Not done by the 14 Dec weekly run; still to do.
+
 ## Done
 - Quiz #16 hook test (27 Nov–3 Dec): A 'Everyone should know this' 49% vs B 'Can you score 40+?' 51%, a draw; A kept. Reported 7 Dec; the next test is the '50 QUESTIONS' grid.
 - Quiz #9 title test, final (ended 16 Nov): B "50 questions every dummy should know" 56.2% vs A 43.8% watch-time share; YouTube reported "They all performed well" and kept A. Reported 23 Nov.
