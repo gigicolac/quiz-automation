@@ -489,16 +489,6 @@
    "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Z3k4MXJkaWp6bXpxYTIyNDE1MTlnaGxvamN6NndubGRjMGNiM21yMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mdOc0RSKg3ReqUWNxa/giphy.mp4",
    "clean_mp4": "https://media.giphy.com/media/mdOc0RSKg3ReqUWNxa/giphy.mp4",
    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1Z3k4MXJkaWp6bXpxYTIyNDE1MTlnaGxvamN6NndubGRjMGNiM21yMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mdOc0RSKg3ReqUWNxa/giphy_s.gif"
-  },
-  "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "PqXQV58Tva7DO",
-   "user": "",
-   "title": "Squidward Dancing GIF",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1eTI0dHRkZWx3ZGE5YXp6bzZsb290Mm9jeTgyb2tzcTFnZDVkdm1yZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PqXQV58Tva7DO/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/PqXQV58Tva7DO/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1eTI0dHRkZWx3ZGE5YXp6bzZsb290Mm9jeTgyb2tzcTFnZDVkdm1yZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PqXQV58Tva7DO/giphy_s.gif"
   }
  },
  {
@@ -930,25 +920,15 @@
  },
  {
   "n": 42,
-  "question_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "LRRxa4Wdp0c2kdfz1E",
-   "user": "frommemetoyou",
-   "title": "Sheldon J Plankton GIF",
-   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzFrd2Y1dDNudmlreWJlNGpmanplM3U1b3VnOWI3MTV2ZjdrMjNkZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LRRxa4Wdp0c2kdfz1E/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/LRRxa4Wdp0c2kdfz1E/giphy.mp4",
-   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZzFrd2Y1dDNudmlreWJlNGpmanplM3U1b3VnOWI3MTV2ZjdrMjNkZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LRRxa4Wdp0c2kdfz1E/giphy_s.gif"
-  },
   "answer_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "3ogwFWTXzGVf8LOgpi",
-   "user": "spongebob",
-   "title": "Episode 7 Plankton Retires GIF by SpongeBob SquarePants",
-   "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1aDRicXFlMTY0bjRxZ2R0dmg1YXhlY2t4dzg3dW4yMHNvdHM3ZmljZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ogwFWTXzGVf8LOgpi/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/3ogwFWTXzGVf8LOgpi/giphy.mp4",
-   "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1aDRicXFlMTY0bjRxZ2R0dmg1YXhlY2t4dzg3dW4yMHNvdHM3ZmljZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ogwFWTXzGVf8LOgpi/giphy_s.gif"
+   "id": "OuYAexVlOCSNW",
+   "user": "",
+   "title": "Spongebob Squarepants Chocolate GIF",
+   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1eTZ0MHk4cTltMXVqdjR3bWY1Zjh1NHA3bDZrZTg4bXltc2M0Nzh4YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OuYAexVlOCSNW/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/OuYAexVlOCSNW/giphy.mp4",
+   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1eTZ0MHk4cTltMXVqdjR3bWY1Zjh1NHA3bDZrZTg4bXltc2M0Nzh4YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OuYAexVlOCSNW/giphy_s.gif"
   }
  },
  {
@@ -979,22 +959,22 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "l4FBawRdwZMKBaOek",
-   "user": "spongebob",
-   "title": "Episode 7 GIF by SpongeBob SquarePants",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmhzOGdnN2F1cjhqZzE3bzhvY3k2NGV2OGhtdmx1b2YzNjZ3dDlkcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l4FBawRdwZMKBaOek/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/l4FBawRdwZMKBaOek/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MmhzOGdnN2F1cjhqZzE3bzhvY3k2NGV2OGhtdmx1b2YzNjZ3dDlkcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l4FBawRdwZMKBaOek/giphy_s.gif"
+   "id": "Azy70HGf5bw4SaX7zn",
+   "user": "qwailj",
+   "title": "Spongebob Nervous GIF",
+   "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cjljb3ZwbGtjOXFyZjQwcGl6d2FzeGdndTE1N2o1ZnlnbXEzOXJsdiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Azy70HGf5bw4SaX7zn/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/Azy70HGf5bw4SaX7zn/giphy.mp4",
+   "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cjljb3ZwbGtjOXFyZjQwcGl6d2FzeGdndTE1N2o1ZnlnbXEzOXJsdiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Azy70HGf5bw4SaX7zn/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "3oxOCpCDKUrcnxemuA",
-   "user": "spongebob ",
-   "title": "Season 3 Spongebob Nervous GIF by SpongeBob SquarePants",
-   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1bXEzcDF0b3ozaHZseHYzamJnYXIzd3p3dGlscHF2Y3IzYXo1endvNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oxOCpCDKUrcnxemuA/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/3oxOCpCDKUrcnxemuA/giphy.mp4",
-   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1bXEzcDF0b3ozaHZseHYzamJnYXIzd3p3dGlscHF2Y3IzYXo1endvNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oxOCpCDKUrcnxemuA/giphy_s.gif"
+   "id": "ti4PsREEH1hKuxMlpJ",
+   "user": "the_nseven",
+   "title": "Shocked Spongebob GIF",
+   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1eTI2c29oazR0MGhsbjF0ZXlodndlc2hia2g1a2d1MDc1N3QzcnlpZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ti4PsREEH1hKuxMlpJ/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/ti4PsREEH1hKuxMlpJ/giphy.mp4",
+   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1eTI2c29oazR0MGhsbjF0ZXlodndlc2hia2g1a2d1MDc1N3QzcnlpZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ti4PsREEH1hKuxMlpJ/giphy_s.gif"
   }
  },
  {
@@ -1025,22 +1005,22 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "iJmqUSDbDVWJchGZqY",
-   "user": "seaofthieves",
-   "title": "Ghost Ship GIF by Sea of Thieves",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NG1vZjExem1teHJlY3NiZTd1NWI1eGI3NW1lYXpqemY5cmk4emdhZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iJmqUSDbDVWJchGZqY/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/iJmqUSDbDVWJchGZqY/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1NG1vZjExem1teHJlY3NiZTd1NWI1eGI3NW1lYXpqemY5cmk4emdhZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iJmqUSDbDVWJchGZqY/giphy_s.gif"
+   "id": "vGt8U7tH75Ove",
+   "user": "",
+   "title": "Jellyfish Spongebob Dancing GIF",
+   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cTliaWFydjgwZjlyZmh4OHEyY3dkemZ1bW0xazczbXhyMnR1ejFobCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vGt8U7tH75Ove/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/vGt8U7tH75Ove/giphy.mp4",
+   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1cTliaWFydjgwZjlyZmh4OHEyY3dkemZ1bW0xazczbXhyMnR1ejFobCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vGt8U7tH75Ove/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "l4FB7YUKzPgf162Pu",
-   "user": "spongebob",
-   "title": "Season 5 GIF by SpongeBob SquarePants",
-   "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWx0enN3bzc0bGNjcGUza3Nka3A0MWV1eDBidGlxdGU3YWx1NWQ0YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l4FB7YUKzPgf162Pu/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/l4FB7YUKzPgf162Pu/giphy.mp4",
-   "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1OWx0enN3bzc0bGNjcGUza3Nka3A0MWV1eDBidGlxdGU3YWx1NWQ0YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l4FB7YUKzPgf162Pu/giphy_s.gif"
+   "id": "5UIjKL3xwYyzZYuRMn",
+   "user": "supersimple",
+   "title": "Dance Jellyfish GIF by Super Simple",
+   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGJvNmhzdnl0eWxibXhkYzZmMW8xYXo2OGplMnFiazg3cDljeHp4eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5UIjKL3xwYyzZYuRMn/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/5UIjKL3xwYyzZYuRMn/giphy.mp4",
+   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1MGJvNmhzdnl0eWxibXhkYzZmMW8xYXo2OGplMnFiazg3cDljeHp4eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5UIjKL3xwYyzZYuRMn/giphy_s.gif"
   }
  },
  {
