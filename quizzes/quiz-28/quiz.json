@@ -1,0 +1,351 @@
+{
+  "id": "quiz-28",
+  "number": 28,
+  "series": "Christmas Movies",
+  "category": "Movies",
+  "topic": "Christmas movies",
+  "difficulty": "medium",
+  "title": "How Well Do You REALLY Know Christmas Movies? 🎄 50 Christmas Movie Trivia Questions | Christmas Movies Quiz #28",
+  "title_b_variant": "Think You REALLY Know {series}? 🤔 Prove It in {count} Questions | Quiz #{number}",
+  "description_hook": "🎄 Home Alone, Elf, The Grinch and The Polar Express: 50 Christmas movie questions that only real fans will get right. Play with the family!",
+  "thumbnail_tagline": "Only REAL fans would know",
+  "thumbnail_question": 3,
+  "thumbnail_tiles": [
+    3,
+    2,
+    1,
+    11,
+    15,
+    22,
+    9,
+    30,
+    8,
+    21,
+    14,
+    35
+  ],
+  "tags": [
+    "christmas movie quiz",
+    "christmas quiz",
+    "christmas movie trivia",
+    "christmas trivia",
+    "christmas quiz with answers",
+    "christmas quiz for adults",
+    "christmas quiz game",
+    "home alone quiz",
+    "elf movie quiz",
+    "grinch quiz",
+    "christmas movies",
+    "holiday quiz"
+  ],
+  "tags_research": "14 Dec 2026: vidIQ not yet renewed (resets 14 Dec 15:50 Sydney); YouTube channel research in the browser: FunQuizQuestions 'Can You Pass This Ultimate Christmas Quiz?' (ytNRJLuPhkM, 100K in 8 days) and QuizBlitz 'Christmas Trivia Quiz' (lcVVs3ww4v8, 254K in 4 weeks), 'Guess The Christmas Movie Characters By Voice' (D8dNYZU_yEQ, 67K in 2 weeks). Tags from the 14 Dec report's Christmas autocomplete list plus the film names. Re-check with vidIQ before upload.",
+  "status": "questions_written",
+  "review": {
+    "questions": {
+      "decision": "auto-approved",
+      "note": "Giulia, 14 Dec 2026: 'A Christmas quiz sounds great!' Written and fact-checked by Claude 14 Dec 2026. Christmas Movies, distinct from Christmas #18 (general Christmas): no repeated questions (#18 asked Home Alone's destination, Elf's city, the Polar Express's destination, the Grinch's dog's name, Whoville, It's a Wonderful Life and the Muppets' Bob Cratchit). Q1-5 easy openers (Kevin, the Grinch, Buddy's syrup spaghetti as the did-you-know, Elf, The Santa Clause); from Q6 true-fan details (Giulia's 14 Dec rule): naming questions Q1, 2, 6, 15, 21, 24, 32, 38 (8). Hardest at the end (Henry Selick, Chris Van Allsburg, highest-grossing, Chicago, 1990). Pictures: live-action films use object and place GIFs (no actors' faces); animated films may use character GIFs. Fact sources: the films themselves; Box Office Mojo for The Grinch (2018, about $540m) and Home Alone (1990's top grosser); Netflix for Klaus (its first original animated feature, 2019); Gimbels closed 1987; Chris Van Allsburg wrote The Polar Express (1985) and Jumanji; Bing Crosby sang White Christmas first in Holiday Inn (1942); Henry Selick directed The Nightmare Before Christmas (1993)."
+    }
+  },
+  "questions": [
+    {
+      "n": 1,
+      "question": "In Home Alone, which boy gets left behind at Christmas?",
+      "answer": "Kevin! 🏠",
+      "reveal": "Macaulay Culkin was just ten when the film came out."
+    },
+    {
+      "n": 2,
+      "question": "Which green grump lives on a mountain above Whoville?",
+      "answer": "The Grinch! 💚",
+      "reveal": "Dr. Seuss first published his story in 1957."
+    },
+    {
+      "n": 3,
+      "question": "In Elf, what does Buddy pour over his spaghetti?",
+      "answer": "Maple syrup! 🍝",
+      "reveal": "Elves stick to the four main food groups: candy, candy canes, candy corn and syrup."
+    },
+    {
+      "n": 4,
+      "question": "Which 2003 film is about a human raised by Santa's elves?",
+      "answer": "Elf! 🧝",
+      "reveal": "It was directed by Jon Favreau, later of Iron Man."
+    },
+    {
+      "n": 5,
+      "question": "In The Santa Clause, what job does Scott Calvin end up with?",
+      "answer": "Santa Claus! 🎅",
+      "reveal": "Putting on the fallen Santa's suit made it official."
+    },
+    {
+      "n": 6,
+      "question": "In Home Alone, what do the two burglars call themselves?",
+      "answer": "The Wet Bandits! 💦",
+      "reveal": "They leave the taps running in every house they rob."
+    },
+    {
+      "n": 7,
+      "question": "In Home Alone 2, which city is Kevin lost in?",
+      "answer": "New York! 🗽",
+      "reveal": "He boarded the wrong plane at the airport."
+    },
+    {
+      "n": 8,
+      "question": "How many sizes does the Grinch's heart grow?",
+      "answer": "Three sizes! ❤️",
+      "reveal": "'And what happened then? Well, in Whoville they say…'"
+    },
+    {
+      "n": 9,
+      "question": "In A Christmas Story, what is the dad's 'major award' lamp shaped like?",
+      "answer": "A leg! 🦵",
+      "reveal": "The Old Man wins it in a newspaper puzzle contest."
+    },
+    {
+      "n": 10,
+      "question": "In Elf, what does Buddy say the fake store Santa sits on?",
+      "answer": "A throne of lies! 👑",
+      "reveal": "Buddy can tell he's a fake: he smells like beef and cheese."
+    },
+    {
+      "n": 11,
+      "question": "In The Polar Express, what does the boy choose as the first gift of Christmas?",
+      "answer": "A sleigh bell! 🔔",
+      "reveal": "Only people who truly believe can hear it ring."
+    },
+    {
+      "n": 12,
+      "question": "In Home Alone, which gangster film does Kevin play to scare the pizza boy?",
+      "answer": "Angels with Filthy Souls! 📼",
+      "reveal": "It's not a real old film: it was shot just for Home Alone."
+    },
+    {
+      "n": 13,
+      "question": "In Elf, which department store does Buddy go to work in?",
+      "answer": "Gimbels! 🏬",
+      "reveal": "Gimbels was a real New York store that closed in 1987."
+    },
+    {
+      "n": 14,
+      "question": "In the 2019 film Klaus, what job is Jesper given?",
+      "answer": "Postman! ✉️",
+      "reveal": "Klaus was Netflix's first original animated feature film."
+    },
+    {
+      "n": 15,
+      "question": "What is the name of Jack Skellington's ghost dog?",
+      "answer": "Zero! 👻",
+      "reveal": "His glowing nose lights the way, just like Rudolph's."
+    },
+    {
+      "n": 16,
+      "question": "In Home Alone, what does Kevin wish for the night before the trip?",
+      "answer": "His family to disappear! ✨",
+      "reveal": "Next morning, it seems to have come true."
+    },
+    {
+      "n": 17,
+      "question": "In The Muppet Christmas Carol, which Muppet plays Charles Dickens?",
+      "answer": "Gonzo! 🎩",
+      "reveal": "Rizzo the Rat tags along as his sidekick."
+    },
+    {
+      "n": 18,
+      "question": "In Home Alone 2, which famous New York hotel does Kevin stay in?",
+      "answer": "The Plaza! 🏨",
+      "reveal": "He checks in using his dad's credit card."
+    },
+    {
+      "n": 19,
+      "question": "In The Polar Express, who voices the conductor?",
+      "answer": "Tom Hanks! 🚂",
+      "reveal": "He played several roles in the film, Santa included."
+    },
+    {
+      "n": 20,
+      "question": "Who voices the Grinch in the 2018 animated film?",
+      "answer": "Benedict Cumberbatch! 🎙️",
+      "reveal": "He gave the Grinch an American accent."
+    },
+    {
+      "n": 21,
+      "question": "In Elf, what is the friendly narwhal called?",
+      "answer": "Mr Narwhal! 🐳",
+      "reveal": "'Bye Buddy, hope you find your dad!'"
+    },
+    {
+      "n": 22,
+      "question": "In Home Alone, what does Kevin heat up to burn Harry's hand?",
+      "answer": "The doorknob! 🔥",
+      "reveal": "Harry ends up with a letter M branded on his palm."
+    },
+    {
+      "n": 23,
+      "question": "In the 1964 Rudolph special, where do unwanted toys live?",
+      "answer": "The Island of Misfit Toys! 🏝️",
+      "reveal": "It's the longest-running Christmas TV special in the US."
+    },
+    {
+      "n": 24,
+      "question": "In How the Grinch Stole Christmas, which little Who catches the Grinch?",
+      "answer": "Cindy Lou Who! 👧",
+      "reveal": "In the book she is 'no more than two'."
+    },
+    {
+      "n": 25,
+      "question": "In Home Alone 2, who does Kevin befriend in Central Park?",
+      "answer": "The Pigeon Lady! 🐦",
+      "reveal": "She is the 'scary' stranger who turns out to be kind."
+    },
+    {
+      "n": 26,
+      "question": "What does Halloween Town call Santa in The Nightmare Before Christmas?",
+      "answer": "Sandy Claws! 🦞",
+      "reveal": "Jack's crew kidnap him so Jack can take over Christmas."
+    },
+    {
+      "n": 27,
+      "question": "In Elf, what makes Santa's sleigh fly?",
+      "answer": "Christmas spirit! ✨",
+      "reveal": "Santa's 'Clausometer' measures it."
+    },
+    {
+      "n": 28,
+      "question": "In Arthur Christmas, what is Santa's high-tech sleigh called?",
+      "answer": "The S-1! 🛸",
+      "reveal": "It's a mile-wide spaceship run by a million elves."
+    },
+    {
+      "n": 29,
+      "question": "In Jingle All the Way, which toy is every parent fighting over?",
+      "answer": "Turbo-Man! 🦸",
+      "reveal": "The dad promised his son one, then forgot to buy it."
+    },
+    {
+      "n": 30,
+      "question": "In The Polar Express, what drink do the waiters dance around serving?",
+      "answer": "Hot chocolate! ☕",
+      "reveal": "The song 'Hot Chocolate' is one of the film's big numbers."
+    },
+    {
+      "n": 31,
+      "question": "In Miracle on 34th Street, which store hires Kris Kringle as Santa?",
+      "answer": "Macy's! 🎈",
+      "reveal": "The film opens at the store's Thanksgiving Day Parade."
+    },
+    {
+      "n": 32,
+      "question": "In Home Alone, who is the neighbour Kevin is scared of?",
+      "answer": "Old Man Marley! ❄️",
+      "reveal": "Kids call him the South Bend Shovel Slayer."
+    },
+    {
+      "n": 33,
+      "question": "In A Christmas Carol, how many ghosts visit Scrooge after Marley?",
+      "answer": "Three! 👻",
+      "reveal": "Past, Present and Yet to Come."
+    },
+    {
+      "n": 34,
+      "question": "In Home Alone, what does Kevin order for his dinner?",
+      "answer": "A cheese pizza! 🍕",
+      "reveal": "'A lovely cheese pizza, just for me.'"
+    },
+    {
+      "n": 35,
+      "question": "What does the Grinch tie on Max's head to make him a reindeer?",
+      "answer": "A horn! 🦌",
+      "reveal": "Max pulls the whole sleigh on his own."
+    },
+    {
+      "n": 36,
+      "question": "Which actor played both the Grinch (2000) and Scrooge (2009)?",
+      "answer": "Jim Carrey! 🎭",
+      "reveal": "Both roles were buried under heavy make-up or animation."
+    },
+    {
+      "n": 37,
+      "question": "In The Santa Clause 2, what must Scott find to stay Santa?",
+      "answer": "A wife! 💍",
+      "reveal": "It's called the 'Mrs. Clause'."
+    },
+    {
+      "n": 38,
+      "question": "In Home Alone, what is Kevin's family surname?",
+      "answer": "McCallister! 🏠",
+      "reveal": "Fifteen of them flew to Paris without him."
+    },
+    {
+      "n": 39,
+      "question": "Who wrote the picture book The Polar Express?",
+      "answer": "Chris Van Allsburg! 📚",
+      "reveal": "He also wrote Jumanji."
+    },
+    {
+      "n": 40,
+      "question": "Which singer starred in the 1954 film White Christmas?",
+      "answer": "Bing Crosby! 🎤",
+      "reveal": "He first sang the song in the 1942 film Holiday Inn."
+    },
+    {
+      "n": 41,
+      "question": "In Home Alone, what makes Kevin scream into the mirror?",
+      "answer": "Aftershave! 😱",
+      "reveal": "The scream became the film's famous poster."
+    },
+    {
+      "n": 42,
+      "question": "Who directed The Nightmare Before Christmas? Hint: not Tim Burton!",
+      "answer": "Henry Selick! 🎬",
+      "reveal": "Burton dreamed it up and produced it; Selick directed."
+    },
+    {
+      "n": 43,
+      "question": "In Home Alone 2, what does Kevin give the Pigeon Lady?",
+      "answer": "A turtle dove ornament! 🕊️",
+      "reveal": "He keeps the matching one, as a sign of friendship."
+    },
+    {
+      "n": 44,
+      "question": "In A Christmas Story, what gets stuck to a frozen flagpole?",
+      "answer": "Flick's tongue! 👅",
+      "reveal": "He did it on a 'triple-dog dare'."
+    },
+    {
+      "n": 45,
+      "question": "Which is the highest-grossing Christmas film ever?",
+      "answer": "The Grinch (2018)! 💚",
+      "reveal": "It took more than half a billion dollars worldwide."
+    },
+    {
+      "n": 46,
+      "question": "In Klaus, which frozen island town is Jesper sent to?",
+      "answer": "Smeerensburg! ❄️",
+      "reveal": "Its two families have been feuding for generations."
+    },
+    {
+      "n": 47,
+      "question": "In Elf, where does Buddy's real dad work?",
+      "answer": "The Empire State Building! 🏙️",
+      "reveal": "He's a children's book publisher with no Christmas spirit."
+    },
+    {
+      "n": 48,
+      "question": "In which US city's suburbs is Home Alone set?",
+      "answer": "Chicago! 🌆",
+      "reveal": "The house is in Winnetka, north of Chicago."
+    },
+    {
+      "n": 49,
+      "question": "In Arthur Christmas, who is Arthur?",
+      "answer": "Santa's youngest son! 🎅",
+      "reveal": "His brother Steve runs the high-tech operation."
+    },
+    {
+      "n": 50,
+      "question": "In which year was the first Home Alone released?",
+      "answer": "1990! 📅",
+      "reveal": "It was the year's highest-grossing film worldwide."
+    }
+  ]
+}

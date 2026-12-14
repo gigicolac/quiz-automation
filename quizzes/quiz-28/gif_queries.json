@@ -1,0 +1,305 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "family christmas",
+      "answer_query": "house christmas lights",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "snowy mountain",
+      "answer_query": "grinch",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "spaghetti",
+      "answer_query": "maple syrup",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "santa workshop",
+      "answer_query": "christmas elf",
+      "match": []
+    },
+    {
+      "n": 5,
+      "question_query": "santa suit",
+      "answer_query": "santa claus",
+      "match": []
+    },
+    {
+      "n": 6,
+      "question_query": "burglar cartoon",
+      "answer_query": "water flood",
+      "match": []
+    },
+    {
+      "n": 7,
+      "question_query": "airport plane",
+      "answer_query": "new york city christmas",
+      "match": []
+    },
+    {
+      "n": 8,
+      "question_query": "heart",
+      "answer_query": "grinch heart",
+      "match": []
+    },
+    {
+      "n": 9,
+      "question_query": "lamp",
+      "answer_query": "leg lamp",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "shopping mall santa",
+      "answer_query": "throne",
+      "match": []
+    },
+    {
+      "n": 11,
+      "question_query": "polar express train",
+      "answer_query": "sleigh bell",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "pizza delivery",
+      "answer_query": "old movie black and white",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "department store",
+      "answer_query": "christmas decorations store",
+      "match": []
+    },
+    {
+      "n": 14,
+      "question_query": "snowy village",
+      "answer_query": "postman letters",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "nightmare before christmas",
+      "answer_query": "ghost dog",
+      "match": []
+    },
+    {
+      "n": 16,
+      "question_query": "wishing star",
+      "answer_query": "empty house",
+      "match": []
+    },
+    {
+      "n": 17,
+      "question_query": "muppets",
+      "answer_query": "gonzo muppet",
+      "match": []
+    },
+    {
+      "n": 18,
+      "question_query": "hotel lobby",
+      "answer_query": "the plaza hotel",
+      "match": []
+    },
+    {
+      "n": 19,
+      "question_query": "train conductor",
+      "answer_query": "polar express",
+      "match": []
+    },
+    {
+      "n": 20,
+      "question_query": "microphone recording",
+      "answer_query": "grinch 2018",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "arctic ocean",
+      "answer_query": "narwhal",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "door",
+      "answer_query": "doorknob",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "old toys",
+      "answer_query": "rudolph",
+      "match": []
+    },
+    {
+      "n": 24,
+      "question_query": "christmas tree",
+      "answer_query": "whoville",
+      "match": []
+    },
+    {
+      "n": 25,
+      "question_query": "central park winter",
+      "answer_query": "pigeons",
+      "match": []
+    },
+    {
+      "n": 26,
+      "question_query": "halloween town",
+      "answer_query": "santa claus",
+      "match": []
+    },
+    {
+      "n": 27,
+      "question_query": "santa sleigh",
+      "answer_query": "christmas magic sparkle",
+      "match": []
+    },
+    {
+      "n": 28,
+      "question_query": "spaceship",
+      "answer_query": "flying sleigh",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "toy store",
+      "answer_query": "action figure",
+      "match": []
+    },
+    {
+      "n": 30,
+      "question_query": "train dining",
+      "answer_query": "hot chocolate",
+      "match": []
+    },
+    {
+      "n": 31,
+      "question_query": "parade balloons",
+      "answer_query": "department store",
+      "match": []
+    },
+    {
+      "n": 32,
+      "question_query": "snow shovel",
+      "answer_query": "snowy street",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "christmas carol",
+      "answer_query": "ghosts",
+      "match": []
+    },
+    {
+      "n": 34,
+      "question_query": "phone call",
+      "answer_query": "cheese pizza",
+      "match": []
+    },
+    {
+      "n": 35,
+      "question_query": "dog",
+      "answer_query": "reindeer antlers",
+      "match": []
+    },
+    {
+      "n": 36,
+      "question_query": "theatre masks",
+      "answer_query": "scrooge",
+      "match": []
+    },
+    {
+      "n": 37,
+      "question_query": "wedding",
+      "answer_query": "wedding ring",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "family name",
+      "answer_query": "house",
+      "match": []
+    },
+    {
+      "n": 39,
+      "question_query": "picture book",
+      "answer_query": "books reading",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "snowfall",
+      "answer_query": "vintage microphone",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "mirror",
+      "answer_query": "aftershave",
+      "match": []
+    },
+    {
+      "n": 42,
+      "question_query": "film director",
+      "answer_query": "stop motion",
+      "match": []
+    },
+    {
+      "n": 43,
+      "question_query": "christmas ornament",
+      "answer_query": "turtle dove",
+      "match": []
+    },
+    {
+      "n": 44,
+      "question_query": "frozen pole",
+      "answer_query": "tongue out",
+      "match": []
+    },
+    {
+      "n": 45,
+      "question_query": "cinema popcorn",
+      "answer_query": "grinch",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "frozen island",
+      "answer_query": "snowy village",
+      "match": []
+    },
+    {
+      "n": 47,
+      "question_query": "office building",
+      "answer_query": "empire state building",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "snowy suburb",
+      "answer_query": "chicago",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "christmas family",
+      "answer_query": "santa",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "calendar",
+      "answer_query": "1990",
+      "match": []
+    }
+  ]
+}
