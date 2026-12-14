@@ -1,0 +1,462 @@
+{
+  "allow_branded": true,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "krusty krab",
+      "answer_query": "spongebob spatula",
+      "match": [
+        "spongebob",
+        "krusty"
+      ]
+    },
+    {
+      "n": 2,
+      "question_query": "pink starfish",
+      "answer_query": "patrick star",
+      "match": [
+        "patrick",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 3,
+      "question_query": "spongebob ocean",
+      "answer_query": "coral reef fish",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "spongebob hungry",
+      "answer_query": "krabby patty",
+      "match": [
+        "krabby",
+        "spongebob"
+      ],
+      "question_pick": "zNsrnGVpCJMOc"
+    },
+    {
+      "n": 5,
+      "question_query": "spongebob villain",
+      "answer_query": "plankton",
+      "match": [
+        "plankton",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 6,
+      "question_query": "underwater town",
+      "answer_query": "bikini bottom",
+      "match": [
+        "bikini bottom",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 7,
+      "question_query": "sandy cheeks",
+      "answer_query": "sandy squirrel",
+      "match": [
+        "sandy",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 8,
+      "question_query": "plankton computer",
+      "answer_query": "karen plankton",
+      "match": [
+        "plankton",
+        "karen",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 9,
+      "question_query": "spongebob net",
+      "answer_query": "spongebob jellyfish",
+      "match": [
+        "spongebob",
+        "jellyfish"
+      ]
+    },
+    {
+      "n": 10,
+      "question_query": "spongebob rainbow",
+      "answer_query": "spongebob imagination",
+      "match": [
+        "spongebob",
+        "imagination"
+      ]
+    },
+    {
+      "n": 11,
+      "question_query": "spongebob boating",
+      "answer_query": "mrs puff",
+      "match": [
+        "puff",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 12,
+      "question_query": "mr krabs",
+      "answer_query": "pearl whale spongebob",
+      "match": [
+        "pearl",
+        "krabs",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 13,
+      "question_query": "patrick star",
+      "answer_query": "patrick rock",
+      "match": [
+        "patrick",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 14,
+      "question_query": "squidward house",
+      "answer_query": "easter island head",
+      "match": [
+        "squidward",
+        "spongebob"
+      ],
+      "answer_pick": "SbdDzU2QYWA24"
+    },
+    {
+      "n": 15,
+      "question_query": "spongebob superhero",
+      "answer_query": "mermaid man",
+      "match": [
+        "mermaid man",
+        "barnacle",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 16,
+      "question_query": "spongebob snow",
+      "answer_query": "sandy cheeks christmas",
+      "match": [
+        "sandy",
+        "spongebob",
+        "christmas"
+      ]
+    },
+    {
+      "n": 17,
+      "question_query": "mr krabs",
+      "answer_query": "mr krabs money",
+      "match": [
+        "krabs",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 18,
+      "question_query": "spongebob snail",
+      "answer_query": "gary meow",
+      "match": [
+        "gary",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 19,
+      "question_query": "spongebob crown",
+      "answer_query": "spongebob movie",
+      "match": [
+        "spongebob",
+        "neptune"
+      ]
+    },
+    {
+      "n": 20,
+      "question_query": "spongebob sandy",
+      "answer_query": "spongebob karate",
+      "match": [
+        "spongebob",
+        "sandy"
+      ]
+    },
+    {
+      "n": 21,
+      "question_query": "spongebob tv",
+      "answer_query": "nickelodeon",
+      "match": [
+        "nickelodeon",
+        "spongebob"
+      ],
+      "question_pick": "u5BzptR1OTZ04"
+    },
+    {
+      "n": 22,
+      "question_query": "squidward",
+      "answer_query": "squidward clarinet",
+      "match": [
+        "squidward",
+        "clarinet"
+      ]
+    },
+    {
+      "n": 23,
+      "question_query": "spongebob panic",
+      "answer_query": "krabby patty formula",
+      "match": [
+        "spongebob",
+        "krabs",
+        "formula"
+      ]
+    },
+    {
+      "n": 24,
+      "question_query": "spongebob beach",
+      "answer_query": "spongebob ripped pants",
+      "match": [
+        "spongebob"
+      ]
+    },
+    {
+      "n": 25,
+      "question_query": "krusty krab",
+      "answer_query": "lobster trap",
+      "match": [
+        "krusty",
+        "spongebob"
+      ],
+      "answer_pick": "o1Dej3PynfRxS"
+    },
+    {
+      "n": 26,
+      "question_query": "spongebob dressed",
+      "answer_query": "spongebob tie",
+      "match": [
+        "spongebob"
+      ]
+    },
+    {
+      "n": 27,
+      "question_query": "spongebob lifeguard",
+      "answer_query": "larry the lobster",
+      "match": [
+        "larry",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 28,
+      "question_query": "gary snail",
+      "answer_query": "spongebob poseidon",
+      "match": [
+        "spongebob",
+        "poseidon",
+        "gary"
+      ]
+    },
+    {
+      "n": 29,
+      "question_query": "patrick phone",
+      "answer_query": "no this is patrick",
+      "match": [
+        "patrick",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 30,
+      "question_query": "squidward angry",
+      "answer_query": "squilliam",
+      "match": [
+        "squilliam",
+        "squidward",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 31,
+      "question_query": "spongebob band",
+      "answer_query": "mayonnaise instrument",
+      "match": [
+        "patrick",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 32,
+      "question_query": "spongebob christmas",
+      "answer_query": "spongebob stop motion",
+      "match": [
+        "spongebob",
+        "christmas"
+      ]
+    },
+    {
+      "n": 33,
+      "question_query": "goofy goober",
+      "answer_query": "spongebob ice cream",
+      "match": [
+        "spongebob",
+        "goober"
+      ]
+    },
+    {
+      "n": 34,
+      "question_query": "krusty krab pizza",
+      "answer_query": "spongebob soda",
+      "match": [
+        "spongebob",
+        "pizza"
+      ],
+      "question_pick": "26nfpmhBxBuiwhwCk"
+    },
+    {
+      "n": 35,
+      "question_query": "glass dome",
+      "answer_query": "sandy treedome",
+      "match": [
+        "sandy",
+        "spongebob"
+      ],
+      "question_pick": "2sdMbsyiSogDxMnfd5"
+    },
+    {
+      "n": 36,
+      "question_query": "spongebob name",
+      "answer_query": "spongebob squarepants",
+      "match": [
+        "spongebob"
+      ]
+    },
+    {
+      "n": 37,
+      "question_query": "magic pencil",
+      "answer_query": "doodlebob",
+      "match": [
+        "doodlebob",
+        "spongebob"
+      ],
+      "question_pick": "PnbMbq2k4HNisBBJ9g"
+    },
+    {
+      "n": 38,
+      "question_query": "spongebob band geeks",
+      "answer_query": "spongebob guitar",
+      "match": [
+        "spongebob",
+        "squidward"
+      ]
+    },
+    {
+      "n": 39,
+      "question_query": "plankton christmas",
+      "answer_query": "fruitcake",
+      "match": [
+        "plankton",
+        "spongebob",
+        "christmas"
+      ],
+      "answer_pick": "3oKHWDuuLVg2xHCnw4"
+    },
+    {
+      "n": 40,
+      "question_query": "spongebob scared",
+      "answer_query": "hash slinging slasher",
+      "match": [
+        "spongebob",
+        "slasher",
+        "squidward"
+      ]
+    },
+    {
+      "n": 41,
+      "question_query": "spongebob patrick road trip",
+      "answer_query": "atlantic city spongebob",
+      "match": [
+        "spongebob",
+        "patrick"
+      ]
+    },
+    {
+      "n": 42,
+      "question_query": "spongebob patrick door",
+      "answer_query": "chocolate",
+      "match": [
+        "spongebob",
+        "patrick",
+        "chocolate"
+      ]
+    },
+    {
+      "n": 43,
+      "question_query": "spongebob first day",
+      "answer_query": "anchovies",
+      "match": [
+        "spongebob",
+        "krusty"
+      ]
+    },
+    {
+      "n": 44,
+      "question_query": "spongebob scared",
+      "answer_query": "nosferatu spongebob",
+      "match": [
+        "spongebob"
+      ]
+    },
+    {
+      "n": 45,
+      "question_query": "squidward painting",
+      "answer_query": "bold and brash",
+      "match": [
+        "squidward",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 46,
+      "question_query": "spongebob jellyfish",
+      "answer_query": "jellyfish dance",
+      "match": [
+        "jellyfish"
+      ]
+    },
+    {
+      "n": 47,
+      "question_query": "comic book",
+      "answer_query": "tide pool",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "campfire",
+      "answer_query": "kamp koral",
+      "match": [
+        "spongebob",
+        "kamp koral"
+      ]
+    },
+    {
+      "n": 49,
+      "question_query": "squidward walking",
+      "answer_query": "squidward",
+      "match": [
+        "squidward",
+        "spongebob"
+      ]
+    },
+    {
+      "n": 50,
+      "question_query": "spongebob house",
+      "answer_query": "spongebob pineapple",
+      "match": [
+        "spongebob",
+        "pineapple"
+      ]
+    }
+  ]
+}
