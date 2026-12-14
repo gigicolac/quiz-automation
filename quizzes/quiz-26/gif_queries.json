@@ -197,9 +197,10 @@
     {
       "n": 22,
       "question_query": "squidward",
-      "answer_query": "clarinet",
+      "answer_query": "squidward clarinet",
       "match": [
-        "squidward"
+        "squidward",
+        "clarinet"
       ]
     },
     {
@@ -382,9 +383,11 @@
     },
     {
       "n": 42,
-      "question_query": "door knock",
+      "question_query": "spongebob patrick door",
       "answer_query": "chocolate",
       "match": [
+        "spongebob",
+        "patrick",
         "chocolate"
       ]
     },
