@@ -62,7 +62,8 @@ In scope: records with a video_id whose status is "scheduled", or that are alrea
    - **Never fall back to a title-only test.** If thumbnail B can't be uploaded, leave the video without a new test, say exactly why under "Needs attention", and try again next run.
 4. **Pin** (after release, once the record has comment_id): pin that comment (Studio > Comments, remove filters, ⋮ > Pin > Pin).
    - **Check a pin on the public watch page**, not in Studio: open `https://www.youtube.com/watch?v=<video_id>`, scroll to the comments and look for "Pinned by @JustOneMoreQuiz" on the score comment. Studio's comment list can show a stale state for a while after a reload (on 16 Nov it showed Quiz #12 unpinned while it was pinned).
-   - Report a pin as missing only if the watch page doesn't show it on two runs in a row.
+   - If the watch page's comments don't load (they don't while the browser pane is hidden in the Claude app; 14 Dec), check in Studio instead: Comments, a fresh page load, the score comment showing "Pinned". Don't ask Giulia to show the pane for this.
+   - Report a pin as missing only if neither check shows it on two runs in a row.
 
 ## 4. Each Short (shorts-upload.json): Giulia's standard settings
 
@@ -111,6 +112,7 @@ Giulia asked on 10 Nov 2026 for a weekly report, emailed to her and Shoma.
 
      Shorts get thumbnail impressions in search at well under 1% CTR (about 0.5% over the 28 days to 30 Nov), which pulls the channel figure down, so judge the 4% target on the long-video row and show the channel row for context (1 Dec 2026).
    - **Then a 2–3 line summary** of how the channel is tracking against the forecast targets. If any row is behind, say plainly what will change next week to close the gap (one or two specific actions, e.g. which test, which topic, which retention fix) and when we expect to see it in the numbers. Don't invent or round numbers in our favour.
+   - **Then "Why, and what we changed"** (Giulia, 14 Dec 2026): for each row that's behind, the cause in numbers (for CTR: impressions vs clicks per impression, by traffic source and video, against last week) and the changes already made this week with links (docs/weekly-automation.md section 6, "Diagnose, then act"), plus whether last week's changes worked. A recommendation with no change made needs a reason (e.g. it needs Giulia's OK).
    - Headline numbers per video and Short.
    - **Where the clicks are lost** (1 Dec 2026): for each long video, impressions and CTR by traffic source (Suggested, Browse, Search), and for the video with the most Suggested impressions, the top suggesting videos (Traffic source > Suggested videos). Note when our thumbnail sits next to bigger channels on the same topic.
    - Each A/B result (Quiz #10 = title-only test; Quiz #11 onwards = title and thumbnail), with what won and by how much.
