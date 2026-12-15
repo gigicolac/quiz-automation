@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-25",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-25-short-1.jpg",
+        "playlist": {
+          "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+          "title": "General Knowledge Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-08T00:00:00Z",
+      "problems": "0:00 What is Buzz Lightyear's famous catchphrase?\n0:19 In Lady and the Tramp, which dish do the dogs share?\n0:38 What is Paddington Bear's favourite sandwich filling?\n0:57 Which food do the Avengers eat in the first film's end scene?\n1:15 In Kung Fu Panda, what does Po's dad sell?\n1:33 Which chocolate maker hides five golden tickets in his bars?\n1:54 Which golden Star Wars droid is fluent in over six million forms of communication?",
+      "video_id": "i9-tjRi45QU",
+      "url": "https://youtube.com/shorts/i9-tjRi45QU",
+      "title": "7 questions, 5 seconds each. Can you keep up? ⏱️ General Knowledge Quiz #25",
+      "description": "Sneak peek 👀 7 questions, five seconds each, no warm-up. Can you keep up?\n\nThis is just a taste of this week's General Knowledge Quiz #25, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/PAo7tgUyKQY\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #generalknowledge #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-15T16:15:13Z",
+      "questions": [
+        6,
+        10,
+        13,
+        18,
+        23,
+        27,
+        32
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/PAo7tgUyKQY.",
+        "Playlist: check it is in 'General Knowledge Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-18T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Fri 18 Dec 2026 18:00 EST",
+        "Sydney": "Sat 19 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-25-short-2.jpg",
+        "playlist": {
+          "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+          "title": "General Knowledge Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-13T00:00:00Z",
+      "problems": "0:00 Which spiced biscuit is baked as little men and houses?\n0:19 Which planet is famous for its bright rings?\n0:37 In Lady and the Tramp, which dish do the dogs share?\n0:56 Paella is a famous rice dish from which country?\n1:15 What is the closest star to Earth?\n1:33 What is Paddington Bear's favourite sandwich filling?\n1:52 What colour is a plane's 'black box' flight recorder?",
+      "video_id": "ABOBWgL9aZE",
+      "url": "https://youtube.com/shorts/ABOBWgL9aZE",
+      "title": "Smart enough for a perfect 7/7? 👀 General Knowledge Quiz #25",
+      "description": "Sneak peek 👀 Smart enough for a perfect 7/7?\n\nThis is just a taste of this week's General Knowledge Quiz #25, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/PAo7tgUyKQY\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #generalknowledge #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-15T16:15:20Z",
+      "questions": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/PAo7tgUyKQY.",
+        "Playlist: check it is in 'General Knowledge Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-19T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Sat 19 Dec 2026 18:00 EST",
+        "Sydney": "Sun 20 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}
