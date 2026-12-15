@@ -1,0 +1,52 @@
+{
+  "quiz": "quiz-25",
+  "channel": {
+    "id": "UCbP3HMh1h7XAWUruf_M8n7g",
+    "title": "One More Quiz!"
+  },
+  "status": "scheduled",
+  "started_at": "2026-12-15T15:17:10.940003+00:00",
+  "title": "How Well Do You REALLY Know General Knowledge? 🍕 50 Questions Everyone Should Know | Quiz #25",
+  "intended_publish_at": "2026-12-17T20:00:00Z",
+  "publish_at_local": {
+    "US Eastern": "Thu 17 Dec 2026 15:00 EST",
+    "Sydney": "Fri 18 Dec 2026 07:00 AEDT"
+  },
+  "release_tag": "quiz-25-preview-66",
+  "playlist": "General Knowledge Quizzes",
+  "problems": "0:30 Which Italian dish has a crispy base, tomato and cheese?\n0:49 Which curved yellow fruit grows in big bunches?\n1:07 Botanically, is a tomato a fruit or a vegetable?\n1:27 Which big cat has an orange coat with black stripes?\n1:44 Which animal is called the 'ship of the desert'?\n2:01 What is Buzz Lightyear's famous catchphrase?\n2:20 Which famous wall stretches across northern China?\n2:38 Which spiced biscuit is baked as little men and houses?\n2:57 Which planet is famous for its bright rings?\n3:15 In Lady and the Tramp, which dish do the dogs share?\n3:34 Paella is a famous rice dish from which country?\n3:52 What is the closest star to Earth?\n4:11 What is Paddington Bear's favourite sandwich filling?\n4:29 What colour is a plane's 'black box' flight recorder?\n4:47 How many hearts does an octopus have?\n5:05 Which Swiss dish is melted cheese you dip bread into?\n5:24 Which Italian city has canals instead of streets?\n5:42 Which food do the Avengers eat in the first film's end scene?\n5:59 What is a group of crows called?\n6:17 Which small fruit-filled pies are a British Christmas favourite?\n6:35 In tennis, what word means a score of zero?\n6:52 Which letter is the only one missing from every US state's name?\n7:10 In Kung Fu Panda, what does Po's dad sell?\n7:27 Kimchi, spicy fermented cabbage, comes from which country?\n7:46 What is the process plants use to make food from sunlight?\n8:06 The lamington is named after a governor of which Australian state?\n8:24 Which chocolate maker hides five golden tickets in his bars?\n8:44 What did the Wright brothers famously fly in 1903?\n9:01 What is Scotland's national animal?\n9:19 Which meringue dessert is named after a Russian ballerina?\n9:37 In which Australian city was Vegemite first made?\n9:56 Which golden Star Wars droid is fluent in over six million forms of communication?\n10:15 What was Pluto reclassified as in 2006?\n10:32 Which vegetable became the first grown in space, in 1995?\n10:49 Which letter is 50 in Roman numerals?\n11:05 Which costly spice comes from crocus flowers?\n11:24 Who was the first person to travel into space?\n11:44 Which tall, fruity Christmas cake comes from Milan?\n12:03 Which ancient civilisation built Machu Picchu?\n12:23 Which Harry Potter sweets come in every flavour, even earwax?\n12:41 What is the chemical symbol for lead?\n13:00 Which artist cut off part of his own ear in 1888?\n13:17 In which city was the Titanic built?\n13:36 What is a word that reads the same backwards called?\n13:54 Roughly how often does Halley's Comet return?\n14:11 Which mountain range is the traditional border between Europe and Asia?\n14:30 Who painted the Mona Lisa?\n14:48 What was the name of the first artificial satellite?\n15:08 What is the capital of Argentina?\n15:27 Which sweet food can stay edible for thousands of years if sealed?",
+  "steps": {
+    "captions": "uploaded",
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+      "title": "General Knowledge Quizzes",
+      "created": false
+    }
+  },
+  "video_id": "PAo7tgUyKQY",
+  "url": "https://youtu.be/PAo7tgUyKQY",
+  "upload_completed_at": "2026-12-15T15:17:19Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: General Knowledge Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know General Knowledge? 🍕 50 Questions Everyone Should Know | Quiz #25 + thumbnail A | Think You REALLY Know General Knowledge? 🤔 Prove It in 50 Questions | Quiz #25 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2026-12-17T20:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-17T20:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-15T15:19:25Z"
+}
