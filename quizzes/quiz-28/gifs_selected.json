@@ -196,14 +196,12 @@
    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZnY2ZzZjeDlmcDdnOHB1dGFuenV1aTQ0cWs2dW56YXRsNnJzaHpqNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/k1caQpYQYniCt9PhQ7/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "3ohA2OFCZDghMOaR0s",
-   "user": "",
-   "title": "A Christmas Story GIF by filmeditor",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1a3Uzcmh6OWlka2xjdXZxcWUzbWk2amh1cGpta28wbTNnZGVpNWNnZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohA2OFCZDghMOaR0s/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/3ohA2OFCZDghMOaR0s/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1a3Uzcmh6OWlka2xjdXZxcWUzbWk2amh1cGpta28wbTNnZGVpNWNnZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohA2OFCZDghMOaR0s/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "3o6fJcW4hruxsGp0ic",
+   "user": "alimac",
+   "title": "Christmas Story GIF by alimacdoodle",
+   "url": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1dW02bG16aDdqanZjZjRreXc4d3FkeWx6ejQ4NDA3d3h5OTc1aG9rdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o6fJcW4hruxsGp0ic/giphy_s.gif"
   }
  },
  {
@@ -217,14 +215,12 @@
    "mp4": "https://cdn.pixabay.com/video/2019/12/08/30011-378309070_small.mp4"
   },
   "answer_gif": {
-   "source": "giphy",
+   "source": "pixabay",
    "type": "gif",
-   "id": "XLT30wTkIEpOGKiB1p",
-   "user": "michael_storenn",
-   "title": "Sura GIF",
-   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Znlza2J5b3hyc3VlZnZocDZvcWxlMDNjZWZmOGQ4NmRvZGdrcjlscSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XLT30wTkIEpOGKiB1p/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/XLT30wTkIEpOGKiB1p/giphy.mp4",
-   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Znlza2J5b3hyc3VlZnZocDZvcWxlMDNjZWZmOGQ4NmRvZGdrcjlscSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XLT30wTkIEpOGKiB1p/giphy_s.gif"
+   "id": 243214,
+   "user": "julientromeur",
+   "title": "Santa Claus, Santa, Christmas, holiday, cartoon, animation, computer-generated, superhero, cape, costume, beard, white beard, red suit, jolly, leap, flying, action, fantasy, character, isolated, black background, winter",
+   "mp4": "https://cdn.pixabay.com/video/2024/11/25/243214_small.mp4"
   }
  },
  {
@@ -414,12 +410,12 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "dBC3KOVfvhNaKeXAMb",
-   "user": "dannygo_official",
-   "title": "Choo Choo Train GIF",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZDY1NnJ0ZzR4YnFodXV3YXBsMGI4NG90ZzBuNzgzaXBndHpkcWk0ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dBC3KOVfvhNaKeXAMb/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/dBC3KOVfvhNaKeXAMb/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1ZDY1NnJ0ZzR4YnFodXV3YXBsMGI4NG90ZzBuNzgzaXBndHpkcWk0ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dBC3KOVfvhNaKeXAMb/giphy_s.gif"
+   "id": "wnrPKbugw35n7rvELG",
+   "user": "aap",
+   "title": "Steam Engine Animation GIF by aap",
+   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnh6NGJkdDh0emM4dTAzNjh5aHJkajZkdjEwdHY3c2x0cHA5MjZkcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wnrPKbugw35n7rvELG/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/wnrPKbugw35n7rvELG/giphy.mp4",
+   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1dnh6NGJkdDh0emM4dTAzNjh5aHJkajZkdjEwdHY3c2x0cHA5MjZkcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wnrPKbugw35n7rvELG/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
@@ -828,12 +824,12 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "dRoZTjTABozbEM7B9w",
-   "user": "vachoncanada",
-   "title": "Wedding Limo GIF by Vachon",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1YmRvZWpxYnU5bGlxczQxNDVpeGhwdndldnd2MTM1NDZzb2JjdGIxbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dRoZTjTABozbEM7B9w/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/dRoZTjTABozbEM7B9w/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1YmRvZWpxYnU5bGlxczQxNDVpeGhwdndldnd2MTM1NDZzb2JjdGIxbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dRoZTjTABozbEM7B9w/giphy_s.gif"
+   "id": "z7YSHTzYFRLGteSqQl",
+   "user": "trickartt",
+   "title": "Wedding Cake Hello GIF by Ricky Trickartt",
+   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1YmRvZWpxYnU5bGlxczQxNDVpeGhwdndldnd2MTM1NDZzb2JjdGIxbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/z7YSHTzYFRLGteSqQl/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/z7YSHTzYFRLGteSqQl/giphy.mp4",
+   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1YmRvZWpxYnU5bGlxczQxNDVpeGhwdndldnd2MTM1NDZzb2JjdGIxbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/z7YSHTzYFRLGteSqQl/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
@@ -941,24 +937,22 @@
  {
   "n": 42,
   "question_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "dxgEz5tWSRMk1tsyrt",
-   "user": "buyoutfootage",
-   "title": "Inspire Do It GIF by Buyout Footage",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3BjNDQwajI2cm1qamJka295N2pvdnNzanh5MGtyMzRneGhzaWV3YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dxgEz5tWSRMk1tsyrt/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/dxgEz5tWSRMk1tsyrt/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1N3BjNDQwajI2cm1qamJka295N2pvdnNzanh5MGtyMzRneGhzaWV3YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dxgEz5tWSRMk1tsyrt/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "z00JKZLBb8gYE",
+   "user": "",
+   "title": "Film Technology GIF",
+   "url": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1M2FjajZneXFobTNyNnI1YWc2ejRhbHh0bTZ3eTNiaDFzczQ0NHMyaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/z00JKZLBb8gYE/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "h1ZoMhaD1Yu9a",
-   "user": "",
-   "title": "Stop Motion Animation GIF",
-   "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NDd3NHh2ZDJ5aHh0aTE0ZnJqdWRyaGR0MjB0djAxZm9nMzl5cWQ0ZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h1ZoMhaD1Yu9a/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/h1ZoMhaD1Yu9a/giphy.mp4",
-   "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1NDd3NHh2ZDJ5aHh0aTE0ZnJqdWRyaGR0MjB0djAxZm9nMzl5cWQ0ZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h1ZoMhaD1Yu9a/giphy_s.gif"
+   "id": "xT1XH1597FYtmjaUbm",
+   "user": "nothingisfunny",
+   "title": "Stop Motion Skull GIF by nothingisfunny",
+   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NDd3NHh2ZDJ5aHh0aTE0ZnJqdWRyaGR0MjB0djAxZm9nMzl5cWQ0ZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xT1XH1597FYtmjaUbm/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/xT1XH1597FYtmjaUbm/giphy.mp4",
+   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1NDd3NHh2ZDJ5aHh0aTE0ZnJqdWRyaGR0MjB0djAxZm9nMzl5cWQ0ZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xT1XH1597FYtmjaUbm/giphy_s.gif"
   }
  },
  {
@@ -1033,14 +1027,12 @@
  {
   "n": 46,
   "question_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "ekaZBINkrw7RQ3eeNc",
-   "user": "tamiwinkle",
-   "title": "Island Life Jamaica GIF",
-   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1bHlhc2x1MjR2ZnQ2MW9xYjM1ODFka2FteDA2aGJ5aG5lcTR5NHM1OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ekaZBINkrw7RQ3eeNc/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/ekaZBINkrw7RQ3eeNc/giphy.mp4",
-   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1bHlhc2x1MjR2ZnQ2MW9xYjM1ODFka2FteDA2aGJ5aG5lcTR5NHM1OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ekaZBINkrw7RQ3eeNc/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "kLEBd88vGGq4M",
+   "user": "",
+   "title": "Iceberg Newfoundland GIF",
+   "url": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1bWQ4bzc5b3htdTVhcmlmNXY2bWw2N2YyajZ5d2RndmpwazJwb2FwMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kLEBd88vGGq4M/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
