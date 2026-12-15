@@ -1,0 +1,312 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "christmas house cartoon",
+      "answer_query": "christmas lights house animation",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "snowy mountain illustration",
+      "answer_query": "grinch",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "spaghetti cartoon",
+      "answer_query": "maple syrup pancakes animation",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "santa workshop animation",
+      "answer_query": "christmas elf cartoon",
+      "match": []
+    },
+    {
+      "n": 5,
+      "question_query": "santa suit",
+      "answer_query": "santa claus",
+      "match": []
+    },
+    {
+      "n": 6,
+      "question_query": "burglar cartoon",
+      "answer_query": "water tap running cartoon",
+      "match": []
+    },
+    {
+      "n": 7,
+      "question_query": "airplane cartoon",
+      "answer_query": "new york city christmas",
+      "match": []
+    },
+    {
+      "n": 8,
+      "question_query": "heart animation",
+      "answer_query": "grinch heart",
+      "match": []
+    },
+    {
+      "n": 9,
+      "question_query": "lamp illustration",
+      "answer_query": "christmas lamp leg",
+      "match": [],
+      "answer_pick": "3o6fJcW4hruxsGp0ic"
+    },
+    {
+      "n": 10,
+      "question_query": "santa throne cartoon",
+      "answer_query": "golden throne",
+      "match": [],
+      "answer_pick": "243214"
+    },
+    {
+      "n": 11,
+      "question_query": "steam train snow animation",
+      "answer_query": "sleigh bell",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "pizza box cartoon",
+      "answer_query": "old film reel",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "department store",
+      "answer_query": "christmas decorations store",
+      "match": []
+    },
+    {
+      "n": 14,
+      "question_query": "snowy village",
+      "answer_query": "postman letters",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "nightmare before christmas",
+      "answer_query": "ghost dog",
+      "match": []
+    },
+    {
+      "n": 16,
+      "question_query": "wishing star",
+      "answer_query": "empty room illustration",
+      "match": []
+    },
+    {
+      "n": 17,
+      "question_query": "muppets",
+      "answer_query": "gonzo muppet",
+      "match": []
+    },
+    {
+      "n": 18,
+      "question_query": "hotel illustration",
+      "answer_query": "new york plaza hotel christmas",
+      "match": []
+    },
+    {
+      "n": 19,
+      "question_query": "train conductor",
+      "answer_query": "polar express train",
+      "match": [],
+      "question_pick": "wnrPKbugw35n7rvELG"
+    },
+    {
+      "n": 20,
+      "question_query": "microphone animation",
+      "answer_query": "grinch 2018",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "arctic ocean",
+      "answer_query": "narwhal cartoon",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "door cartoon",
+      "answer_query": "doorknob",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "old toys",
+      "answer_query": "rudolph",
+      "match": []
+    },
+    {
+      "n": 24,
+      "question_query": "christmas tree",
+      "answer_query": "whoville",
+      "match": []
+    },
+    {
+      "n": 25,
+      "question_query": "central park winter",
+      "answer_query": "pigeons",
+      "match": []
+    },
+    {
+      "n": 26,
+      "question_query": "halloween town",
+      "answer_query": "santa claus",
+      "match": []
+    },
+    {
+      "n": 27,
+      "question_query": "santa sleigh",
+      "answer_query": "sparkle magic animation",
+      "match": []
+    },
+    {
+      "n": 28,
+      "question_query": "spaceship",
+      "answer_query": "flying sleigh",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "toy store cartoon",
+      "answer_query": "superhero toy",
+      "match": []
+    },
+    {
+      "n": 30,
+      "question_query": "train dining car",
+      "answer_query": "hot chocolate cartoon",
+      "match": []
+    },
+    {
+      "n": 31,
+      "question_query": "parade balloons",
+      "answer_query": "department store",
+      "match": []
+    },
+    {
+      "n": 32,
+      "question_query": "snow shovel",
+      "answer_query": "snowy street",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "christmas carol",
+      "answer_query": "ghosts",
+      "match": []
+    },
+    {
+      "n": 34,
+      "question_query": "phone call",
+      "answer_query": "cheese pizza animation",
+      "match": []
+    },
+    {
+      "n": 35,
+      "question_query": "dog",
+      "answer_query": "reindeer antlers",
+      "match": []
+    },
+    {
+      "n": 36,
+      "question_query": "theatre masks",
+      "answer_query": "scrooge cartoon",
+      "match": []
+    },
+    {
+      "n": 37,
+      "question_query": "wedding cake cartoon",
+      "answer_query": "wedding ring",
+      "match": [],
+      "question_pick": "z7YSHTzYFRLGteSqQl"
+    },
+    {
+      "n": 38,
+      "question_query": "family tree illustration",
+      "answer_query": "house",
+      "match": []
+    },
+    {
+      "n": 39,
+      "question_query": "picture book",
+      "answer_query": "books reading",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "snowfall",
+      "answer_query": "vintage microphone",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "mirror cartoon",
+      "answer_query": "aftershave bottle",
+      "match": []
+    },
+    {
+      "n": 42,
+      "question_query": "film director",
+      "answer_query": "stop motion",
+      "match": [],
+      "question_pick": "z00JKZLBb8gYE",
+      "answer_pick": "xT1XH1597FYtmjaUbm"
+    },
+    {
+      "n": 43,
+      "question_query": "christmas ornament",
+      "answer_query": "turtle dove",
+      "match": []
+    },
+    {
+      "n": 44,
+      "question_query": "frozen pole winter",
+      "answer_query": "tongue out cartoon",
+      "match": []
+    },
+    {
+      "n": 45,
+      "question_query": "cinema popcorn",
+      "answer_query": "grinch",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "frozen island",
+      "answer_query": "snowy village",
+      "match": [],
+      "question_pick": "kLEBd88vGGq4M"
+    },
+    {
+      "n": 47,
+      "question_query": "skyscraper illustration",
+      "answer_query": "empire state building",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "snowy suburb street night",
+      "answer_query": "chicago skyline",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "santa family cartoon",
+      "answer_query": "santa sleigh animation",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "calendar flip",
+      "answer_query": "1990 retro",
+      "match": []
+    }
+  ]
+}
