@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-26",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-26-short-1.jpg",
+        "playlist": {
+          "id": "PLYVgeBWPpOz0",
+          "title": "SpongeBob Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-14T00:00:00Z",
+      "problems": "0:00 Which superhero duo do SpongeBob and Patrick idolise?\n0:20 In 'Christmas Who?', who teaches SpongeBob about Christmas?\n0:41 What is Mr Krabs's first name?\n1:01 What sound does Gary the snail make?\n1:20 In the 2004 movie, where is King Neptune's stolen crown taken?\n1:41 Which martial art do SpongeBob and Sandy love?\n2:02 Which TV channel first aired SpongeBob in 1999?",
+      "video_id": "r4O_AVvtOQc",
+      "url": "https://youtube.com/shorts/r4O_AVvtOQc",
+      "title": "Smart enough for a perfect 7/7? 👀 SpongeBob Quiz #26",
+      "description": "Sneak peek 👀 Smart enough for a perfect 7/7?\n\nThis is just a taste of this week's SpongeBob Quiz #26, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/8HpNWC4N3FE\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #spongebob #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-17T02:45:23Z",
+      "questions": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/8HpNWC4N3FE.",
+        "Playlist: check it is in 'SpongeBob Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-20T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Sun 20 Dec 2026 18:00 EST",
+        "Sydney": "Mon 21 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-26-short-2.jpg",
+        "playlist": {
+          "id": "PLYVgeBWPpOz0",
+          "title": "SpongeBob Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-14T00:00:00Z",
+      "problems": "0:00 Which instrument does Squidward play?\n0:17 In Sponge Out of Water, what vanishes from the Krusty Krab?\n0:36 Which item of clothing does SpongeBob rip at the beach?\n0:55 What is the Krusty Krab building based on?\n1:14 What colour is SpongeBob's tie?\n1:31 Which muscly lobster is Bikini Bottom's lifeguard?\n1:50 In Sponge on the Run, who kidnaps Gary?",
+      "video_id": "d4Be4D4BGpg",
+      "url": "https://youtube.com/shorts/d4Be4D4BGpg",
+      "title": "Most people get these WRONG 😬 SpongeBob Quiz #26",
+      "description": "Sneak peek 👀 Most people get at least one of these wrong. Will you?\n\nThis is just a taste of this week's SpongeBob Quiz #26, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/8HpNWC4N3FE\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #spongebob #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-17T02:45:32Z",
+      "questions": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/8HpNWC4N3FE.",
+        "Playlist: check it is in 'SpongeBob Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-21T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Mon 21 Dec 2026 18:00 EST",
+        "Sydney": "Tue 22 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}
