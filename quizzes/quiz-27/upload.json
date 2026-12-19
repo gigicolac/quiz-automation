@@ -4,7 +4,7 @@
     "id": "UCbP3HMh1h7XAWUruf_M8n7g",
     "title": "One More Quiz!"
   },
-  "status": "transferred",
+  "status": "scheduled",
   "started_at": "2026-12-18T00:13:41.330981+00:00",
   "title": "How Well Do You REALLY Know The 2010s? 📱 50 2010s Trivia Questions | The 2010s Quiz #27",
   "intended_publish_at": "2026-12-20T18:00:00Z",
@@ -17,9 +17,36 @@
   "problems": "0:30 Which blocky game lets you build anything out of cubes?\n0:49 Which tap-to-fly bird game vanished from app stores in 2014?\n1:10 In Angry Birds, why are the birds so angry?\n1:30 Which app's logo is a white ghost on yellow?\n1:49 What is the name of Elsa's younger sister in Frozen?\n2:09 Which three-armed spinning toy was the big craze of 2017?\n2:28 Which strawberry-scented pink bear runs Sunnyside in Toy Story 3?\n2:48 Which frowning cat became an internet star in 2012?\n3:08 Which flying cat with a Pop-Tart body leaves a rainbow trail?\n3:30 Which villain adopts three girls in Despicable Me?\n3:48 Which tablet did Apple launch in 2010?\n4:07 Which Shiba Inu dog meme says 'such wow, much amaze'?\n4:27 Which self-balancing two-wheeled board was 2015's must-have gadget?\n4:45 In Bluey, what is the name of Bluey's little sister?\n5:03 What did people pour over their heads in 2014's viral charity challenge?\n5:23 Which photo app, famous for its filters, launched in 2010?\n5:41 In Zootopia, what animal is con artist Nick Wilde?\n6:00 Which video app limited clips to just six seconds?\n6:20 Which sweet match-three puzzle game took over phones from 2012?\n6:40 Which colourful rubber band bracelets were a playground craze in 2014?\n6:59 Which battle royale game drops 100 players from a flying bus?\n7:17 In 2015, was 'the dress' blue and black, or white and gold?\n7:37 In Moana, what is Maui's magical weapon?\n7:55 Which 2010 phone game has you swipe to slice flying fruit?\n8:15 Which 2012 hit begins 'I threw a wish in the well'?\n8:34 Which emoji was Oxford Dictionaries' Word of the Year 2015?\n8:53 Which app cat repeats everything you say in a squeaky voice?\n9:13 Who is the ordinary construction worker hero of The Lego Movie?\n9:31 Which spaceship game has crewmates hunting for an impostor?\n9:50 Which round orange-and-white droid debuted in Star Wars: The Force Awakens?\n10:10 Which 2017 Nintendo console works on the TV and as a handheld?\n10:29 In Cut the Rope, what is the little green candy-eating creature called?\n10:47 Lying stiff as a board in odd places was which 2011 craze?\n11:06 What is the name of the voice assistant Apple launched in 2011?\n11:25 Which 2011 phone game has you fleeing demon monkeys from a temple?\n11:44 In Minecraft, which green mob sneaks up and explodes?\n12:02 What is Amazon's voice assistant, launched in 2014, called?\n12:21 'Selfie' was Oxford Dictionaries' Word of the Year in which year?\n12:41 Which 2017 song's video was first to reach 5 billion YouTube views?\n13:00 In Inside Out, what is Riley's long-lost imaginary friend called?\n13:19 Which tech giant bought Minecraft's maker, Mojang, in 2014?\n13:37 Which 2010 Xbox add-on let you play without a controller?\n13:57 In 2017, Twitter doubled its 140-character limit to what?\n14:16 What did Apple call its wireless earbuds, launched in 2016?\n14:36 Which train-dodging graffiti game was first to a billion Google Play downloads?\n14:54 Which messaging app did Facebook buy for about $19 billion in 2014?\n15:14 In Splatoon, the Inklings can change between kids and what?\n15:31 Which 2012 phone game from Finland has Barbarians raiding villages?\n15:50 Which 2011 game put toy figures on a 'Portal of Power'?\n16:09 In Gravity Falls, which twins spend summer at the Mystery Shack?",
   "steps": {
     "captions": "uploaded",
-    "thumbnail": "thumbnail-a.jpg"
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PLeLedVSj2nOw",
+      "title": "The 2010s Quizzes",
+      "created": false
+    }
   },
   "video_id": "8kodU-3JFKU",
   "url": "https://youtu.be/8kodU-3JFKU",
-  "upload_completed_at": "2026-12-18T00:13:49Z"
+  "upload_completed_at": "2026-12-18T00:13:49Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: The 2010s Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know The 2010s? 📱 50 2010s Trivia Questions | The 2010s Quiz #27 + thumbnail A | Think You REALLY Know The 2010s? 🤔 Prove It in 50 Questions | Quiz #27 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2026-12-20T18:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-20T18:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-19T00:07:29Z"
 }
