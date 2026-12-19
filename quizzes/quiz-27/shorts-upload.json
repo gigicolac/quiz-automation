@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-27",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-27-short-1.jpg",
+        "playlist": {
+          "id": "PLeLedVSj2nOw",
+          "title": "The 2010s Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-13T00:00:00Z",
+      "problems": "0:00 What is the name of Elsa's younger sister in Frozen?\n0:19 Which strawberry-scented pink bear runs Sunnyside in Toy Story 3?\n0:41 Which villain adopts three girls in Despicable Me?\n0:59 In Zootopia, what animal is con artist Nick Wilde?\n1:19 In Moana, what is Maui's magical weapon?\n1:38 Who is the ordinary construction worker hero of The Lego Movie?\n1:57 Which round orange-and-white droid debuted in Star Wars: The Force Awakens?",
+      "video_id": "ScJUgins55U",
+      "url": "https://youtube.com/shorts/ScJUgins55U",
+      "title": "Most people get these WRONG 😬 The 2010s Quiz #27",
+      "description": "Sneak peek 👀 Most people get at least one of these wrong. Will you?\n\nThis is just a taste of this week's The 2010s Quiz #27, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/8kodU-3JFKU\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #the2010s #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-19T01:35:48Z",
+      "questions": [
+        5,
+        7,
+        10,
+        17,
+        23,
+        28,
+        30
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/8kodU-3JFKU.",
+        "Playlist: check it is in 'The 2010s Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-22T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Tue 22 Dec 2026 18:00 EST",
+        "Sydney": "Wed 23 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-27-short-2.jpg",
+        "playlist": {
+          "id": "PLeLedVSj2nOw",
+          "title": "The 2010s Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-14T00:00:00Z",
+      "problems": "0:00 Which blocky game lets you build anything out of cubes?\n0:20 Which tap-to-fly bird game vanished from app stores in 2014?\n0:41 In Angry Birds, why are the birds so angry?\n1:01 Which app's logo is a white ghost on yellow?\n1:20 What is the name of Elsa's younger sister in Frozen?\n1:40 Which three-armed spinning toy was the big craze of 2017?\n2:01 Which strawberry-scented pink bear runs Sunnyside in Toy Story 3?",
+      "video_id": "dp6ASYxyn9E",
+      "url": "https://youtube.com/shorts/dp6ASYxyn9E",
+      "title": "How much do you REALLY know? 🤔 The 2010s Quiz #27",
+      "description": "Sneak peek 👀 7 questions, five seconds each. How much do you REALLY know?\n\nThis is just a taste of this week's The 2010s Quiz #27, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/8kodU-3JFKU\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #the2010s #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-19T01:35:58Z",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/8kodU-3JFKU.",
+        "Playlist: check it is in 'The 2010s Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-23T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Wed 23 Dec 2026 18:00 EST",
+        "Sydney": "Thu 24 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}
