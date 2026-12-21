@@ -1,0 +1,305 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "glowing lights dark",
+      "answer_query": "number 11",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "bike at night",
+      "answer_query": "empty bike road night",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "dice rolling",
+      "answer_query": "dungeons and dragons dice",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "small town night",
+      "answer_query": "welcome sign town",
+      "match": []
+    },
+    {
+      "n": 5,
+      "question_query": "upside down world",
+      "answer_query": "flip upside down",
+      "match": []
+    },
+    {
+      "n": 6,
+      "question_query": "christmas lights flashing",
+      "answer_query": "christmas lights alphabet",
+      "match": []
+    },
+    {
+      "n": 7,
+      "question_query": "small creature pet",
+      "answer_query": "chocolate bar",
+      "match": []
+    },
+    {
+      "n": 8,
+      "question_query": "shopping mall 80s",
+      "answer_query": "secret lab",
+      "match": []
+    },
+    {
+      "n": 9,
+      "question_query": "ice cream shop",
+      "answer_query": "sailor hat",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "monster flower",
+      "answer_query": "creature monster",
+      "match": []
+    },
+    {
+      "n": 11,
+      "question_query": "laboratory",
+      "answer_query": "lab experiment",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "old radio",
+      "answer_query": "flying luck dragon",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "police car lights",
+      "answer_query": "police hat",
+      "match": []
+    },
+    {
+      "n": 14,
+      "question_query": "paddling pool",
+      "answer_query": "salt",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "spooky clock",
+      "answer_query": "creepy vines",
+      "match": []
+    },
+    {
+      "n": 16,
+      "question_query": "headphones cartoon",
+      "answer_query": "cassette walkman",
+      "match": []
+    },
+    {
+      "n": 17,
+      "question_query": "skateboard wheels",
+      "answer_query": "skateboard",
+      "match": []
+    },
+    {
+      "n": 18,
+      "question_query": "arcade machine",
+      "answer_query": "dig dug",
+      "match": []
+    },
+    {
+      "n": 19,
+      "question_query": "storm clouds",
+      "answer_query": "giant shadow monster",
+      "match": []
+    },
+    {
+      "n": 20,
+      "question_query": "walkie talkie",
+      "answer_query": "walkie talkie over",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "slushie drink",
+      "answer_query": "cherry slushie",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "fire flames",
+      "answer_query": "dragon fire",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "electric guitar",
+      "answer_query": "guitar solo",
+      "match": []
+    },
+    {
+      "n": 24,
+      "question_query": "baseball bat",
+      "answer_query": "baseball",
+      "match": []
+    },
+    {
+      "n": 25,
+      "question_query": "school lockers",
+      "answer_query": "zombie cartoon",
+      "match": []
+    },
+    {
+      "n": 26,
+      "question_query": "warning sign",
+      "answer_query": "electricity",
+      "match": []
+    },
+    {
+      "n": 27,
+      "question_query": "american flag",
+      "answer_query": "ice cream",
+      "match": []
+    },
+    {
+      "n": 28,
+      "question_query": "slingshot",
+      "answer_query": "target bullseye",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "halloween costume",
+      "answer_query": "ghostbusters logo",
+      "match": []
+    },
+    {
+      "n": 30,
+      "question_query": "old camera",
+      "answer_query": "camera flash",
+      "match": []
+    },
+    {
+      "n": 31,
+      "question_query": "wrist tattoo",
+      "answer_query": "number eleven",
+      "match": []
+    },
+    {
+      "n": 32,
+      "question_query": "maths equation",
+      "answer_query": "numbers",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "scary dogs",
+      "answer_query": "monster dog",
+      "match": []
+    },
+    {
+      "n": 34,
+      "question_query": "city skyline",
+      "answer_query": "chicago",
+      "match": []
+    },
+    {
+      "n": 35,
+      "question_query": "grandfather clock",
+      "answer_query": "clock chime",
+      "match": []
+    },
+    {
+      "n": 36,
+      "question_query": "radio tower",
+      "answer_query": "antenna",
+      "match": []
+    },
+    {
+      "n": 37,
+      "question_query": "newspaper",
+      "answer_query": "typewriter",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "sword",
+      "answer_query": "snowy prison",
+      "match": []
+    },
+    {
+      "n": 39,
+      "question_query": "snow storm",
+      "answer_query": "russia snow",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "palm trees",
+      "answer_query": "california",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "hairspray",
+      "answer_query": "hairspray can",
+      "match": []
+    },
+    {
+      "n": 42,
+      "question_query": "drawings on wall",
+      "answer_query": "map",
+      "match": []
+    },
+    {
+      "n": 43,
+      "question_query": "cinema",
+      "answer_query": "movie theater popcorn",
+      "match": []
+    },
+    {
+      "n": 44,
+      "question_query": "bicycle wheel spinning",
+      "answer_query": "bmx bike",
+      "match": []
+    },
+    {
+      "n": 45,
+      "question_query": "pizza delivery",
+      "answer_query": "surfer",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "number one",
+      "answer_query": "lab test",
+      "match": []
+    },
+    {
+      "n": 47,
+      "question_query": "waffles",
+      "answer_query": "eggo waffles",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "swimming pool night",
+      "answer_query": "pool",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "red neon letters",
+      "answer_query": "neon sign",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "film clapperboard",
+      "answer_query": "director chair",
+      "match": []
+    }
+  ]
+}
