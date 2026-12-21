@@ -1,0 +1,9 @@
+{
+  "status": "failure",
+  "release_tag": "",
+  "source_commit": "03ae4beeb00bd887d6f1294bf8d0703a8d4c6a2d",
+  "run_id": "50726327306",
+  "tts": "chatterbox",
+  "report": null,
+  "log_tail": "== __run_3\nText too long for the slide templates (shorten in quiz.json):\nQ8 answer is 36 characters (max 30)\nQ22 answer is 31 characters (max 30)\n"
+}
