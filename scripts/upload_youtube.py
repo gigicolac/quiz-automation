@@ -100,7 +100,12 @@ def playlist_title(quiz, cfg):
 def title_variants(quiz, cfg):
     count = len(quiz["questions"]) if isinstance(quiz["questions"], list) else quiz["questions"]
     out = []
-    for t in cfg.get("title_variants", ["{title}"]):
+    # quiz.json title_b_variant (the week's entry from title_b_queue) overrides the config default, so each
+    # quiz's Test & Compare uses the variation the weekly run picked (21 Dec 2026: until now every quiz
+    # used the config default "Think You REALLY Know ... Prove It", whatever title_b_variant said).
+    variants = ["{title}", quiz["title_b_variant"]] if quiz.get("title_b_variant") else \
+        cfg.get("title_variants", ["{title}"])
+    for t in variants:
         v = t.format(title=quiz["title"], count=count, series=quiz.get("series", ""), number=quiz.get("number", ""))
         if v not in out and len(v) <= 100:
             out.append(v)
@@ -438,9 +443,12 @@ def main():
     if "playlist" not in steps:
         pid, ptitle, created = find_or_create_playlist(token, playlist_title(quiz, cfg), quiz.get("series", ""))
         pl = {"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}
-        http("POST", f"{API}/playlistItems?part=snippet", token, json.dumps(pl).encode(),
-             {"Content-Type": "application/json"})
-        steps["playlist"] = {"id": pid, "title": ptitle, "created": created}
+        code, _, _ = http("POST", f"{API}/playlistItems?part=snippet", token, json.dumps(pl).encode(),
+                          {"Content-Type": "application/json"}, expect=(200, 201, 409))
+        # 409 "Requested entity already exists": YouTube says the video is already in the playlist (Quiz #28,
+        # 21 Dec 2026). Record it and carry on, so a resumed run doesn't stop at this step every time.
+        steps["playlist"] = {"id": pid, "title": ptitle, "created": created,
+                             **({"already_in_playlist": True} if code == 409 else {})}
         record["studio_tasks"] = studio_tasks(quiz, cfg, ptitle)
         save()
 

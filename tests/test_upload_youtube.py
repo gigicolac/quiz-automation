@@ -76,6 +76,28 @@ class PlaylistTests(unittest.TestCase):
         self.assertIn("Think You REALLY Know General Knowledge? 🤔 Prove It in 50 Questions | Quiz #9 + thumbnail B", tasks[1])
         self.assertTrue(any("Type = Activity" in t for t in tasks))
 
+    def test_quiz_title_b_variant_is_used(self):
+        q = {**self.quiz, "title_b_variant": "Can You Pass This {series} Quiz? 🧠 {count} Questions | Quiz #{number}"}
+        self.assertEqual(up.title_variants(q, CFG), [q["title"], "Can You Pass This General Knowledge Quiz? 🧠 50 Questions | Quiz #9"])
+
+
+class QuizFolderTests(unittest.TestCase):
+    """Every quiz's title and title B fit YouTube's 100-character limit (Quiz #28's 111-character title
+    stopped the daily upload on 20 and 21 Dec 2026)."""
+
+    def test_titles_fit_youtube_limit(self):
+        for f in sorted((ROOT / "quizzes").glob("quiz-*/quiz.json")):
+            quiz = json.loads(f.read_text(encoding="utf-8"))
+            if "title" not in quiz or not isinstance(quiz.get("questions"), list):
+                continue
+            with self.subTest(quiz=f.parent.name):
+                self.assertLessEqual(len(quiz["title"]), 100)
+                if quiz.get("title_b_variant"):
+                    count = len(quiz["questions"])
+                    b = quiz["title_b_variant"].format(title=quiz["title"], count=count,
+                                                       series=quiz.get("series", ""), number=quiz.get("number", ""))
+                    self.assertLessEqual(len(b), 100)
+
 
 if __name__ == "__main__":
     unittest.main()
