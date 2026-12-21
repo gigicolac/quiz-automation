@@ -4,13 +4,13 @@
     {
       "n": 1,
       "question_query": "glowing lights dark",
-      "answer_query": "number 11",
+      "answer_query": "number 11 neon",
       "match": []
     },
     {
       "n": 2,
       "question_query": "bike at night",
-      "answer_query": "empty bike road night",
+      "answer_query": "bike in fog night",
       "match": []
     },
     {
@@ -22,42 +22,42 @@
     {
       "n": 4,
       "question_query": "small town night",
-      "answer_query": "welcome sign town",
+      "answer_query": "small town sign",
       "match": []
     },
     {
       "n": 5,
       "question_query": "upside down world",
-      "answer_query": "flip upside down",
+      "answer_query": "upside down city",
       "match": []
     },
     {
       "n": 6,
       "question_query": "christmas lights flashing",
-      "answer_query": "christmas lights alphabet",
+      "answer_query": "alphabet wall lights",
       "match": []
     },
     {
       "n": 7,
       "question_query": "small creature pet",
-      "answer_query": "chocolate bar",
+      "answer_query": "nougat chocolate bar",
       "match": []
     },
     {
       "n": 8,
       "question_query": "shopping mall 80s",
-      "answer_query": "secret lab",
+      "answer_query": "secret laboratory",
       "match": []
     },
     {
       "n": 9,
       "question_query": "ice cream shop",
-      "answer_query": "sailor hat",
+      "answer_query": "sailor hat cartoon",
       "match": []
     },
     {
       "n": 10,
-      "question_query": "monster flower",
+      "question_query": "monster flower cartoon",
       "answer_query": "creature monster",
       "match": []
     },
@@ -76,13 +76,13 @@
     {
       "n": 13,
       "question_query": "police car lights",
-      "answer_query": "police hat",
+      "answer_query": "police badge",
       "match": []
     },
     {
       "n": 14,
       "question_query": "paddling pool",
-      "answer_query": "salt",
+      "answer_query": "salt shaker",
       "match": []
     },
     {
@@ -100,19 +100,19 @@
     {
       "n": 17,
       "question_query": "skateboard wheels",
-      "answer_query": "skateboard",
+      "answer_query": "skateboard wheels",
       "match": []
     },
     {
       "n": 18,
-      "question_query": "arcade machine",
+      "question_query": "arcade machine 80s",
       "answer_query": "dig dug",
       "match": []
     },
     {
       "n": 19,
       "question_query": "storm clouds",
-      "answer_query": "giant shadow monster",
+      "answer_query": "storm cloud monster",
       "match": []
     },
     {
@@ -130,31 +130,31 @@
     {
       "n": 22,
       "question_query": "fire flames",
-      "answer_query": "dragon fire",
+      "answer_query": "hell fire flames",
       "match": []
     },
     {
       "n": 23,
       "question_query": "electric guitar",
-      "answer_query": "guitar solo",
+      "answer_query": "guitar amp",
       "match": []
     },
     {
       "n": 24,
       "question_query": "baseball bat",
-      "answer_query": "baseball",
+      "answer_query": "baseball bat cartoon",
       "match": []
     },
     {
       "n": 25,
-      "question_query": "school lockers",
+      "question_query": "school lockers hallway",
       "answer_query": "zombie cartoon",
       "match": []
     },
     {
       "n": 26,
       "question_query": "warning sign",
-      "answer_query": "electricity",
+      "answer_query": "lightning bolt cartoon",
       "match": []
     },
     {
@@ -165,44 +165,44 @@
     },
     {
       "n": 28,
-      "question_query": "slingshot",
-      "answer_query": "target bullseye",
+      "question_query": "slingshot cartoon",
+      "answer_query": "bullseye target",
       "match": []
     },
     {
       "n": 29,
       "question_query": "halloween costume",
-      "answer_query": "ghostbusters logo",
+      "answer_query": "ghost costume halloween cartoon",
       "match": []
     },
     {
       "n": 30,
       "question_query": "old camera",
-      "answer_query": "camera flash",
+      "answer_query": "polaroid camera",
       "match": []
     },
     {
       "n": 31,
       "question_query": "wrist tattoo",
-      "answer_query": "number eleven",
+      "answer_query": "number 11 tattoo",
       "match": []
     },
     {
       "n": 32,
-      "question_query": "maths equation",
-      "answer_query": "numbers",
+      "question_query": "math formula",
+      "answer_query": "number code",
       "match": []
     },
     {
       "n": 33,
       "question_query": "scary dogs",
-      "answer_query": "monster dog",
+      "answer_query": "monster dog cartoon",
       "match": []
     },
     {
       "n": 34,
       "question_query": "city skyline",
-      "answer_query": "chicago",
+      "answer_query": "chicago skyline",
       "match": []
     },
     {
@@ -220,61 +220,61 @@
     {
       "n": 37,
       "question_query": "newspaper",
-      "answer_query": "typewriter",
+      "answer_query": "typewriter typing",
       "match": []
     },
     {
       "n": 38,
-      "question_query": "sword",
+      "question_query": "sword cartoon",
       "answer_query": "snowy prison",
       "match": []
     },
     {
       "n": 39,
       "question_query": "snow storm",
-      "answer_query": "russia snow",
+      "answer_query": "snowy forest",
       "match": []
     },
     {
       "n": 40,
       "question_query": "palm trees",
-      "answer_query": "california",
+      "answer_query": "palm trees california",
       "match": []
     },
     {
       "n": 41,
-      "question_query": "hairspray",
-      "answer_query": "hairspray can",
+      "question_query": "hairspray can",
+      "answer_query": "hair spray bottle",
       "match": []
     },
     {
       "n": 42,
-      "question_query": "drawings on wall",
-      "answer_query": "map",
+      "question_query": "map drawing",
+      "answer_query": "tunnel map",
       "match": []
     },
     {
       "n": 43,
-      "question_query": "cinema",
-      "answer_query": "movie theater popcorn",
+      "question_query": "cinema popcorn",
+      "answer_query": "movie theater screen",
       "match": []
     },
     {
       "n": 44,
       "question_query": "bicycle wheel spinning",
-      "answer_query": "bmx bike",
+      "answer_query": "bmx bike wheel",
       "match": []
     },
     {
       "n": 45,
       "question_query": "pizza delivery",
-      "answer_query": "surfer",
+      "answer_query": "pizza delivery van",
       "match": []
     },
     {
       "n": 46,
       "question_query": "number one",
-      "answer_query": "lab test",
+      "answer_query": "number 1 neon",
       "match": []
     },
     {
@@ -286,18 +286,18 @@
     {
       "n": 48,
       "question_query": "swimming pool night",
-      "answer_query": "pool",
+      "answer_query": "swimming pool",
       "match": []
     },
     {
       "n": 49,
       "question_query": "red neon letters",
-      "answer_query": "neon sign",
+      "answer_query": "red neon letters",
       "match": []
     },
     {
       "n": 50,
-      "question_query": "film clapperboard",
+      "question_query": "film camera clapperboard",
       "answer_query": "director chair",
       "match": []
     }
