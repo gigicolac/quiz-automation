@@ -53,7 +53,7 @@ The **Upload to YouTube** workflow (`.github/workflows/upload.yml`, `scripts/upl
 The upload's run summary and `upload.json` list these under `studio_tasks`. They're done in YouTube Studio by Giulia or as a Claude browser task on her computer:
 
 - **End screen:** import the existing end screen from the previous quiz (two elements). Left = **Video: Most recent upload**. Right = **Playlist: the series playlist**, for example General Knowledge Quizzes.
-- **A/B test (Test & Compare), "Title and thumbnail":** the current title with thumbnail A against a research-based title (`title_variants`) with thumbnail B.
+- **A/B test (Test & Compare), "Title and thumbnail":** the current title with thumbnail A against title B with thumbnail B. Title B is the quiz's own `quiz.json` `title_b_variant` (the week's entry from `config/youtube.json` `title_b_queue`); `title_variants` is only the fallback for quizzes without one (from 21 Dec 2026).
 - **Category Education:** Type **Activity**, and **Problems** = the `problems` list in `upload.json` (one line per question: timecode, question).
 - **Pin** the score comment, after release, once **Post score comment** has posted it.
 - **Caption certification:** "This content has never aired on television in the U.S."
