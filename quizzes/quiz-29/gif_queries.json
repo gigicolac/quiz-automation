@@ -40,13 +40,13 @@
     {
       "n": 7,
       "question_query": "basketball net",
-      "answer_query": "basketball hoop cartoon",
+      "answer_query": "basketball cartoon",
       "match": []
     },
     {
       "n": 8,
       "question_query": "prehistoric flying reptile",
-      "answer_query": "pterodactyl",
+      "answer_query": "pterodactyl cartoon",
       "match": []
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "n": 13,
-      "question_query": "owls",
+      "question_query": "owl cartoon",
       "answer_query": "owls together",
       "match": []
     },
@@ -94,7 +94,7 @@
     {
       "n": 16,
       "question_query": "weather forecast",
-      "answer_query": "barometer",
+      "answer_query": "weather vane",
       "match": []
     },
     {
@@ -106,13 +106,13 @@
     {
       "n": 18,
       "question_query": "money coins",
-      "answer_query": "british pound",
+      "answer_query": "pound coins",
       "match": []
     },
     {
       "n": 19,
       "question_query": "australia map",
-      "answer_query": "perth city",
+      "answer_query": "perth skyline",
       "match": []
     },
     {
@@ -130,7 +130,7 @@
     {
       "n": 22,
       "question_query": "computer screen",
-      "answer_query": "gif animation",
+      "answer_query": "pixel art animation",
       "match": []
     },
     {
@@ -148,7 +148,7 @@
     {
       "n": 25,
       "question_query": "flying house",
-      "answer_query": "balloons house up",
+      "answer_query": "house floating balloons",
       "match": []
     },
     {
@@ -160,7 +160,7 @@
     {
       "n": 27,
       "question_query": "running dinosaur",
-      "answer_query": "velociraptor",
+      "answer_query": "velociraptor cartoon",
       "match": []
     },
     {
@@ -184,7 +184,7 @@
     {
       "n": 31,
       "question_query": "moon",
-      "answer_query": "moon landing flag",
+      "answer_query": "moon landing animation",
       "match": []
     },
     {
@@ -202,7 +202,7 @@
     {
       "n": 34,
       "question_query": "big bird running",
-      "answer_query": "emu",
+      "answer_query": "emu bird",
       "match": []
     },
     {
@@ -213,7 +213,7 @@
     },
     {
       "n": 36,
-      "question_query": "old museum",
+      "question_query": "dinosaur fossil museum",
       "answer_query": "dinosaur fossil bones",
       "match": []
     },
@@ -243,50 +243,50 @@
     },
     {
       "n": 41,
-      "question_query": "desert market",
+      "question_query": "morocco desert",
       "answer_query": "morocco flag",
       "match": []
     },
     {
       "n": 42,
-      "question_query": "writing letters",
+      "question_query": "alphabet letters cartoon",
       "answer_query": "letter i",
       "match": []
     },
     {
       "n": 43,
       "question_query": "hourglass time",
-      "answer_query": "volcano prehistoric",
+      "answer_query": "cretaceous dinosaurs",
       "match": []
     },
     {
       "n": 44,
       "question_query": "calendar pages",
-      "answer_query": "february",
+      "answer_query": "february calendar",
       "match": []
     },
     {
       "n": 45,
-      "question_query": "theatre stage",
-      "answer_query": "quill writing",
+      "question_query": "quill and ink",
+      "answer_query": "romeo and juliet balcony",
       "match": []
     },
     {
       "n": 46,
       "question_query": "human body anatomy",
-      "answer_query": "liver organ",
+      "answer_query": "liver anatomy",
       "match": []
     },
     {
       "n": 47,
-      "question_query": "three bears cartoon",
-      "answer_query": "porridge bowl",
+      "question_query": "goldilocks cartoon",
+      "answer_query": "porridge",
       "match": []
     },
     {
       "n": 48,
       "question_query": "chicken",
-      "answer_query": "birds flying",
+      "answer_query": "chicken cartoon",
       "match": []
     },
     {
