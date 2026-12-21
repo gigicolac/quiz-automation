@@ -847,14 +847,12 @@
    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1bnFkc3Buc3R2MXE0c2FxdWxpYzJsYnN0Z2NqcXh2bjNtZTNpdnczMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xTiN0GwG6QAh1yjzEs/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "ncINmgl7sPiOk",
+   "source": "giphy_still",
+   "type": "image",
+   "id": "2WkkI9HPOpFK0",
    "user": "",
-   "title": "Video Games Wii GIF",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bnFkc3Buc3R2MXE0c2FxdWxpYzJsYnN0Z2NqcXh2bjNtZTNpdnczMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ncINmgl7sPiOk/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/ncINmgl7sPiOk/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bnFkc3Buc3R2MXE0c2FxdWxpYzJsYnN0Z2NqcXh2bjNtZTNpdnczMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ncINmgl7sPiOk/giphy_s.gif"
+   "title": "Super Smash Bros GIF",
+   "url": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bnFkc3Buc3R2MXE0c2FxdWxpYzJsYnN0Z2NqcXh2bjNtZTNpdnczMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2WkkI9HPOpFK0/giphy_s.gif"
   }
  },
  {
