@@ -527,12 +527,14 @@
  {
   "n": 24,
   "question_gif": {
-   "source": "giphy_still",
-   "type": "image",
-   "id": "TVbruxRkHvYXKIjuWU",
-   "user": "lukasdownes",
-   "title": "Ball Rugby GIF",
-   "url": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzB2emduNGR0bHVhb3U5b256d3F0eXh4MHNzemtrNDVnNmMycGh0ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TVbruxRkHvYXKIjuWU/giphy_s.gif"
+   "source": "giphy",
+   "type": "gif",
+   "id": "KVtNsVzibdlkTywTxw",
+   "user": "teamcolorcodes",
+   "title": "American Football GIF by TeamColorCodes",
+   "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1a3M0NHhjZjFzNDVkeXFnNW9zY294dmFvZ2p4YWViY3V4ZDVvODVocCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KVtNsVzibdlkTywTxw/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/KVtNsVzibdlkTywTxw/giphy.mp4",
+   "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1a3M0NHhjZjFzNDVkeXFnNW9zY294dmFvZ2p4YWViY3V4ZDVvODVocCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KVtNsVzibdlkTywTxw/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
