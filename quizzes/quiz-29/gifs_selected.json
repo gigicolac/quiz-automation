@@ -148,12 +148,14 @@
    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MzVyY2Iyazd2cnVhZG03bjV1c3RkZHRlM2Z0bm1nMzNiamE0MHdsaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hS36nlCKcm2vGDzdjY/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy_still",
-   "type": "image",
-   "id": "ABW9HmogUSBgcm0TlO",
-   "user": "2tallanimation",
-   "title": "Dance Animation GIF",
-   "url": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1b2I4MjY1M2t4cDVza3N3Yzdqd2lqZW50N3YzNmVndGNvN2wzcmVweiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ABW9HmogUSBgcm0TlO/giphy_s.gif"
+   "source": "giphy",
+   "type": "gif",
+   "id": "1fiFTMCgD5ctWXbCBh",
+   "user": "mini_italia",
+   "title": "Nba Ball GIF by MINI Italia",
+   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym80OHZ0ZGd5MDVvanZzcDFjdDAxdXY1NzJocjNmbDZmcjVxZmo4ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1fiFTMCgD5ctWXbCBh/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/1fiFTMCgD5ctWXbCBh/giphy.mp4",
+   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ym80OHZ0ZGd5MDVvanZzcDFjdDAxdXY1NzJocjNmbDZmcjVxZmo4ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1fiFTMCgD5ctWXbCBh/giphy_s.gif"
   }
  },
  {
