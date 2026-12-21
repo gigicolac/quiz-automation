@@ -50,7 +50,8 @@
       "question_query": "prehistoric flying reptile",
       "answer_query": "pterodactyl cartoon",
       "match": [],
-      "answer_pick": "ZpkjhWH5i2vkrKlJLv"
+      "answer_pick": "ZpkjhWH5i2vkrKlJLv",
+      "question_pick": "UCYvouVvHOblEA2Nuf"
     },
     {
       "n": 9,
@@ -98,7 +99,8 @@
       "n": 16,
       "question_query": "weather forecast",
       "answer_query": "weather vane",
-      "match": []
+      "match": [],
+      "question_pick": "l41m4HeeOHskCBcYg"
     },
     {
       "n": 17,
@@ -253,7 +255,8 @@
       "n": 41,
       "question_query": "morocco desert",
       "answer_query": "morocco flag",
-      "match": []
+      "match": [],
+      "question_pick": "GlVhSfjCz27fYQsII0"
     },
     {
       "n": 42,
