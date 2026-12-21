@@ -67,14 +67,16 @@
       "n": 11,
       "question_query": "retro video game console",
       "answer_query": "nes console",
-      "match": []
+      "match": [],
+      "question_pick": "SVZHfPR3s4eLZYfa0H"
     },
     {
       "n": 12,
       "question_query": "board game dice",
       "answer_query": "trivial pursuit",
       "match": [],
-      "answer_pick": "0mkK0hzJmL69KInkIZ"
+      "answer_pick": "0mkK0hzJmL69KInkIZ",
+      "question_pick": "1O1Xww2UM0VMhROihc"
     },
     {
       "n": 13,
@@ -93,7 +95,8 @@
       "n": 15,
       "question_query": "car wax polish",
       "answer_query": "karate cartoon",
-      "match": []
+      "match": [],
+      "question_pick": "hvpVtrWDWRA5b6qvtC"
     },
     {
       "n": 16,
@@ -104,7 +107,7 @@
     },
     {
       "n": 17,
-      "question_query": "brick wall",
+      "question_query": "brick wall cartoon",
       "answer_query": "graffiti wall",
       "match": [],
       "answer_pick": "S8xVtvSFr3gVmjcGve"
@@ -195,13 +198,15 @@
       "n": 30,
       "question_query": "retro computer 80s",
       "answer_query": "apple macintosh",
-      "match": []
+      "match": [],
+      "question_pick": "LPU3Ahx6wGsRCDVgV0"
     },
     {
       "n": 31,
       "question_query": "talking car cartoon",
       "answer_query": "knight rider kitt",
-      "match": []
+      "match": [],
+      "answer_pick": "lubih301p5zI4"
     },
     {
       "n": 32,
