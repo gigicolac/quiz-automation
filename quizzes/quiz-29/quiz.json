@@ -94,8 +94,8 @@
   {
    "n": 8,
    "question": "Which flying reptiles soared above the dinosaurs?",
-   "answer": "Pterosaurs (like the pterodactyl)! 🪽",
-   "reveal": "They weren't dinosaurs at all, but close reptile cousins."
+   "answer": "Pterosaurs! 🪽",
+   "reveal": "Pterodactyls were pterosaurs: close reptile cousins of the dinosaurs, not dinosaurs themselves."
   },
   {
    "n": 9,
@@ -182,7 +182,7 @@
   {
    "n": 22,
    "question": "What does GIF stand for?",
-   "answer": "Graphics Interchange Format! 🖼️",
+   "answer": "Graphics Interchange Format! 💻",
    "reveal": "Its inventor, Steve Wilhite, said it's pronounced with a soft G, like 'jif'."
   },
   {
