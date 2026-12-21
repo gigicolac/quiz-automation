@@ -22,6 +22,12 @@ The Monday run reads this file and covers each open item in the report emailed t
 - **This week's quizzes (14 Dec run):** GK #25 (food-and-drink picture run), TV #26 SpongeBob, Pop Culture #27 The 2010s. All three use title B 'You Don't REALLY Know {series} Until You Pass This Quiz' (next in `title_b_queue`). Report their CTR against the 2.7% long-video baseline once each has about 1,000 impressions, and say whether an animated fandom (#26) does better in Suggested than #21 The Simpsons (0.7%).
 - **Idle A/B tests (from the 14 Dec report):** #9, #17, #18 and #20 have no test running because their grid B thumbnails aren't on the `thumbnails` release yet. Not done by the 14 Dec weekly run; still to do.
 
+## Open (added 21 Dec 2026)
+- **This week's quizzes (21 Dec run):** GK #29 (space-and-sky picture run), Pop Culture #30 The 80s, TV #31 Stranger Things. All three use title B 'Can You Pass This {series} Quiz?' (last in `title_b_queue`). From 21 Dec the Studio Test & Compare uses each quiz's own `title_b_variant` (PR 70); before that every quiz's title B was 'Think You REALLY Know X? Prove It', so earlier title-variation results only tell us about that one wording. Report their CTR against the 2.7% baseline once each has about 1,000 impressions.
+- **Category re-rank 21 Dec:** Pop Culture 1st, Music 2nd, TV 3rd (was TV, Pop Culture, Music). Say whether TV #31 (live-action fandom) does better in Suggested than the animated #26 SpongeBob (1.2%).
+- **Single-question thumbnail test** (21 Dec report's recommendation) needs the `hero` layout in PR 64, which is still waiting for Giulia. Until it's merged, B stays the '50 QUESTIONS' grid.
+- **Quiz #28 upload:** the daily upload failed on 20 and 21 Dec (title over 100 characters; fixed in PR 69), then the hand-run upload stopped at the playlist step (409; fixed in PR 70). Say whether it went out in its Thu 24 Dec slot.
+
 ## Done
 - Quiz #16 hook test (27 Nov–3 Dec): A 'Everyone should know this' 49% vs B 'Can you score 40+?' 51%, a draw; A kept. Reported 7 Dec; the next test is the '50 QUESTIONS' grid.
 - Quiz #9 title test, final (ended 16 Nov): B "50 questions every dummy should know" 56.2% vs A 43.8% watch-time share; YouTube reported "They all performed well" and kept A. Reported 23 Nov.
