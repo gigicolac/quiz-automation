@@ -10,7 +10,7 @@
     {
       "n": 2,
       "question_query": "bike flying moon",
-      "answer_query": "et phone home",
+      "answer_query": "alien bike moon",
       "match": []
     },
     {
@@ -22,7 +22,7 @@
     {
       "n": 4,
       "question_query": "mushroom house",
-      "answer_query": "smurfs",
+      "answer_query": "smurfs cartoon",
       "match": []
     },
     {
@@ -64,7 +64,7 @@
     {
       "n": 11,
       "question_query": "retro video game console",
-      "answer_query": "nes controller",
+      "answer_query": "nes console",
       "match": []
     },
     {
@@ -76,7 +76,7 @@
     {
       "n": 13,
       "question_query": "dolls toys",
-      "answer_query": "cabbage patch kids",
+      "answer_query": "cabbage patch doll",
       "match": []
     },
     {
@@ -94,13 +94,13 @@
     {
       "n": 16,
       "question_query": "retro tv",
-      "answer_query": "mtv logo",
+      "answer_query": "mtv logo 80s",
       "match": []
     },
     {
       "n": 17,
       "question_query": "brick wall",
-      "answer_query": "berlin wall graffiti",
+      "answer_query": "graffiti wall",
       "match": []
     },
     {
@@ -118,54 +118,54 @@
     {
       "n": 20,
       "question_query": "cartoon rabbit",
-      "answer_query": "roger rabbit",
+      "answer_query": "roger rabbit cartoon",
       "match": []
     },
     {
       "n": 21,
-      "question_query": "crocodile",
-      "answer_query": "outback australia",
+      "question_query": "crocodile cartoon",
+      "answer_query": "kangaroo outback",
       "match": []
     },
     {
       "n": 22,
       "question_query": "old phone",
-      "answer_query": "old mobile phone",
+      "answer_query": "brick phone 80s",
       "match": []
     },
     {
       "n": 23,
       "question_query": "aerobics cartoon",
-      "answer_query": "leg warmers cartoon",
+      "answer_query": "knitted socks",
       "match": []
     },
     {
       "n": 24,
       "question_query": "neon grid",
-      "answer_query": "tron light cycle",
+      "answer_query": "tron",
       "match": []
     },
     {
       "n": 25,
-      "question_query": "concert stage lights",
-      "answer_query": "concert crowd lights",
+      "question_query": "charity concert stage",
+      "answer_query": "stage lights crowd",
       "match": []
     },
     {
       "n": 26,
-      "question_query": "zombie cartoon",
+      "question_query": "zombie hand cartoon",
       "answer_query": "zombie dance cartoon",
       "match": []
     },
     {
       "n": 27,
-      "question_query": "rubiks cube",
+      "question_query": "rubiks cube spinning",
       "answer_query": "rubiks cube solve",
       "match": []
     },
     {
       "n": 28,
-      "question_query": "sword lightning",
+      "question_query": "magic sword cartoon",
       "answer_query": "he-man",
       "match": []
     },
@@ -177,32 +177,32 @@
     },
     {
       "n": 30,
-      "question_query": "old computer",
+      "question_query": "retro computer 80s",
       "answer_query": "apple macintosh",
       "match": []
     },
     {
       "n": 31,
-      "question_query": "talking car",
+      "question_query": "talking car cartoon",
       "answer_query": "knight rider kitt",
       "match": []
     },
     {
       "n": 32,
       "question_query": "treasure map",
-      "answer_query": "pirate ship",
+      "answer_query": "pirate ship cartoon",
       "match": []
     },
     {
       "n": 33,
-      "question_query": "puppet",
+      "question_query": "puppet show",
       "answer_query": "fraggle rock",
       "match": []
     },
     {
       "n": 34,
       "question_query": "dog",
-      "answer_query": "scientist dog cartoon",
+      "answer_query": "dog with goggles cartoon",
       "match": []
     },
     {
@@ -225,7 +225,7 @@
     },
     {
       "n": 38,
-      "question_query": "handheld game",
+      "question_query": "handheld lcd game",
       "answer_query": "game and watch",
       "match": []
     },
@@ -238,19 +238,19 @@
     {
       "n": 40,
       "question_query": "green slime",
-      "answer_query": "slimer",
+      "answer_query": "green ghost cartoon",
       "match": []
     },
     {
       "n": 41,
       "question_query": "retro computer",
-      "answer_query": "commodore 64",
+      "answer_query": "commodore 64 computer",
       "match": []
     },
     {
       "n": 42,
       "question_query": "pirate treasure chest",
-      "answer_query": "pirate skeleton cartoon",
+      "answer_query": "pirate skull treasure",
       "match": []
     },
     {
@@ -262,7 +262,7 @@
     {
       "n": 44,
       "question_query": "speedometer",
-      "answer_query": "88 mph",
+      "answer_query": "lightning clock tower",
       "match": []
     },
     {
@@ -292,13 +292,13 @@
     {
       "n": 49,
       "question_query": "skull",
-      "answer_query": "skeletor",
+      "answer_query": "skeletor cartoon",
       "match": []
     },
     {
       "n": 50,
       "question_query": "retro console",
-      "answer_query": "sega master system",
+      "answer_query": "sega console",
       "match": []
     }
   ]
