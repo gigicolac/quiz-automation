@@ -1,0 +1,360 @@
+{
+ "id": "quiz-31",
+ "number": 31,
+ "series": "Stranger Things",
+ "category": "TV",
+ "topic": "Stranger Things",
+ "difficulty": "medium",
+ "title": "How Well Do You REALLY Know Stranger Things? 🚲 50 Stranger Things Trivia Questions | Quiz #31",
+ "title_b_variant": "Can You Pass This {series} Quiz? 🧠 {count} Questions | Quiz #{number}",
+ "description_hook": "🚲 Eggos, Christmas lights, the Upside Down and Vecna's clock: 50 Stranger Things questions only real fans will get right. Ready, Hawkins?",
+ "thumbnail_tagline": "Only REAL fans would know",
+ "thumbnail_question": 6,
+ "thumbnail_tiles": [
+  6,
+  47,
+  3,
+  20,
+  44,
+  10,
+  16,
+  2,
+  17,
+  35,
+  9,
+  21
+ ],
+ "tags": [
+  "stranger things quiz",
+  "stranger things trivia",
+  "stranger things trivia quiz",
+  "stranger things quiz for fans",
+  "stranger things trivia questions and answers",
+  "netflix stranger things quiz",
+  "stranger things season 5 trivia",
+  "stranger things",
+  "stranger things 5",
+  "tv show quiz",
+  "tv quiz",
+  "guess the tv show"
+ ],
+ "tags_research": "21 Dec 2026, vidIQ keyword research: 'stranger things quiz' ~7.9K searches/month (+94%, competition 44); 'tv show quiz' ~15.8K (+109%); 'tv quiz' ~127K; 'guess the tv show' ~22K; 'stranger things 5' ~347K and 'stranger things' ~3M (broad, competition 49-61); matching terms 'stranger things trivia quiz', '… season 5 trivia', '… trivia questions and answers' (under 750/month, competition 20-38).",
+ "status": "questions_written",
+ "review": {
+  "questions": {
+   "decision": "auto-approved",
+   "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 21 Dec 2026 (weekly run). Giulia, 14 Dec 2026: fandom questions are what a true fan knows (at most 8 naming questions, true-fan details from Q6). Q1-3 follow the first-3 rules: under 12 words; Q1 near-certain (Eleven), Q2 famous with a fun reveal (Will Byers, the date he vanishes), Q3 a 'did you know?' twist (the opening Dungeons & Dragons game). Naming questions from Q6: Q10, 15, 19, 22, 33, 36 (6). Released on 31 Dec, a year after the finale. Family-friendly: no gore, deaths only mentioned where they are famous plot points (Barb), nothing graphic. Season 5 is mentioned only for safe facts (8 episodes; the finale in cinemas on New Year's Eve 2025). Pictures: live-action show, so no actors' faces: object, place and creature GIFs only (Christmas lights, Eggos, bikes, walkie-talkies, dice, a monster flower, a clock), allow_branded off so official cast GIFs aren't picked. Fact sources: the episodes themselves (Seasons 1-4), Netflix Tudum (Season 5 release, finale in cinemas), Official Charts Company (Running Up That Hill UK number 1, June 2022), Netflix/Duffer Brothers interviews (Montauk pitch), Fonts In Use (ITC Benguiat)."
+  },
+  "video": {
+   "decision": "approved",
+   "by": "Claude (automated, per Giulia)",
+   "date": "2026-12-22",
+   "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 51002825649 (run 84, source 79ec428, after GIF picks were moved away from real people's faces in 9fc1bec and cartoon GIFs pinned for A12, A20, A44 and Q45 in 42867e3) succeeded: 4K 3840x2160, 940.7 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.6 dB, peak -0.3 dB; one warning only, 'outro2: starts 0.3 s late (previous line ran long)' (minor timing note under 1 s). Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped to the GIF box and tiled into four labelled sheets of 25 segments: Stranger Things-style objects and places (glowing lantern, bikes at night and BMX wheels, D&D dice and a d20, alphabet wall with Christmas lights, Eggos on a TV, walkie-talkie, Walkman cassette, 'Welcome to Folk Valley' sign, clock tower and grandfather clocks, radio tower, Ferris wheel, typewriter, Polaroid camera, flip clock, binary code, neon '11' and 'Q', synthwave beach), cartoons and animation (cartoon girl, Hey Arnold-style Helga, Loud House-style boy, Kermit-style puppet with a newspaper, Angry Birds-style bird with popcorn, cartoon donkey, cartoon zombie with a brain, monster flower, cartoon ghosts, Scooby-style dog, cartoon monkey on a bike, cartoon sheriff, cartoon pig, cartoon pizza, dancing cartoon figures, dragon fire, pixel art), animals (dog in lab goggles, dog with a phone, cats, smiling chihuahua), and objects/scenes (Christmas tree, slime pool, police cars, skateboard wheels, warning sign, quadratic formula, tattoo transfer on an arm, Chicago skyline, snowmen, sea, spray bottles, hoverboard, digger, Kong-style monster, amplifier, milkshakes, target, map, collage artwork). Checked closer with continuous 1 fps strips at full resolution: Q08 is 1980s mall footage with shoppers seen from behind and one blurred passer-by in profile, no clear face; Q27 is a small distant figure with a flag, face hidden by hair; Q29 is a man with a pumpkin head (masked); A09 is a flat digital illustration, not a photo; A38 is a paper collage artwork; Q09, Q12, Q31 and A16 show hands or arms only; A01 is a silhouette from behind. No clear real people's faces or unsuitable content in the GIF slots. Spot-checked full frames: intro ('Stranger Things Quiz / Quiz # 31'), Q01/A01 ('Eleven!'), Q25/A25 ('Zombie Boy!') and outro (the channel's standard outro); text fits its boxes. Thumbnails: A is the 12-tile grid and B the 4-tile grid with the 50 QUESTIONS badge; heading 'Stranger Things Quiz #31' and hook 'Only REAL fans would know' are full width and readable in Nunito Sans Bold / Tinos Italic; no real faces (one tiny toy figure beside the TV tile).",
+   "source_commit": "79ec428",
+   "duration_s": 940.7,
+   "release_tag": "quiz-31-preview-84"
+  }
+ },
+ "questions": [
+  {
+   "n": 1,
+   "question": "Which girl with powers is named after a number?",
+   "answer": "Eleven! 🔢",
+   "reveal": "Her real name is Jane."
+  },
+  {
+   "n": 2,
+   "question": "Which boy vanishes in the very first episode?",
+   "answer": "Will Byers! 🚲",
+   "reveal": "He disappears cycling home from Mike's house on 6 November 1983."
+  },
+  {
+   "n": 3,
+   "question": "Which fantasy game are the boys playing in the first scene?",
+   "answer": "Dungeons & Dragons! 🎲",
+   "reveal": "Mike is the Dungeon Master in that opening game."
+  },
+  {
+   "n": 4,
+   "question": "In which fictional town is Stranger Things set?",
+   "answer": "Hawkins, Indiana! 🏡",
+   "reveal": "Most of the show was actually filmed in Georgia."
+  },
+  {
+   "n": 5,
+   "question": "What do the kids call the dark mirror world?",
+   "answer": "The Upside Down! 🙃",
+   "reveal": "Eleven explains it by flipping the game board over."
+  },
+  {
+   "n": 6,
+   "question": "How does Joyce talk to Will from the living room?",
+   "answer": "With Christmas lights! 🎄",
+   "reveal": "She paints the alphabet on the wall under them."
+  },
+  {
+   "n": 7,
+   "question": "What does Dustin feed his pet Dart?",
+   "answer": "Nougat! 🍫",
+   "reveal": "He gets it from his 3 Musketeers bars."
+  },
+  {
+   "n": 8,
+   "question": "What is hidden underneath the Starcourt Mall?",
+   "answer": "A secret Russian lab! 🧪",
+   "reveal": "The mall opened in Hawkins in Season 3."
+  },
+  {
+   "n": 9,
+   "question": "What uniform does Steve wear at Scoops Ahoy?",
+   "answer": "A sailor uniform! ⚓",
+   "reveal": "Robin cracks a secret Russian code while working there."
+  },
+  {
+   "n": 10,
+   "question": "What do the kids call the Season 1 monster?",
+   "answer": "The Demogorgon! 👾",
+   "reveal": "Its head opens up like a flower."
+  },
+  {
+   "n": 11,
+   "question": "What does Eleven call Dr Brenner?",
+   "answer": "Papa! 🧑‍🔬",
+   "reveal": "Brenner runs the experiments at Hawkins Lab."
+  },
+  {
+   "n": 12,
+   "question": "Which film's theme song do Dustin and Suzie sing?",
+   "answer": "The NeverEnding Story! 🎶",
+   "reveal": "They sing it over the radio, while everyone waits, in Season 3."
+  },
+  {
+   "n": 13,
+   "question": "Which police chief adopts Eleven?",
+   "answer": "Jim Hopper! 🚔",
+   "reveal": "That makes her Jane Hopper."
+  },
+  {
+   "n": 14,
+   "question": "What do the boys use as Eleven's sensory tank in Season 1?",
+   "answer": "A paddling pool! 🛁",
+   "reveal": "They fill it with salt water, using salt from the school."
+  },
+  {
+   "n": 15,
+   "question": "What is the Season 4 villain called?",
+   "answer": "Vecna! 🕰️",
+   "reveal": "He goes after teenagers who are hiding guilt and sadness."
+  },
+  {
+   "n": 16,
+   "question": "Which song saves Max from Vecna?",
+   "answer": "Running Up That Hill! 🎧",
+   "reveal": "Kate Bush's 1985 song reached number 1 in the UK in 2022, 37 years after it came out."
+  },
+  {
+   "n": 17,
+   "question": "What does Max ride around Hawkins?",
+   "answer": "A skateboard! 🛹",
+   "reveal": "She joins the party in Season 2."
+  },
+  {
+   "n": 18,
+   "question": "Which arcade game shows 'MADMAX' at the top of the scores?",
+   "answer": "Dig Dug! 🕹️",
+   "reveal": "The boys are furious that someone beat Dustin's high score."
+  },
+  {
+   "n": 19,
+   "question": "What is the giant shadow monster of Season 2 called?",
+   "answer": "The Mind Flayer! 🕷️",
+   "reveal": "Like the Demogorgon, it's named after a Dungeons & Dragons monster."
+  },
+  {
+   "n": 20,
+   "question": "What do the friends use to talk to each other across town?",
+   "answer": "Walkie-talkies! 📻",
+   "reveal": "Mike calls Eleven on his every night for 353 days in Season 2."
+  },
+  {
+   "n": 21,
+   "question": "What flavour of Slurpee does Alexei love?",
+   "answer": "Cherry! 🍒",
+   "reveal": "He's also a big fan of Woody Woodpecker cartoons."
+  },
+  {
+   "n": 22,
+   "question": "Which club does Eddie Munson lead?",
+   "answer": "The Hellfire Club! 🔥",
+   "reveal": "It's the Dungeons & Dragons club at Hawkins High."
+  },
+  {
+   "n": 23,
+   "question": "Which Metallica song does Eddie play in the Upside Down?",
+   "answer": "'Master of Puppets'! 🎸",
+   "reveal": "He plays it on an electric guitar on top of a trailer."
+  },
+  {
+   "n": 24,
+   "question": "Which character fights with a nail-studded baseball bat?",
+   "answer": "Steve Harrington! 🏏",
+   "reveal": "Fans call him the best babysitter in Hawkins."
+  },
+  {
+   "n": 25,
+   "question": "What do the bullies call Will after he comes back?",
+   "answer": "Zombie Boy! 🧟",
+   "reveal": "The nickname comes from the fake body found in the quarry."
+  },
+  {
+   "n": 26,
+   "question": "Which US government department runs Hawkins Lab?",
+   "answer": "The Department of Energy! ⚡",
+   "reveal": "Its sign says Hawkins National Laboratory."
+  },
+  {
+   "n": 27,
+   "question": "Who says 'You can't spell America without Erica'?",
+   "answer": "Erica Sinclair! 🇺🇸",
+   "reveal": "She's Lucas's little sister."
+  },
+  {
+   "n": 28,
+   "question": "What does Lucas carry as his weapon in Season 1?",
+   "answer": "A slingshot! 🎯",
+   "reveal": "He calls it his wrist rocket."
+  },
+  {
+   "n": 29,
+   "question": "What do the boys dress up as for Halloween in Season 2?",
+   "answer": "Ghostbusters! 👻",
+   "reveal": "It's Halloween 1984 in Hawkins."
+  },
+  {
+   "n": 30,
+   "question": "What is Jonathan Byers's hobby?",
+   "answer": "Photography! 📷",
+   "reveal": "He develops his own photos in a darkroom."
+  },
+  {
+   "n": 31,
+   "question": "Which number is tattooed on Eleven's wrist?",
+   "answer": "011! 🔢",
+   "reveal": "Every test child at Brenner's lab was given a number."
+  },
+  {
+   "n": 32,
+   "question": "Which number does Dustin have to recite to Suzie?",
+   "answer": "Planck's constant! 🔢",
+   "reveal": "He recites it as 6.62607004."
+  },
+  {
+   "n": 33,
+   "question": "What do the kids call the young Demogorgons in Season 2?",
+   "answer": "Demodogs! 🐕",
+   "reveal": "Dart turns out to be one of them."
+  },
+  {
+   "n": 34,
+   "question": "Which city does Eleven visit to find her 'sister' Kali?",
+   "answer": "Chicago! 🏙️",
+   "reveal": "Kali, also known as Eight, can make people see illusions."
+  },
+  {
+   "n": 35,
+   "question": "What sound warns Vecna's victims that he's near?",
+   "answer": "A clock chiming! 🕰️",
+   "reveal": "It's a grandfather clock, like the one in the old Creel House."
+  },
+  {
+   "n": 36,
+   "question": "What does Dustin call his giant radio tower?",
+   "answer": "Cerebro! 📡",
+   "reveal": "It's named after the mind-reading machine in X-Men."
+  },
+  {
+   "n": 37,
+   "question": "What job does Nancy have in Season 3?",
+   "answer": "Newspaper intern! 📰",
+   "reveal": "She works at the Hawkins Post, where the men call her 'Nancy Drew'."
+  },
+  {
+   "n": 38,
+   "question": "Which weapon does Hopper use against the Demogorgon in Russia?",
+   "answer": "A sword! ⚔️",
+   "reveal": "He also drives the Demogorgons back with fire."
+  },
+  {
+   "n": 39,
+   "question": "Where in Russia is Hopper held prisoner in Season 4?",
+   "answer": "Kamchatka! 🥶",
+   "reveal": "Joyce and Murray fly to Russia to rescue him."
+  },
+  {
+   "n": 40,
+   "question": "Which US state do the Byers move to in Season 4?",
+   "answer": "California! 🌴",
+   "reveal": "They live in the town of Lenora Hills."
+  },
+  {
+   "n": 41,
+   "question": "Which brand of hairspray does Steve swear by?",
+   "answer": "Farrah Fawcett! 💇",
+   "reveal": "He shares the secret with Dustin in Season 2."
+  },
+  {
+   "n": 42,
+   "question": "What do Will's drawings turn out to be?",
+   "answer": "A map of the tunnels! 🗺️",
+   "reveal": "Bob Newby works it out in Season 2."
+  },
+  {
+   "n": 43,
+   "question": "How many episodes are in the final season, Season 5?",
+   "answer": "Eight! 8️⃣",
+   "reveal": "The finale was shown in cinemas on New Year's Eve 2025."
+  },
+  {
+   "n": 44,
+   "question": "What do the kids ride everywhere around Hawkins?",
+   "answer": "Bikes! 🚲",
+   "reveal": "Their bikes are on many of the show's posters."
+  },
+  {
+   "n": 45,
+   "question": "Where does Argyle work?",
+   "answer": "Surfer Boy Pizza! 🍕",
+   "reveal": "He delivers pizza in a van in California."
+  },
+  {
+   "n": 46,
+   "question": "Which number was Henry Creel at Hawkins Lab?",
+   "answer": "One (001)! 1️⃣",
+   "reveal": "He was the first child in Brenner's experiments."
+  },
+  {
+   "n": 47,
+   "question": "Which frozen breakfast food does Eleven love?",
+   "answer": "Eggo waffles! 🧇",
+   "reveal": "She steals boxes of them from a supermarket in Season 1."
+  },
+  {
+   "n": 48,
+   "question": "Which friend of Nancy's goes missing at Steve's pool party?",
+   "answer": "Barb! 👓",
+   "reveal": "Fans started the hashtag #JusticeForBarb."
+  },
+  {
+   "n": 49,
+   "question": "Which typeface is used for the show's red title?",
+   "answer": "ITC Benguiat! 🔤",
+   "reveal": "It was used on many 1980s Stephen King paperback covers."
+  },
+  {
+   "n": 50,
+   "question": "Who created Stranger Things?",
+   "answer": "The Duffer Brothers! 🎬",
+   "reveal": "The show was first pitched with the title Montauk."
+  }
+ ]
+}
