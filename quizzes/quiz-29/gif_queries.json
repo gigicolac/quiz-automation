@@ -1,0 +1,320 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "dinosaur roar cartoon",
+      "answer_query": "t rex",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "dinosaur horns",
+      "answer_query": "triceratops",
+      "match": [],
+      "question_pick": "jaDpmdVtC5yqBlXLMn"
+    },
+    {
+      "n": 3,
+      "question_query": "time machine cartoon",
+      "answer_query": "stegosaurus",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "toy dinosaur",
+      "answer_query": "toy story rex",
+      "match": []
+    },
+    {
+      "n": 5,
+      "question_query": "fruit bowl",
+      "answer_query": "grapes",
+      "match": []
+    },
+    {
+      "n": 6,
+      "question_query": "fossil dig",
+      "answer_query": "dinosaur skeleton museum",
+      "match": []
+    },
+    {
+      "n": 7,
+      "question_query": "basketball net",
+      "answer_query": "basketball ball spinning",
+      "match": []
+    },
+    {
+      "n": 8,
+      "question_query": "prehistoric flying reptile",
+      "answer_query": "pterodactyl cartoon",
+      "match": [],
+      "answer_pick": "ZpkjhWH5i2vkrKlJLv",
+      "question_pick": "UCYvouVvHOblEA2Nuf"
+    },
+    {
+      "n": 9,
+      "question_query": "woolly mammoth cartoon",
+      "answer_query": "ice age scrat acorn",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "despicable me",
+      "answer_query": "minions banana",
+      "match": []
+    },
+    {
+      "n": 11,
+      "question_query": "hexagon shape",
+      "answer_query": "honeycomb",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "dinosaur spikes",
+      "answer_query": "stegosaurus",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "owl cartoon",
+      "answer_query": "owls together",
+      "match": []
+    },
+    {
+      "n": 14,
+      "question_query": "periodic table",
+      "answer_query": "iron metal",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "snowman",
+      "answer_query": "olaf frozen",
+      "match": []
+    },
+    {
+      "n": 16,
+      "question_query": "weather forecast",
+      "answer_query": "weather vane",
+      "match": [],
+      "question_pick": "l41m4HeeOHskCBcYg"
+    },
+    {
+      "n": 17,
+      "question_query": "ice age animal",
+      "answer_query": "woolly mammoth",
+      "match": []
+    },
+    {
+      "n": 18,
+      "question_query": "money coins",
+      "answer_query": "pound coins",
+      "match": [],
+      "answer_pick": "8Rgat2FUwHFGprw3K6"
+    },
+    {
+      "n": 19,
+      "question_query": "australia map",
+      "answer_query": "perth skyline",
+      "match": []
+    },
+    {
+      "n": 20,
+      "question_query": "dinosaur and boy cartoon",
+      "answer_query": "good dinosaur pixar",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "giraffe eating",
+      "answer_query": "giraffe tongue",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "computer screen",
+      "answer_query": "pixel art animation",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "asteroid space",
+      "answer_query": "meteor impact",
+      "match": []
+    },
+    {
+      "n": 24,
+      "question_query": "rugby ball animation",
+      "answer_query": "rugby goal posts",
+      "match": [
+        "ball",
+        "rugby"
+      ],
+      "answer_pick": "9P8T1qLSnQdbiHNvXh"
+    },
+    {
+      "n": 25,
+      "question_query": "flying house",
+      "answer_query": "house floating balloons",
+      "match": []
+    },
+    {
+      "n": 26,
+      "question_query": "chess board",
+      "answer_query": "chess pieces",
+      "match": []
+    },
+    {
+      "n": 27,
+      "question_query": "running dinosaur",
+      "answer_query": "velociraptor cartoon",
+      "match": []
+    },
+    {
+      "n": 28,
+      "question_query": "coral reef fish",
+      "answer_query": "great barrier reef",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "eating leaves",
+      "answer_query": "brachiosaurus",
+      "match": []
+    },
+    {
+      "n": 30,
+      "question_query": "tropical fish",
+      "answer_query": "dory finding nemo",
+      "match": []
+    },
+    {
+      "n": 31,
+      "question_query": "moon",
+      "answer_query": "moon landing animation",
+      "match": [],
+      "answer_pick": "d88nc2E6yLs9GhMk1N"
+    },
+    {
+      "n": 32,
+      "question_query": "seashells beach",
+      "answer_query": "fossil ammonite",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "boiling kettle",
+      "answer_query": "boiling water",
+      "match": []
+    },
+    {
+      "n": 34,
+      "question_query": "big bird running",
+      "answer_query": "emu bird",
+      "match": []
+    },
+    {
+      "n": 35,
+      "question_query": "viking ship",
+      "answer_query": "toothless dragon",
+      "match": []
+    },
+    {
+      "n": 36,
+      "question_query": "dinosaur fossil museum",
+      "answer_query": "dinosaur fossil bones",
+      "match": []
+    },
+    {
+      "n": 37,
+      "question_query": "saturn rings",
+      "answer_query": "titan moon",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "earth globe spinning",
+      "answer_query": "continents moving",
+      "match": []
+    },
+    {
+      "n": 39,
+      "question_query": "orchestra instruments",
+      "answer_query": "piano keys",
+      "match": [],
+      "question_pick": "xZAROHUoRKFfuPwNNF"
+    },
+    {
+      "n": 40,
+      "question_query": "armoured dinosaur",
+      "answer_query": "ankylosaurus",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "morocco desert",
+      "answer_query": "morocco flag",
+      "match": [],
+      "question_pick": "GlVhSfjCz27fYQsII0"
+    },
+    {
+      "n": 42,
+      "question_query": "alphabet letters cartoon",
+      "answer_query": "letter i",
+      "match": []
+    },
+    {
+      "n": 43,
+      "question_query": "hourglass time",
+      "answer_query": "cretaceous dinosaurs",
+      "match": []
+    },
+    {
+      "n": 44,
+      "question_query": "calendar pages",
+      "answer_query": "february calendar",
+      "match": []
+    },
+    {
+      "n": 45,
+      "question_query": "quill and ink",
+      "answer_query": "romeo and juliet balcony",
+      "match": [],
+      "question_pick": "IVQkrkSlCaI4Ejn5fi",
+      "answer_pick": "wIHKBu2cD7DJgTjEAa"
+    },
+    {
+      "n": 46,
+      "question_query": "human body anatomy",
+      "answer_query": "liver anatomy",
+      "match": [],
+      "answer_pick": "SY3EHBTb0NxakxCAqc"
+    },
+    {
+      "n": 47,
+      "question_query": "goldilocks cartoon",
+      "answer_query": "porridge",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "chicken",
+      "answer_query": "chicken cartoon",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "paris",
+      "answer_query": "eiffel tower",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "scottish loch",
+      "answer_query": "loch ness monster",
+      "match": []
+    }
+  ]
+}
