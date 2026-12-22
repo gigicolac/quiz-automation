@@ -1,0 +1,369 @@
+{
+ "id": "quiz-30",
+ "number": 30,
+ "series": "The 80s",
+ "category": "Pop Culture",
+ "topic": "80s pop culture (toys, games, gadgets, cartoons, TV and films)",
+ "difficulty": "medium",
+ "title": "How Well Do You REALLY Know The 80s? 🕹️ 50 80s Trivia Questions | The 80s Quiz #30",
+ "title_b_variant": "Can You Pass This {series} Quiz? 🧠 {count} Questions | Quiz #{number}",
+ "description_hook": "🕹️ Pac-Man, E.T., the Walkman, Care Bears and Back to the Future: 50 questions about the toys, games, gadgets and films of the 1980s. How much do you remember?",
+ "thumbnail_tagline": "Only REAL 80s kids would know",
+ "thumbnail_question": 1,
+ "thumbnail_tiles": [
+  1,
+  4,
+  10,
+  8,
+  5,
+  14,
+  6,
+  18,
+  27,
+  3,
+  19,
+  2
+ ],
+ "tags": [
+  "80s quiz",
+  "80s trivia",
+  "80s trivia quiz",
+  "80s pop culture quiz",
+  "80s quiz questions",
+  "1980s quiz",
+  "remember the 80s quiz",
+  "80s pop quiz",
+  "fun 80s quiz",
+  "80s quiz game",
+  "general knowledge of the 80s quiz",
+  "retro quiz",
+  "pop culture quiz"
+ ],
+ "tags_research": "21 Dec 2026, vidIQ keyword research: '80s quiz' ~16K searches/month (+100% growth, competition 22); related '80s trivia', '80s pop culture quiz', '80s quiz questions', '1980s quiz', 'remember the 80s quiz' (each under 750/month, low competition 17-35). Competitor pattern (vidIQ outliers): The Quiz Magnet '1960s Trivia Quiz: How Much Do You Remember?' (C1JWymPzT0M, 451K) and '1970s Trivia Quiz…' (LrDba_giCmY, 415K).",
+ "status": "questions_written",
+ "review": {
+  "questions": {
+   "decision": "auto-approved",
+   "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 21 Dec 2026 (weekly run). Q1-3 follow the first-3 rules: under 12 words, picture-led; Q1 near-certain (Pac-Man), Q2 famous film with a fun reveal (E.T. was the top-grossing film until 1993), Q3 a 'did you know?' twist (Mario was first called Jumpman, and was a carpenter). Q1-5 easy openers (Pac-Man, E.T., Jumpman, the Smurfs, Back to the Future). Most recognisable picture at Q10 (Care Bears). 8 movie questions (Q2, 5, 7, 15, 20, 21, 24, 32). Same era format as #13 2000s, #24 90s and #27 2010s. Checked against #24 (Game Boy, compact disc, Sonic), #14 Cartoons (Gargamel, Leonardo) and GK #9 (Rubik's Cube as an answer) so no answer repeats; nothing from Stranger Things (#31). Real people: no question needs a picture of a person; film questions use object and place GIFs (DeLorean, ghosts, car wax, crocodile, treasure map). Fact sources: Britannica and Guinness World Records (Thriller best-selling album, Rubik's Cube positions, Commodore 64), Nintendo (Jumpman, Princess Toadstool, Game & Watch, Famicom 1983), Box Office Mojo (E.T., Crocodile Dundee 1986), NASA (Columbia STS-1, 1981), Motorola (DynaTAC US$3,995), MTV (first video), Smithsonian (Walkman 1979), the films themselves."
+  },
+  "video": {
+   "decision": "approved",
+   "by": "Claude (automated, per Giulia)",
+   "date": "2026-12-22",
+   "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 50974299388 (run 83, source 03f05c5, after the A44 GIF was moved to a clock illustration in 3433845, following earlier moves away from real faces in 99f1fa1, 2821324 and 1900f1f) succeeded: 4K 3840x2160, 981.4 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -36.0 dB, peak -0.3 dB; one warning only, 'outro2: starts 0.2 s late (previous line ran long)' (minor timing note under 1 s). Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped to the GIF box and tiled into four labelled sheets of 25 segments: video games and pixel art (Pong, Pac-Man, Donkey Kong, Super Mario, Tetris, Super Mario World map, Space Invaders-style grid, Frogger-style frogs, Excitebike-style rider, Super Smash Bros title, Game Boy/GBA/DS line-up, Minecraft-style house, a terrain game with 'Dynamic Generation' title), cartoons and animation (E.T.-style moon silhouette and cartoon boy, Smurfs, Garfield, Care Bears, Teenage Mutant Ninja Turtle, My Little Pony, Scooby-style dog, He-Man, Skeletor, Jessica Rabbit, Danny Phantom-style ghost boy, Odie, cartoon ghosts, crocodile, cereal-box blob, green zombie cartoons, Pac-Man cartoon, Halloween cards), puppets and toys (Beaker and Fraggles-style puppets, teddy bear, dolls, Transformers toy and CGI robots, Lego NES), animals (monkey with a Walkman, cats, horse in a jumper, smiling dog, dog in a cap), and objects/scenes (DeLorean, MTV TV, test card, Walkman cassette, Uluru, brick phone, socks, synthwave grid, Rubik's cube, Apple logo, system-shutdown monitor, map, ship in a storm, Space Shuttle launch, Olympic rings, Seoul skyline, slime, Macintosh, Commodore screen, treasure chest, Pirates sign, nuts, Reese's, speedometer, clock, suit of armour, fire, Model T street, tree-lined road, skull emoji, SEGA logo). Checked closer with continuous 1 fps strips/zoom: A50 is the SEGA logo animation throughout (the Friends clip at the end of the strip is the channel's standard outro, as in earlier quizzes); Q28 is game terrain with a title, no people; Q46 is National Archives Model T footage with tiny distant figures, no clear face; A08 is a monkey; A12, A17 and A27 show hands only. No clear real people's faces or unsuitable content in the GIF slots. Spot-checked full frames: intro ('The 80s Quiz / Quiz # 30'), Q01/A01 ('Pac-Man!'), Q25/A25 ('Live Aid!'), Q46 and outro (the channel's standard outro); text fits its boxes. Thumbnails: A is the 12-tile grid and B the 4-tile grid with the 50 QUESTIONS badge; heading 'The 80s Quiz #30' and hook 'Only REAL 80s kids would know' are full width and readable in Nunito Sans Bold / Tinos Italic; no real faces.",
+   "source_commit": "03f05c5",
+   "duration_s": 981.43,
+   "release_tag": "quiz-30-preview-83"
+  }
+ },
+ "questions": [
+  {
+   "n": 1,
+   "question": "Which yellow arcade hero eats dots and dodges ghosts?",
+   "answer": "Pac-Man! 🟡",
+   "reveal": "His creator, Toru Iwatani, said a pizza with a slice missing gave him the idea."
+  },
+  {
+   "n": 2,
+   "question": "Which 1982 film has a boy hiding a lost alien?",
+   "answer": "E.T. the Extra-Terrestrial! 👽",
+   "reveal": "It became the highest-grossing film ever, until Jurassic Park in 1993.",
+   "movie": true
+  },
+  {
+   "n": 3,
+   "question": "In 1981's Donkey Kong, what was Mario first called?",
+   "answer": "Jumpman! 🍄",
+   "reveal": "He was a carpenter at first, not a plumber."
+  },
+  {
+   "n": 4,
+   "question": "Which little blue creatures live in mushroom houses?",
+   "answer": "The Smurfs! 🍄",
+   "reveal": "Their 1980s cartoon ran for nine seasons."
+  },
+  {
+   "n": 5,
+   "question": "Which 1985 film turns a DeLorean into a time machine?",
+   "answer": "Back to the Future! 🚗",
+   "reveal": "In early drafts, the time machine was a fridge.",
+   "movie": true
+  },
+  {
+   "n": 6,
+   "question": "Which falling-blocks puzzle game was created in Moscow in 1984?",
+   "answer": "Tetris! 🧱",
+   "reveal": "Alexey Pajitnov made it on a Soviet computer called the Electronika 60."
+  },
+  {
+   "n": 7,
+   "question": "Which 1984 film's theme asks 'Who you gonna call?'",
+   "answer": "Ghostbusters! 👻",
+   "reveal": "Ray Parker Jr.'s theme went to number 1 in the US.",
+   "movie": true
+  },
+  {
+   "n": 8,
+   "question": "Which Sony gadget let you play cassettes on the go?",
+   "answer": "The Walkman! 📼",
+   "reveal": "It went on sale in Japan in 1979 and became the 80s' must-have."
+  },
+  {
+   "n": 9,
+   "question": "Which lazy orange cartoon cat loves lasagne?",
+   "answer": "Garfield! 🐱",
+   "reveal": "Garfield and Friends started on TV in 1988."
+  },
+  {
+   "n": 10,
+   "question": "Which cuddly bears have pictures on their tummies?",
+   "answer": "The Care Bears! 🌈",
+   "reveal": "They began as greeting-card art in 1981."
+  },
+  {
+   "n": 11,
+   "question": "What did the E in Nintendo's NES stand for?",
+   "answer": "Entertainment! 🎮",
+   "reveal": "NES stood for Nintendo Entertainment System; in Japan it launched in 1983 as the Famicom."
+  },
+  {
+   "n": 12,
+   "question": "Which board game asks questions in six coloured categories?",
+   "answer": "Trivial Pursuit! 🧀",
+   "reveal": "It was invented in Canada in 1979 and became a craze in the 80s."
+  },
+  {
+   "n": 13,
+   "question": "Which dolls each came with their own adoption papers?",
+   "answer": "Cabbage Patch Kids! 🧸",
+   "reveal": "In 1983 shoppers queued for hours to get one for Christmas."
+  },
+  {
+   "n": 14,
+   "question": "Which robots in disguise are led by Optimus Prime?",
+   "answer": "The Transformers! 🤖",
+   "reveal": "The toys changed from cars and trucks into robots."
+  },
+  {
+   "n": 15,
+   "question": "Which 1984 film gave us 'Wax on, wax off'?",
+   "answer": "The Karate Kid! 🥋",
+   "reveal": "Its story carried on decades later in the series Cobra Kai.",
+   "movie": true
+  },
+  {
+   "n": 16,
+   "question": "What does MTV, launched in 1981, stand for?",
+   "answer": "Music Television! 📺",
+   "reveal": "The first video it played was 'Video Killed the Radio Star' by The Buggles."
+  },
+  {
+   "n": 17,
+   "question": "In which city did a famous wall come down in 1989?",
+   "answer": "Berlin! 🧱",
+   "reveal": "Crowds chipped off pieces of the wall to keep as souvenirs."
+  },
+  {
+   "n": 18,
+   "question": "Which 'heroes in a half shell' loved pizza?",
+   "answer": "The Ninja Turtles! 🐢",
+   "reveal": "Teenage Mutant Ninja Turtles: their 1987 cartoon made Cowabunga! famous around the world."
+  },
+  {
+   "n": 19,
+   "question": "Which colourful toy ponies first galloped into shops in the early 80s?",
+   "answer": "My Little Pony! 🦄",
+   "reveal": "The first one, in 1981, was called My Pretty Pony."
+  },
+  {
+   "n": 20,
+   "question": "Which 1988 film mixes cartoons with real life and a framed rabbit?",
+   "answer": "Who Framed Roger Rabbit! 🐰",
+   "reveal": "It's one of the very few films where Mickey Mouse and Bugs Bunny appear together.",
+   "movie": true
+  },
+  {
+   "n": 21,
+   "question": "Which 1986 Australian film has the line 'That's not a knife'?",
+   "answer": "Crocodile Dundee! 🐊",
+   "reveal": "It was the second-highest-grossing film of 1986 in the US, behind Top Gun.",
+   "movie": true
+  },
+  {
+   "n": 22,
+   "question": "Which 80s gadget was a brick-sized phone you could carry?",
+   "answer": "The mobile phone! 📱",
+   "reveal": "Motorola's DynaTAC cost US$3,995 and gave about 30 minutes of talk time."
+  },
+  {
+   "n": 23,
+   "question": "What were knitted tubes worn on the lower legs in aerobics classes?",
+   "answer": "Leg warmers! 🧦",
+   "reveal": "They started out as dancers' kit to keep muscles warm."
+  },
+  {
+   "n": 24,
+   "question": "Which 1982 Disney film takes place inside a computer?",
+   "answer": "Tron! 💻",
+   "reveal": "It was one of the first films to use lots of computer-generated imagery.",
+   "movie": true
+  },
+  {
+   "n": 25,
+   "question": "Which 1985 charity concert raised money for famine relief?",
+   "answer": "Live Aid! 🎤",
+   "reveal": "It was held in London and Philadelphia on the same day."
+  },
+  {
+   "n": 26,
+   "question": "What is the best-selling album of all time, released in 1982?",
+   "answer": "Thriller! 🧟",
+   "reveal": "Its music video famously features a dance with zombies."
+  },
+  {
+   "n": 27,
+   "question": "How many coloured squares are on each face of a Rubik's Cube?",
+   "answer": "Nine! 🟩",
+   "reveal": "A Rubik's Cube has over 43 quintillion possible positions."
+  },
+  {
+   "n": 28,
+   "question": "Which hero shouted 'By the power of Grayskull!'?",
+   "answer": "He-Man! 💪",
+   "reveal": "His tiger friend Cringer turned into the brave Battle Cat."
+  },
+  {
+   "n": 29,
+   "question": "In which 1985 game does Mario first rescue Princess Peach?",
+   "answer": "Super Mario Bros.! 🍄",
+   "reveal": "Outside Japan she was called Princess Toadstool until 1993."
+  },
+  {
+   "n": 30,
+   "question": "Which company launched the Macintosh computer in 1984?",
+   "answer": "Apple! 🍎",
+   "reveal": "The Mac was announced with a famous Super Bowl advert called '1984'."
+  },
+  {
+   "n": 31,
+   "question": "Which 80s TV show starred a talking car called KITT?",
+   "answer": "Knight Rider! 🚘",
+   "reveal": "KITT stands for Knight Industries Two Thousand."
+  },
+  {
+   "n": 32,
+   "question": "Which 1985 film follows kids hunting for a pirate's treasure?",
+   "answer": "The Goonies! 🏴‍☠️",
+   "reveal": "Steven Spielberg came up with the story.",
+   "movie": true
+  },
+  {
+   "n": 33,
+   "question": "Which Jim Henson show was set in caves under a workshop?",
+   "answer": "Fraggle Rock! 🪨",
+   "reveal": "The tiny Doozers spend all day building, while the Fraggles eat their buildings."
+  },
+  {
+   "n": 34,
+   "question": "In Back to the Future, what is Doc Brown's dog called in 1985?",
+   "answer": "Einstein! 🐕",
+   "reveal": "In 1955 Doc's dog is called Copernicus."
+  },
+  {
+   "n": 35,
+   "question": "Which 1981 arcade game has a frog crossing a busy road?",
+   "answer": "Frogger! 🐸",
+   "reveal": "After the road, the frog has to hop across logs and turtles on a river."
+  },
+  {
+   "n": 36,
+   "question": "Which space shuttle made the very first shuttle flight in 1981?",
+   "answer": "Columbia! 🚀",
+   "reveal": "It was the first reusable spacecraft to reach orbit."
+  },
+  {
+   "n": 37,
+   "question": "Pac-Man's ghosts are Blinky, Pinky, Inky and who?",
+   "answer": "Clyde! 👻",
+   "reveal": "Each ghost has its own way of chasing Pac-Man."
+  },
+  {
+   "n": 38,
+   "question": "Which Nintendo pocket games from 1980 also told the time?",
+   "answer": "Game & Watch! ⌚",
+   "reveal": "Their cross-shaped D-pad later went on the NES controller."
+  },
+  {
+   "n": 39,
+   "question": "Which country hosted the 1988 Summer Olympics?",
+   "answer": "South Korea! 🇰🇷",
+   "reveal": "The same year, Brisbane hosted the World Expo 88."
+  },
+  {
+   "n": 40,
+   "question": "What did the Ghostbusters' green ghost Slimer love to do?",
+   "answer": "Eat! 🌭",
+   "reveal": "The film's crew nicknamed him the 'Onionhead' ghost."
+  },
+  {
+   "n": 41,
+   "question": "Which 1982 home computer was named after its 64 kilobytes of memory?",
+   "answer": "The Commodore 64! 🕹️",
+   "reveal": "It's often called the best-selling single computer model ever."
+  },
+  {
+   "n": 42,
+   "question": "In The Goonies, which pirate's treasure are the kids after?",
+   "answer": "One-Eyed Willy! 💰",
+   "reveal": "His ship is called the Inferno."
+  },
+  {
+   "n": 43,
+   "question": "In E.T., which sweets does Elliott use to lure the alien?",
+   "answer": "Reese's Pieces! 🍬",
+   "reveal": "Sales of Reese's Pieces jumped after the film came out."
+  },
+  {
+   "n": 44,
+   "question": "In Back to the Future, how fast must the DeLorean go to time-travel?",
+   "answer": "88 miles per hour! ⚡",
+   "reveal": "It also needs 1.21 gigawatts of power."
+  },
+  {
+   "n": 45,
+   "question": "In 1986's The Legend of Zelda, what is the hero called?",
+   "answer": "Link! 🗡️",
+   "reveal": "Zelda is the princess, not the hero."
+  },
+  {
+   "n": 46,
+   "question": "In which part of the UK was the DeLorean car built?",
+   "answer": "Northern Ireland! 🏭",
+   "reveal": "The factory was at Dunmurry, near Belfast."
+  },
+  {
+   "n": 47,
+   "question": "What is the name of Garfield's dog friend?",
+   "answer": "Odie! 🐶",
+   "reveal": "Odie first appeared in the Garfield comic strip in 1978."
+  },
+  {
+   "n": 48,
+   "question": "Which Norwegian band's 'Take On Me' video turned them into pencil sketches?",
+   "answer": "A-ha! ✏️",
+   "reveal": "The video mixed film with hand-drawn animation, called rotoscoping."
+  },
+  {
+   "n": 49,
+   "question": "What is the name of He-Man's skull-faced enemy?",
+   "answer": "Skeletor! 💀",
+   "reveal": "He schemes from his lair, Snake Mountain."
+  },
+  {
+   "n": 50,
+   "question": "Which Sega console was released to rival the NES in 1986?",
+   "answer": "The Sega Master System! 🎮",
+   "reveal": "Its follow-up, the Mega Drive, made Sonic famous in 1991."
+  }
+ ]
+}

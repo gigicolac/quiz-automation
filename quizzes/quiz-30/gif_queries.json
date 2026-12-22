@@ -1,0 +1,331 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "arcade game",
+      "answer_query": "pac man",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "bike flying moon",
+      "answer_query": "alien bike moon",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "donkey kong arcade",
+      "answer_query": "super mario jump",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "mushroom house",
+      "answer_query": "smurfs cartoon",
+      "match": [],
+      "answer_pick": "l5fsSPzsYUzYI"
+    },
+    {
+      "n": 5,
+      "question_query": "time travel car",
+      "answer_query": "delorean",
+      "match": [],
+      "answer_pick": "rEaI7dxJJyo36"
+    },
+    {
+      "n": 6,
+      "question_query": "falling blocks",
+      "answer_query": "tetris",
+      "match": []
+    },
+    {
+      "n": 7,
+      "question_query": "cartoon ghost",
+      "answer_query": "ghostbusters logo",
+      "match": []
+    },
+    {
+      "n": 8,
+      "question_query": "cassette tape",
+      "answer_query": "walkman",
+      "match": []
+    },
+    {
+      "n": 9,
+      "question_query": "lazy cat",
+      "answer_query": "garfield lasagna",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "teddy bear rainbow",
+      "answer_query": "care bears",
+      "match": []
+    },
+    {
+      "n": 11,
+      "question_query": "retro video game console",
+      "answer_query": "nes console",
+      "match": [],
+      "question_pick": "SVZHfPR3s4eLZYfa0H"
+    },
+    {
+      "n": 12,
+      "question_query": "board game dice",
+      "answer_query": "trivial pursuit",
+      "match": [],
+      "answer_pick": "0mkK0hzJmL69KInkIZ",
+      "question_pick": "1O1Xww2UM0VMhROihc"
+    },
+    {
+      "n": 13,
+      "question_query": "dolls toys",
+      "answer_query": "cabbage patch doll",
+      "match": [],
+      "answer_pick": "JZGwQnarPZISRP3EGs"
+    },
+    {
+      "n": 14,
+      "question_query": "robot car transform",
+      "answer_query": "transformers optimus prime",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "car wax polish",
+      "answer_query": "karate cartoon",
+      "match": [],
+      "question_pick": "hvpVtrWDWRA5b6qvtC"
+    },
+    {
+      "n": 16,
+      "question_query": "retro tv",
+      "answer_query": "mtv logo 80s",
+      "match": [],
+      "answer_pick": "3o6vXH3Mev6CZQ9VhC"
+    },
+    {
+      "n": 17,
+      "question_query": "brick wall cartoon",
+      "answer_query": "graffiti wall",
+      "match": [],
+      "answer_pick": "S8xVtvSFr3gVmjcGve",
+      "question_pick": "F7ASV7LOSpcCn2lQkt"
+    },
+    {
+      "n": 18,
+      "question_query": "ninja turtle cartoon",
+      "answer_query": "ninja turtles pizza",
+      "match": []
+    },
+    {
+      "n": 19,
+      "question_query": "pony toy",
+      "answer_query": "my little pony",
+      "match": []
+    },
+    {
+      "n": 20,
+      "question_query": "cartoon rabbit",
+      "answer_query": "roger rabbit cartoon",
+      "match": [],
+      "answer_pick": "48oHwYhDI8VpK"
+    },
+    {
+      "n": 21,
+      "question_query": "crocodile cartoon",
+      "answer_query": "kangaroo outback",
+      "match": [],
+      "answer_pick": "Tz67TeGxa3wCgLhgpS"
+    },
+    {
+      "n": 22,
+      "question_query": "old phone",
+      "answer_query": "brick phone 80s",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "aerobics cartoon",
+      "answer_query": "knitted socks",
+      "match": [],
+      "question_pick": "KyIej2tyRF2qK5mA3C",
+      "answer_pick": "9xccJgllsnE8Io61tR"
+    },
+    {
+      "n": 24,
+      "question_query": "neon grid",
+      "answer_query": "tron",
+      "match": [],
+      "answer_pick": "XmKXROjCOpZmrcGEDa"
+    },
+    {
+      "n": 25,
+      "question_query": "world heart cartoon",
+      "answer_query": "stage lights crowd",
+      "match": [],
+      "answer_pick": "VMXGPU9ex6cCWuFdmF"
+    },
+    {
+      "n": 26,
+      "question_query": "zombie hand cartoon",
+      "answer_query": "zombie dance cartoon",
+      "match": [],
+      "question_pick": "xcndqNJwGDuoird5wp",
+      "answer_pick": "l0MYEtQRWm4XfTtny"
+    },
+    {
+      "n": 27,
+      "question_query": "rubiks cube spinning",
+      "answer_query": "rubiks cube solve",
+      "match": [],
+      "question_pick": "kFuavIYvRQZGg",
+      "answer_pick": "5e8cmpwK7U4wBWG8ve"
+    },
+    {
+      "n": 28,
+      "question_query": "magic sword cartoon",
+      "answer_query": "he-man",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "mario mushroom",
+      "answer_query": "super mario bros",
+      "match": []
+    },
+    {
+      "n": 30,
+      "question_query": "retro computer 80s",
+      "answer_query": "apple macintosh",
+      "match": [],
+      "question_pick": "LPU3Ahx6wGsRCDVgV0",
+      "answer_pick": "Ndtjr5wIcVWP7nSpaD"
+    },
+    {
+      "n": 31,
+      "question_query": "talking car cartoon",
+      "answer_query": "knight rider kitt",
+      "match": [],
+      "answer_pick": "lubih301p5zI4"
+    },
+    {
+      "n": 32,
+      "question_query": "treasure map",
+      "answer_query": "pirate ship cartoon",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "puppet show",
+      "answer_query": "fraggle rock",
+      "match": [],
+      "question_pick": "jVYYMJq0ROmUursiE4"
+    },
+    {
+      "n": 34,
+      "question_query": "dog",
+      "answer_query": "dog with goggles cartoon",
+      "match": []
+    },
+    {
+      "n": 35,
+      "question_query": "frog hopping",
+      "answer_query": "frogger",
+      "match": []
+    },
+    {
+      "n": 36,
+      "question_query": "space shuttle launch",
+      "answer_query": "space shuttle",
+      "match": []
+    },
+    {
+      "n": 37,
+      "question_query": "pac man ghost",
+      "answer_query": "orange ghost",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "game and watch",
+      "answer_query": "game and watch",
+      "match": [],
+      "answer_pick": "2WkkI9HPOpFK0"
+    },
+    {
+      "n": 39,
+      "question_query": "olympic rings",
+      "answer_query": "seoul city",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "green slime",
+      "answer_query": "green ghost cartoon",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "retro computer",
+      "answer_query": "commodore 64 computer",
+      "match": []
+    },
+    {
+      "n": 42,
+      "question_query": "pirate treasure chest",
+      "answer_query": "pirate skull treasure",
+      "match": []
+    },
+    {
+      "n": 43,
+      "question_query": "trail of sweets",
+      "answer_query": "reeses pieces",
+      "match": []
+    },
+    {
+      "n": 44,
+      "question_query": "speedometer",
+      "answer_query": "lightning clock tower",
+      "match": [],
+      "answer_pick": "e7sTzf9EWyfxebZFes"
+    },
+    {
+      "n": 45,
+      "question_query": "sword in stone",
+      "answer_query": "legend of zelda",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "car factory",
+      "answer_query": "delorean car",
+      "match": []
+    },
+    {
+      "n": 47,
+      "question_query": "silly dog",
+      "answer_query": "odie",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "pencil drawing animation",
+      "answer_query": "sketch animation",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "skull",
+      "answer_query": "skeletor cartoon",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "retro console",
+      "answer_query": "sega console",
+      "match": []
+    }
+  ]
+}
