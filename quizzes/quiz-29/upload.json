@@ -1,0 +1,52 @@
+{
+  "quiz": "quiz-29",
+  "channel": {
+    "id": "UCbP3HMh1h7XAWUruf_M8n7g",
+    "title": "One More Quiz!"
+  },
+  "status": "scheduled",
+  "started_at": "2026-12-22T02:34:14.045916+00:00",
+  "title": "How Well Do You REALLY Know General Knowledge? 🦖 50 Questions Everyone Should Know | Quiz #29",
+  "intended_publish_at": "2026-12-26T18:00:00Z",
+  "publish_at_local": {
+    "US Eastern": "Sat 26 Dec 2026 13:00 EST",
+    "Sydney": "Sun 27 Dec 2026 05:00 AEDT"
+  },
+  "release_tag": "quiz-29-preview-80",
+  "playlist": "General Knowledge Quizzes",
+  "problems": "0:28 Which giant dinosaur had tiny arms and huge teeth?\n0:48 Which dinosaur had three horns and a bony frill?\n1:06 Who lived closer in time to T. rex: Stegosaurus or us?\n1:28 In Toy Story, what is the name of the toy dinosaur?\n1:46 Which fruit is dried to make a raisin?\n2:02 What do you call a scientist who studies fossils?\n2:22 In which sport would you do a slam dunk?\n2:42 Which flying reptiles soared above the dinosaurs?\n3:03 Manny, Sid and Diego star in which animated film series?\n3:22 Which little yellow helpers work for Gru?\n3:41 How many sides does a hexagon have?\n4:00 Which dinosaur had plates on its back and a spiky tail?\n4:20 What is a group of owls called?\n4:38 What is the chemical symbol for iron?\n4:55 In Frozen, what is the name of the talking snowman?\n5:12 What does a barometer measure?\n5:30 Which shaggy prehistoric elephant lived in the Ice Age?\n5:51 What is the currency of the United Kingdom?\n6:08 Which Australian state capital is the furthest west?\n6:25 In which Pixar film does a dinosaur called Arlo befriend a boy?\n6:43 What colour is a giraffe's tongue?\n7:00 What does GIF stand for?\n7:21 In which country is the crater from the asteroid that ended the dinosaurs?\n7:41 How many players are in a rugby union team?\n7:58 In Up, what lifts Carl's house into the sky?\n8:18 How many squares are there on a chessboard?\n8:35 Which dinosaur's name means 'swift thief'?\n8:54 What is the world's largest coral reef system?\n9:12 What does a herbivore eat?\n9:30 In Finding Nemo, what kind of fish is Dory?\n9:49 In which year did people first walk on the Moon?\n10:09 The tongue twister 'She sells seashells' is said to be about which fossil hunter?\n10:31 What is the boiling point of water in Fahrenheit?\n10:48 Which tall Australian bird can't fly but can run at about 50 km/h?\n11:08 Which film follows a Viking boy and a dragon called Toothless?\n11:28 What was the first dinosaur ever given a scientific name?\n11:46 What is the largest moon of Saturn?\n12:03 What was the supercontinent called when the first dinosaurs lived?\n12:20 Which composer kept writing music after he went deaf?\n12:41 Which armoured dinosaur had a heavy club on its tail?\n12:58 In which country is the city of Marrakesh?\n13:17 What is the dot on a lower-case 'i' called?\n13:34 Which came first: the Jurassic or the Cretaceous period?\n13:53 Which month has the fewest days?\n14:12 Who wrote Romeo and Juliet?\n14:31 What is the largest organ inside the human body?\n14:48 Which fairy-tale girl visits the home of three bears?\n15:05 Which group of dinosaurs is still alive today?\n15:24 In which decade was the Eiffel Tower finished?\n15:45 The Loch Ness monster is often drawn as which sea reptile?",
+  "steps": {
+    "captions": "uploaded",
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+      "title": "General Knowledge Quizzes",
+      "created": false
+    }
+  },
+  "video_id": "sjPcAoGdSs4",
+  "url": "https://youtu.be/sjPcAoGdSs4",
+  "upload_completed_at": "2026-12-22T02:34:22Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: General Knowledge Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know General Knowledge? 🦖 50 Questions Everyone Should Know | Quiz #29 + thumbnail A | Can You Pass This General Knowledge Quiz? 🧠 50 Questions | Quiz #29 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2026-12-26T18:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-26T18:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-22T02:35:58Z"
+}

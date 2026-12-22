@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-28",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-28-short-1.jpg",
+        "playlist": {
+          "id": "PLPVZmqPTVD68",
+          "title": "Christmas Movies Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-17T00:00:00Z",
+      "problems": "0:00 In Home Alone, which boy gets left behind at Christmas?\n0:17 Which green grump lives on a mountain above Whoville?\n0:35 In Elf, what does Buddy pour over his spaghetti?\n0:57 Which 2003 film is about a human raised by Santa's elves?\n1:17 In The Santa Clause, what job does Scott Calvin end up with?\n1:36 In Home Alone, what do the two burglars call themselves?\n1:53 In Home Alone 2, which city is Kevin lost in?",
+      "video_id": "fzpaQ__fqnw",
+      "url": "https://youtube.com/shorts/fzpaQ__fqnw",
+      "title": "How much do you REALLY know? 🤔 Christmas Movies Quiz #28",
+      "description": "Sneak peek 👀 7 questions, five seconds each. How much do you REALLY know?\n\nThis is just a taste of this week's Christmas Movies Quiz #28, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/NY9mVtdhTGs\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #christmasmovies #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-22T03:33:23Z",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/NY9mVtdhTGs.",
+        "Playlist: check it is in 'Christmas Movies Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-24T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Thu 24 Dec 2026 18:00 EST",
+        "Sydney": "Fri 25 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-28-short-2.jpg",
+        "playlist": {
+          "id": "PLPVZmqPTVD68",
+          "title": "Christmas Movies Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-20T00:00:00Z",
+      "problems": "0:00 How many sizes does the Grinch's heart grow?\n0:18 In A Christmas Story, what is the dad's 'major award' lamp shaped like?\n0:37 In Elf, what does Buddy say the fake store Santa sits on?\n0:57 In The Polar Express, what does the boy choose as the first gift of Christmas?\n1:16 In Home Alone, which gangster film does Kevin play to scare the pizza boy?\n1:37 In Elf, which department store does Buddy go to work in?\n1:56 In the 2019 film Klaus, what job is Jesper given?",
+      "video_id": "JA6E55oELKE",
+      "url": "https://youtube.com/shorts/JA6E55oELKE",
+      "title": "Can you beat the average score? 🧠 Christmas Movies Quiz #28",
+      "description": "Sneak peek 👀 7 questions. Can you beat the average score?\n\nThis is just a taste of this week's Christmas Movies Quiz #28, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/NY9mVtdhTGs\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #christmasmovies #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-22T03:33:29Z",
+      "questions": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/NY9mVtdhTGs.",
+        "Playlist: check it is in 'Christmas Movies Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-25T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Fri 25 Dec 2026 18:00 EST",
+        "Sydney": "Sat 26 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}
