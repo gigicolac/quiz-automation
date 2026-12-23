@@ -1,0 +1,53 @@
+{
+  "quiz": "quiz-30",
+  "channel": {
+    "id": "UCbP3HMh1h7XAWUruf_M8n7g",
+    "title": "One More Quiz!"
+  },
+  "status": "scheduled",
+  "started_at": "2026-12-23T01:03:24.940662+00:00",
+  "title": "How Well Do You REALLY Know The 80s? 🕹️ 50 80s Trivia Questions | The 80s Quiz #30",
+  "intended_publish_at": "2026-12-27T18:00:00Z",
+  "publish_at_local": {
+    "US Eastern": "Sun 27 Dec 2026 13:00 EST",
+    "Sydney": "Mon 28 Dec 2026 05:00 AEDT"
+  },
+  "release_tag": "quiz-30-preview-83",
+  "playlist": "The 80s Quizzes",
+  "problems": "0:28 Which yellow arcade hero eats dots and dodges ghosts?\n0:47 Which 1982 film has a boy hiding a lost alien?\n1:09 In 1981's Donkey Kong, what was Mario first called?\n1:25 Which little blue creatures live in mushroom houses?\n1:42 Which 1985 film turns a DeLorean into a time machine?\n2:00 Which falling-blocks puzzle game was created in Moscow in 1984?\n2:20 Which 1984 film's theme asks 'Who you gonna call?'\n2:38 Which Sony gadget let you play cassettes on the go?\n2:57 Which lazy orange cartoon cat loves lasagne?\n3:15 Which cuddly bears have pictures on their tummies?\n3:33 What did the E in Nintendo's NES stand for?\n3:54 Which board game asks questions in six coloured categories?\n4:15 Which dolls each came with their own adoption papers?\n4:33 Which robots in disguise are led by Optimus Prime?\n4:51 Which 1984 film gave us 'Wax on, wax off'?\n5:10 What does MTV, launched in 1981, stand for?\n5:29 In which city did a famous wall come down in 1989?\n5:47 Which 'heroes in a half shell' loved pizza?\n6:08 Which colourful toy ponies first galloped into shops in the early 80s?\n6:27 Which 1988 film mixes cartoons with real life and a framed rabbit?\n6:46 Which 1986 Australian film has the line 'That's not a knife'?\n7:06 Which 80s gadget was a brick-sized phone you could carry?\n7:28 What were knitted tubes worn on the lower legs in aerobics classes?\n7:46 Which 1982 Disney film takes place inside a computer?\n8:04 Which 1985 charity concert raised money for famine relief?\n8:22 What is the best-selling album of all time, released in 1982?\n8:39 How many coloured squares are on each face of a Rubik's Cube?\n8:58 Which hero shouted 'By the power of Grayskull!'?\n9:16 In which 1985 game does Mario first rescue Princess Peach?\n9:36 Which company launched the Macintosh computer in 1984?\n9:55 Which 80s TV show starred a talking car called KITT?\n10:13 Which 1985 film follows kids hunting for a pirate's treasure?\n10:30 Which Jim Henson show was set in caves under a workshop?\n10:49 In Back to the Future, what is Doc Brown's dog called in 1985?\n11:08 Which 1981 arcade game has a frog crossing a busy road?\n11:26 Which space shuttle made the very first shuttle flight in 1981?\n11:44 Pac-Man's ghosts are Blinky, Pinky, Inky and who?\n12:01 Which Nintendo pocket games from 1980 also told the time?\n12:20 Which country hosted the 1988 Summer Olympics?\n12:38 What did the Ghostbusters' green ghost Slimer love to do?\n12:55 Which 1982 home computer was named after its 64 kilobytes of memory?\n13:13 In The Goonies, which pirate's treasure are the kids after?\n13:30 In E.T., which sweets does Elliott use to lure the alien?\n13:48 In Back to the Future, how fast must the DeLorean go to time-travel?\n14:07 In 1986's The Legend of Zelda, what is the hero called?\n14:23 In which part of the UK was the DeLorean car built?\n14:40 What is the name of Garfield's dog friend?\n14:58 Which Norwegian band's 'Take On Me' video turned them into pencil sketches?\n15:18 What is the name of He-Man's skull-faced enemy?\n15:36 Which Sega console was released to rival the NES in 1986?",
+  "steps": {
+    "captions": "uploaded",
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PLVxkguzyMhzM",
+      "title": "The 80s Quizzes",
+      "created": true,
+      "already_in_playlist": true
+    }
+  },
+  "video_id": "t0Jrafb8f7A",
+  "url": "https://youtu.be/t0Jrafb8f7A",
+  "upload_completed_at": "2026-12-23T01:03:33Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: The 80s Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know The 80s? 🕹️ 50 80s Trivia Questions | The 80s Quiz #30 + thumbnail A | Can You Pass This The 80s Quiz? 🧠 50 Questions | Quiz #30 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2026-12-27T18:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-27T18:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-23T01:05:10Z"
+}
