@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-29",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-29-short-1.jpg",
+        "playlist": {
+          "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+          "title": "General Knowledge Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-18T00:00:00Z",
+      "problems": "0:00 In Toy Story, what is the name of the toy dinosaur?\n0:17 Manny, Sid and Diego star in which animated film series?\n0:37 Which little yellow helpers work for Gru?\n0:56 In Frozen, what is the name of the talking snowman?\n1:14 In which Pixar film does a dinosaur called Arlo befriend a boy?\n1:33 In Up, what lifts Carl's house into the sky?\n1:53 In Finding Nemo, what kind of fish is Dory?",
+      "video_id": "L0aj611_LT4",
+      "url": "https://youtube.com/shorts/L0aj611_LT4",
+      "title": "Can you beat the average score? 🧠 General Knowledge Quiz #29",
+      "description": "Sneak peek 👀 7 questions. Can you beat the average score?\n\nThis is just a taste of this week's General Knowledge Quiz #29, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/sjPcAoGdSs4\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #generalknowledge #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-23T02:49:55Z",
+      "questions": [
+        4,
+        9,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/sjPcAoGdSs4.",
+        "Playlist: check it is in 'General Knowledge Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-26T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Sat 26 Dec 2026 18:00 EST",
+        "Sydney": "Sun 27 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-29-short-2.jpg",
+        "playlist": {
+          "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+          "title": "General Knowledge Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-16T00:00:00Z",
+      "problems": "0:00 Which flying reptiles soared above the dinosaurs?\n0:21 Manny, Sid and Diego star in which animated film series?\n0:40 Which little yellow helpers work for Gru?\n0:59 How many sides does a hexagon have?\n1:18 Which dinosaur had plates on its back and a spiky tail?\n1:39 What is a group of owls called?\n1:56 What is the chemical symbol for iron?",
+      "video_id": "7o8s8GmM4m0",
+      "url": "https://youtube.com/shorts/7o8s8GmM4m0",
+      "title": "No multiple choice. No hints. Can you get them all? 🧠 General Knowledge Quiz #29",
+      "description": "Sneak peek 👀 No multiple choice, no hints, five seconds each. Can you get all 7?\n\nThis is just a taste of this week's General Knowledge Quiz #29, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/sjPcAoGdSs4\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #generalknowledge #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-23T02:50:01Z",
+      "questions": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/sjPcAoGdSs4.",
+        "Playlist: check it is in 'General Knowledge Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-27T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Sun 27 Dec 2026 18:00 EST",
+        "Sydney": "Mon 28 Dec 2026 10:00 AEDT"
+      }
+    }
+  }
+}
