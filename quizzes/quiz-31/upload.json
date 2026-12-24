@@ -1,0 +1,53 @@
+{
+  "quiz": "quiz-31",
+  "channel": {
+    "id": "UCbP3HMh1h7XAWUruf_M8n7g",
+    "title": "One More Quiz!"
+  },
+  "status": "scheduled",
+  "started_at": "2026-12-24T01:11:20.076311+00:00",
+  "title": "How Well Do You REALLY Know Stranger Things? 🚲 50 Stranger Things Trivia Questions | Quiz #31",
+  "intended_publish_at": "2026-12-31T20:00:00Z",
+  "publish_at_local": {
+    "US Eastern": "Thu 31 Dec 2026 15:00 EST",
+    "Sydney": "Fri 01 Jan 2027 07:00 AEDT"
+  },
+  "release_tag": "quiz-31-preview-84",
+  "playlist": "Stranger Things Quizzes",
+  "problems": "0:28 Which girl with powers is named after a number?\n0:44 Which boy vanishes in the very first episode?\n1:05 Which fantasy game are the boys playing in the first scene?\n1:24 In which fictional town is Stranger Things set?\n1:41 What do the kids call the dark mirror world?\n1:59 How does Joyce talk to Will from the living room?\n2:17 What does Dustin feed his pet Dart?\n2:34 What is hidden underneath the Starcourt Mall?\n2:52 What uniform does Steve wear at Scoops Ahoy?\n3:09 What do the kids call the Season 1 monster?\n3:26 What does Eleven call Dr Brenner?\n3:43 Which film's theme song do Dustin and Suzie sing?\n4:02 Which police chief adopts Eleven?\n4:18 What do the boys use as Eleven's sensory tank in Season 1?\n4:36 What is the Season 4 villain called?\n4:54 Which song saves Max from Vecna?\n5:16 What does Max ride around Hawkins?\n5:33 Which arcade game shows 'MADMAX' at the top of the scores?\n5:51 What is the giant shadow monster of Season 2 called?\n6:10 What do the friends use to talk to each other across town?\n6:30 What flavour of Slurpee does Alexei love?\n6:47 Which club does Eddie Munson lead?\n7:04 Which Metallica song does Eddie play in the Upside Down?\n7:22 Which character fights with a nail-studded baseball bat?\n7:40 What do the bullies call Will after he comes back?\n7:58 Which US government department runs Hawkins Lab?\n8:15 Who says 'You can't spell America without Erica'?\n8:31 What does Lucas carry as his weapon in Season 1?\n8:48 What do the boys dress up as for Halloween in Season 2?\n9:05 What is Jonathan Byers's hobby?\n9:21 Which number is tattooed on Eleven's wrist?\n9:39 Which number does Dustin have to recite to Suzie?\n9:58 What do the kids call the young Demogorgons in Season 2?\n10:14 Which city does Eleven visit to find her 'sister' Kali?\n10:32 What sound warns Vecna's victims that he's near?\n10:51 What does Dustin call his giant radio tower?\n11:09 What job does Nancy have in Season 3?\n11:27 Which weapon does Hopper use against the Demogorgon in Russia?\n11:44 Where in Russia is Hopper held prisoner in Season 4?\n12:01 Which US state do the Byers move to in Season 4?\n12:17 Which brand of hairspray does Steve swear by?\n12:35 What do Will's drawings turn out to be?\n12:52 How many episodes are in the final season, Season 5?\n13:10 What do the kids ride everywhere around Hawkins?\n13:27 Where does Argyle work?\n13:44 Which number was Henry Creel at Hawkins Lab?\n14:01 Which frozen breakfast food does Eleven love?\n14:19 Which friend of Nancy's goes missing at Steve's pool party?\n14:36 Which typeface is used for the show's red title?\n14:56 Who created Stranger Things?",
+  "steps": {
+    "captions": "uploaded",
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PLPjVQWmDFAK8",
+      "title": "Stranger Things Quizzes",
+      "created": true,
+      "already_in_playlist": true
+    }
+  },
+  "video_id": "i8a0hDqt1Xs",
+  "url": "https://youtu.be/i8a0hDqt1Xs",
+  "upload_completed_at": "2026-12-24T01:11:27Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: Stranger Things Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know Stranger Things? 🚲 50 Stranger Things Trivia Questions | Quiz #31 + thumbnail A | Can You Pass This Stranger Things Quiz? 🧠 50 Questions | Quiz #31 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2026-12-31T20:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-31T20:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-24T01:13:03Z"
+}
