@@ -1,0 +1,17 @@
+{
+  "_comment": "Made from config/shorts.json title_hooks/opening_hooks (no hand-written titles for this quiz).",
+  "full_quiz_video_id": "i8a0hDqt1Xs",
+  "series_tag": "strangerthings",
+  "shorts": {
+    "1": {
+      "title": "Think you're smart? Prove it in 7 questions ⏱️ Stranger Things Quiz #31",
+      "opening": "Sneak peek 👀 Think you're smart? 7 questions, five seconds each. Prove it.",
+      "pattern": "config default"
+    },
+    "2": {
+      "title": "7 questions, 5 seconds each. Can you keep up? ⏱️ Stranger Things Quiz #31",
+      "opening": "Sneak peek 👀 7 questions, five seconds each, no warm-up. Can you keep up?",
+      "pattern": "config default"
+    }
+  }
+}

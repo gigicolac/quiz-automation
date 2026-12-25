@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-31",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-31-short-1.jpg",
+        "playlist": {
+          "id": "PLPjVQWmDFAK8",
+          "title": "Stranger Things Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-22T00:00:00Z",
+      "problems": "0:00 Which girl with powers is named after a number?\n0:15 Which boy vanishes in the very first episode?\n0:35 Which fantasy game are the boys playing in the first scene?\n0:55 In which fictional town is Stranger Things set?\n1:12 What do the kids call the dark mirror world?\n1:31 How does Joyce talk to Will from the living room?\n1:48 What does Dustin feed his pet Dart?",
+      "video_id": "mtZcx8MxLj4",
+      "url": "https://youtube.com/shorts/mtZcx8MxLj4",
+      "title": "Think you're smart? Prove it in 7 questions ⏱️ Stranger Things Quiz #31",
+      "description": "Sneak peek 👀 Think you're smart? 7 questions, five seconds each. Prove it.\n\nThis is just a taste of this week's Stranger Things Quiz #31, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/i8a0hDqt1Xs\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #strangerthings #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-25T02:46:41Z",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/i8a0hDqt1Xs.",
+        "Playlist: check it is in 'Stranger Things Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-30T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Wed 30 Dec 2026 18:00 EST",
+        "Sydney": "Thu 31 Dec 2026 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-31-short-2.jpg",
+        "playlist": {
+          "id": "PLPjVQWmDFAK8",
+          "title": "Stranger Things Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-19T00:00:00Z",
+      "problems": "0:00 What is hidden underneath the Starcourt Mall?\n0:17 What uniform does Steve wear at Scoops Ahoy?\n0:35 What do the kids call the Season 1 monster?\n0:50 What does Eleven call Dr Brenner?\n1:08 Which film's theme song do Dustin and Suzie sing?\n1:28 Which police chief adopts Eleven?\n1:44 What do the boys use as Eleven's sensory tank in Season 1?",
+      "video_id": "qXxZumQ69Qc",
+      "url": "https://youtube.com/shorts/qXxZumQ69Qc",
+      "title": "7 questions, 5 seconds each. Can you keep up? ⏱️ Stranger Things Quiz #31",
+      "description": "Sneak peek 👀 7 questions, five seconds each, no warm-up. Can you keep up?\n\nThis is just a taste of this week's Stranger Things Quiz #31, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/i8a0hDqt1Xs\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #strangerthings #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-25T02:46:48Z",
+      "questions": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/i8a0hDqt1Xs.",
+        "Playlist: check it is in 'Stranger Things Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2026-12-31T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Thu 31 Dec 2026 18:00 EST",
+        "Sydney": "Fri 01 Jan 2027 10:00 AEDT"
+      }
+    }
+  }
+}
