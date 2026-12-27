@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-20T22:03:05+00:00",
+  "generated": "2026-12-27T22:44:26+00:00",
   "channel": {
     "title": "One More Quiz!",
-    "subscribers": 32,
-    "views": 20804,
-    "videos": 75
+    "subscribers": 33,
+    "views": 23826,
+    "videos": 85
   },
-  "data_to": "2026-12-19",
+  "data_to": "2026-12-26",
   "ctr_error": "GET https://youtubeanalytics.googleapis.com/v2/reports failed (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.\",\n    \"errors\": [\n      {\n",
   "months": {
     "2025-11": {
@@ -140,30 +140,17 @@
       "complete": true
     },
     "2026-12": {
-      "views": 14113,
-      "watch_hours": 125.0,
-      "subs_gained": 17,
-      "subs_lost": 4,
-      "subs_net": 13,
-      "subs_at_end": 32,
-      "watch_hours_12m": 265.2,
+      "views": 17220,
+      "watch_hours": 155.8,
+      "subs_gained": 20,
+      "subs_lost": 6,
+      "subs_net": 14,
+      "subs_at_end": 33,
+      "watch_hours_12m": 296.0,
       "complete": false
     }
   },
   "weeks": [
-    {
-      "week": "2026-11-02 to 2026-11-08",
-      "views": 237,
-      "watch_hours": 4.7,
-      "subs_gained": 1,
-      "subs_lost": 1,
-      "subs_net": 0,
-      "subs_at_end": 10,
-      "watch_hours_12m_at_end": 35.2,
-      "target_subs": 12.9,
-      "target_watch_hours_12m": 57.9,
-      "target_ctr": 0.04
-    },
     {
       "week": "2026-11-09 to 2026-11-15",
       "views": 1855,
@@ -171,9 +158,6 @@
       "subs_gained": 2,
       "subs_lost": 0,
       "subs_net": 2,
-      "views_change": 1618,
-      "watch_hours_change": 19.3,
-      "subs_net_change": 2,
       "subs_at_end": 12,
       "watch_hours_12m_at_end": 59.2,
       "target_subs": 14.5,
@@ -242,6 +226,22 @@
       "watch_hours_12m_at_end": 227.6,
       "target_subs": 22.2,
       "target_watch_hours_12m": 158.9,
+      "target_ctr": 0.04
+    },
+    {
+      "week": "2026-12-14 to 2026-12-20",
+      "views": 6046,
+      "watch_hours": 47.5,
+      "subs_gained": 4,
+      "subs_lost": 1,
+      "subs_net": 3,
+      "views_change": -1754,
+      "watch_hours_change": -7.9,
+      "subs_net_change": -5,
+      "subs_at_end": 33,
+      "watch_hours_12m_at_end": 275.1,
+      "target_subs": 24.5,
+      "target_watch_hours_12m": 197.0,
       "target_ctr": 0.04
     }
   ]
