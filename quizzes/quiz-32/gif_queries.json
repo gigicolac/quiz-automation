@@ -145,7 +145,8 @@
       "question_query": "south korea flag",
       "answer_query": "seoul city night",
       "match": [],
-      "answer_pick": "eImX3EHgjAkbDN4RjX"
+      "answer_pick": "eImX3EHgjAkbDN4RjX",
+      "question_pick": "WJmmizeALqRts939Oq"
     },
     {
       "n": 23,
@@ -211,7 +212,7 @@
     {
       "n": 32,
       "question_query": "maths calculator",
-      "answer_query": "number 144",
+      "answer_query": "egg carton dozen",
       "match": []
     },
     {
