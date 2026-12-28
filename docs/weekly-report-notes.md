@@ -28,6 +28,11 @@ The Monday run reads this file and covers each open item in the report emailed t
 - **Single-question thumbnail test** (21 Dec report's recommendation) needs the `hero` layout in PR 64, which is still waiting for Giulia. Until it's merged, B stays the '50 QUESTIONS' grid.
 - **Quiz #28 upload:** the daily upload failed on 20 and 21 Dec (title over 100 characters; fixed in PR 69), then the hand-run upload stopped at the playlist step (409; fixed in PR 70). Say whether it went out in its Thu 24 Dec slot.
 
+## Open (added 28 Dec 2026)
+- **This week's quizzes (28 Dec run):** GK #32 (ocean and sea life picture run), Pop Culture #33 Video Games, Music #34 2000s Music. `title_b_queue` had run out, so all three start the queue again with 'Think You REALLY Know {series}? Prove It in {count} Questions' (now tested with each quiz's own title B in Studio, PR 70). Report their CTR against the 2.7% baseline once each has about 1,000 impressions.
+- **Category re-rank 28 Dec:** TV 1st, Pop Culture 2nd, Music 3rd (#26 SpongeBob had the most first-week views and impressions). Say whether #33 Video Games (animated characters, like #26) holds viewers better than #26's 13% average viewed.
+- **Slots:** #28 took the Thu 24 Dec slot after its upload failures, so the queue runs one slot later: #31 Thu 31 Dec, #32 Sat 2 Jan, #33 Sun 3 Jan, #34 Thu 7 Jan.
+
 ## Done
 - Quiz #16 hook test (27 Nov–3 Dec): A 'Everyone should know this' 49% vs B 'Can you score 40+?' 51%, a draw; A kept. Reported 7 Dec; the next test is the '50 QUESTIONS' grid.
 - Quiz #9 title test, final (ended 16 Nov): B "50 questions every dummy should know" 56.2% vs A 43.8% watch-time share; YouTube reported "They all performed well" and kept A. Reported 23 Nov.
