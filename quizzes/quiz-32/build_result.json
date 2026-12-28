@@ -1,5 +1,6 @@
 {
-  "status": "success",
+  "status": "superseded",
+  "superseded_note": "28 Dec 2026 review of run 52251564450 found Q22 showing North Korea's flag (South Korea question) and A32 a real footballer's shirt; GIF picks fixed in e0ee639/19b738d. Rebuild before approving: gh workflow run build-video.yml --ref claude/quiz-32 -f quiz=quiz-32 (once no other build is running).",
   "release_tag": "quiz-32-preview-87",
   "source_commit": "59d8a31b5b56135ea1a824c90358054f22433580",
   "run_id": "52251564450",
