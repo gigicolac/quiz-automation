@@ -144,14 +144,12 @@
    "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cndvZTd2Z2hycGxkNGc1bWg0eG13aWxvZ3Fjb28yMTRkanp2amJzbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/v01vVloDJbXrZRvEI8/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "ysiCYZUJkW3XRb7k9K",
-   "user": "getpartiful",
-   "title": "Liar Trolling GIF by Partiful",
-   "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1dmNtemUzem9oMmhjZ3Zzdmpuc3c2cmszM3g5end6amY4emxrMDl1biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ysiCYZUJkW3XRb7k9K/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/ysiCYZUJkW3XRb7k9K/giphy.mp4",
-   "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1dmNtemUzem9oMmhjZ3Zzdmpuc3c2cmszM3g5end6amY4emxrMDl1biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ysiCYZUJkW3XRb7k9K/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "NYRxWYdLPaQtwNBPpN",
+   "user": "3itconsultoria",
+   "title": "Among Us Crewmate GIF by 3it Consultoria",
+   "url": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1dmNtemUzem9oMmhjZ3Zzdmpuc3c2cmszM3g5end6amY4emxrMDl1biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NYRxWYdLPaQtwNBPpN/giphy_s.gif"
   }
  },
  {
@@ -1097,14 +1095,12 @@
  {
   "n": 50,
   "question_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "DlegcJNMql3Roz44iF",
-   "user": "zdf",
-   "title": "Happy Table Tennis GIF by ZDF",
-   "mp4": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGpkZXFseTJzc3dycGhkdmF2cTZtaWhvZGxqZHprNjBxOGhhNHl2YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DlegcJNMql3Roz44iF/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/DlegcJNMql3Roz44iF/giphy.mp4",
-   "still": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1cGpkZXFseTJzc3dycGhkdmF2cTZtaWhvZGxqZHprNjBxOGhhNHl2YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/DlegcJNMql3Roz44iF/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "AFPlXS8Z6tT2ur86PR",
+   "user": "dailybrrd",
+   "title": "Pingpong Cartoon Birds GIF",
+   "url": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1MDRpM2V6N25meXgzOTJucWpqNXpxaHJmcWU3dnNrOHYzNWwyM3lmayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AFPlXS8Z6tT2ur86PR/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
