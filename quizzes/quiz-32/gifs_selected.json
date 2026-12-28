@@ -471,14 +471,12 @@
  {
   "n": 22,
   "question_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "nPkDRTgcTxu84elFBf",
-   "user": "xponentialdesign",
-   "title": "South Korea Loop GIF by xponentialdesign",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1eXN4ZW1qbmh1Nm91d3piMzZ0YWNjYng1dHZ4eXJheGlnc3U1YWF0biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nPkDRTgcTxu84elFBf/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/nPkDRTgcTxu84elFBf/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1eXN4ZW1qbmh1Nm91d3piMzZ0YWNjYng1dHZ4eXJheGlnc3U1YWF0biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nPkDRTgcTxu84elFBf/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "WJmmizeALqRts939Oq",
+   "user": "vankprkorea",
+   "title": "Korean Flag Korea GIF by vank",
+   "url": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1eXN4ZW1qbmh1Nm91d3piMzZ0YWNjYng1dHZ4eXJheGlnc3U1YWF0biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WJmmizeALqRts939Oq/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy_still",
@@ -699,16 +697,6 @@
    "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1eWo1Z3FlanlqMXN2a2ZwNTA5NG04cmU1bTRtaXBtNGY1MXU3dW8zaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FfwdRYpxcZsaI/giphy.mp4",
    "clean_mp4": "https://media.giphy.com/media/FfwdRYpxcZsaI/giphy.mp4",
    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1eWo1Z3FlanlqMXN2a2ZwNTA5NG04cmU1bTRtaXBtNGY1MXU3dW8zaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FfwdRYpxcZsaI/giphy_s.gif"
-  },
-  "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "TEB7yIAJlGo9LVgSe2",
-   "user": "bayer04",
-   "title": "Bayer 04 Number GIF by Bayer 04 Leverkusen",
-   "mp4": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cmZsY2s5NjJueHV4ejh2eHBicXFjaWNkN2pydTA4b3VmcXlsbDZjdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TEB7yIAJlGo9LVgSe2/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/TEB7yIAJlGo9LVgSe2/giphy.mp4",
-   "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1cmZsY2s5NjJueHV4ejh2eHBicXFjaWNkN2pydTA4b3VmcXlsbDZjdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TEB7yIAJlGo9LVgSe2/giphy_s.gif"
   }
  },
  {
