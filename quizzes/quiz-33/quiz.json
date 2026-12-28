@@ -1,0 +1,369 @@
+{
+ "id": "quiz-33",
+ "number": 33,
+ "series": "Video Games",
+ "category": "Pop Culture",
+ "topic": "Video games (Mario, Zelda, Sonic, Pac-Man, Minecraft and more)",
+ "difficulty": "medium",
+ "title": "How Well Do You REALLY Know Video Games? 🎮 50 Video Game Trivia Questions | Video Games Quiz #33",
+ "title_b_variant": "Think You REALLY Know {series}? 🤔 Prove It in {count} Questions | Quiz #{number}",
+ "description_hook": "🎮 Mario, Zelda, Sonic, Pac-Man, Minecraft and Animal Crossing: 50 video game questions from the arcade to the big screen. Ready, player one?",
+ "thumbnail_tagline": "Only REAL gamers would know",
+ "thumbnail_question": 3,
+ "thumbnail_tiles": [
+  1,
+  10,
+  3,
+  4,
+  5,
+  2,
+  9,
+  19,
+  18,
+  13,
+  8,
+  29
+ ],
+ "tags": [
+  "video game quiz",
+  "video game trivia",
+  "gaming quiz",
+  "guess the video game",
+  "guess the video game character",
+  "video game trivia questions",
+  "nintendo quiz",
+  "mario quiz",
+  "sonic quiz",
+  "minecraft quiz",
+  "pac man",
+  "pop culture quiz",
+  "quiz game"
+ ],
+ "tags_research": "28 Dec 2026, vidIQ keyword research: 'video game quiz' ~75K searches/month (-44%, competition 47), 'video game quiz music' ~33K, 'guess the video game' ~18K, 'guess the video game character' ~13K, 'video game trivia' ~5.7K (competition 39), 'game quiz' / 'quiz game' ~807K (broad). Title A scored 96 with vidIQ score_title (28 Dec). Competitor pattern: Quiz Ninja 'Guess the Game by the Song… Minecraft, Brawl Stars, Roblox, Mario Bros, Angry Birds & More!' (caP3E1-dG-0, 706K); Guess It Fast 'All Around Quiz – Movies, Games…' (WphH0IRPI-s, 637K).",
+ "status": "questions_written",
+ "review": {
+  "questions": {
+   "decision": "auto-approved",
+   "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 28 Dec 2026 (weekly run). Pop Culture (2nd in performance_rank, 28 Dec); animated game characters, so no real faces. Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led; Q1 near-certain (Mario), Q2 famous with a fun reveal (Angry Birds' slingshot, the stolen eggs), Q3 a 'did you know?' twist (Sonic is blue to match Sega's logo). Most recognisable picture at Q10 (Pikachu). 8 movie questions, all video game films (Q6, 12, 16, 20, 22, 27, 32, 37). Checked against #13, #24, #27 and #30 so no question repeats (Jumpman, Tetris, Creeper, Battle Bus, Clyde, Crash, Flappy Bird avoided). Weekly report 28 Dec: keep medium, and look at #26 SpongeBob's early questions before the next animated fandom quiz (it lost viewers fastest, 13% average viewed), so Q1-10 are the most famous characters only and the deep cuts (Navi, Triforce, Puck Man, Pong) come after Q35; breathers at Q31, Q44 and Q47. Fact sources: Nintendo (Mario, Luigi, Yoshi, Bowser, Wario, Toads, Kirby 1992, Mario Kart 1992, Nintendo 1889 hanafuda cards, Tom Nook tanuki, Isabelle, Splatoon Inklings, Zelda/Link/Hyrule/Ganon/Master Sword/Triforce/Navi), Sega (Sonic's colour from the Sega logo, Tails/Miles Prower, Knuckles, Eggman/Robotnik, rings), Bandai Namco (Puck Man, power pellets, ghost names, cherry bonus), Rovio (slingshot, eggs; films 2016, 2019), Box Office Mojo (Super Mario Bros. Movie over $1.3 billion), Microsoft/Mojang (Minecraft over 300 million copies, Enderman, obsidian), Paramount (Sonic redesign delay Nov 2019 to Feb 2020), Britannica (Tron 1982, Pong 1972, PlayStation 1994), ConcernedApe (Stardew Valley by Eric Barone)."
+  },
+  "video": {
+   "decision": "approved",
+   "by": "Claude (automated, per Giulia)",
+   "date": "2026-12-29",
+   "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 52371186101 (run 91, source f9f19d1) succeeded: 4K 3840x2160, 947.2 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.7 dB, peak -0.3 dB; no warnings. Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped to the GIF box and tiled into four labelled sheets of 25 segments: game sprites and footage (Super Mario Bros., Paper Mario, Mario Kart, Super Mario 64 Bowser, Yoshi, Toads, Wario-style pixel art, Sonic games, Tails, Knuckles and Dr. Eggman from the Sonic films, Link, Zelda, Ganondorf, Navi scene, Master Sword pull, Pac-Man mazes and ghosts, Galaga-style shooter, Tetris, Pong, Minecraft Steve and Enderman, Roblox noob, Among Us crewmate, Animal Crossing and Isabelle, Stardew Valley farm, pinball table, Angry Birds), cartoons and animation (Angry Birds Movie, Vanellope, Clarence, Snoopy, cartoon dinosaur, cartoon cars, mushrooms, banana, eggs, gorilla, tractor, ghost, fairy, Detective Pikachu CG), and objects/scenes (PS5 console, Nintendo logo, Tron-style grid, cherries, rubber duck plumber, lava meeting the sea, emerald ring, ink splats, tangram, lightning, Triforce outline, ping-pong table, poodle puppy). Checked closer at larger size: A37 is game-style street art with tiny distant figures; A27 is a blurred holographic rider with no clear face; Q29 and Q35 show blocky/cartoon figures only; Q25 is a suit of armour with a closed helmet. No clear real people's faces or unsuitable content in the GIF slots. Spot-checked full frames: intro ('Video Games Quiz / Quiz # 33'), Q01/A01 ('Mario!'), Q25/A25 ('The Master Sword!') and outro (the channel's standard outro); text fits its boxes. Thumbnails: A is the 12-tile grid and B the 4-tile grid with the 50 QUESTIONS badge; heading 'Video Games Quiz #33' and hook 'Only REAL gamers would know' are full width and readable in Nunito Sans Bold / Tinos Italic; no real faces.",
+   "source_commit": "f9f19d1",
+   "duration_s": 947.2,
+   "release_tag": "quiz-33-preview-91"
+  }
+ },
+ "questions": [
+  {
+   "n": 1,
+   "question": "Which plumber in a red cap rescues Princess Peach?",
+   "answer": "Mario! 🍄",
+   "reveal": "His younger brother Luigi is the one in green."
+  },
+  {
+   "n": 2,
+   "question": "What do the Angry Birds launch themselves from?",
+   "answer": "A slingshot! 🐦",
+   "reveal": "They're angry because the green pigs stole their eggs."
+  },
+  {
+   "n": 3,
+   "question": "Why is Sonic the Hedgehog blue?",
+   "answer": "To match Sega's logo! 💙",
+   "reveal": "Sega wanted its new mascot to be the same cobalt blue as the company logo."
+  },
+  {
+   "n": 4,
+   "question": "In The Legend of Zelda, what's the hero called?",
+   "answer": "Link! 🗡️",
+   "reveal": "Lots of people think he's Zelda, but Zelda is the princess."
+  },
+  {
+   "n": 5,
+   "question": "What's the name of Mario's green dinosaur friend?",
+   "answer": "Yoshi! 🦖",
+   "reveal": "Yoshi can swallow enemies with his long tongue and turn them into eggs."
+  },
+  {
+   "n": 6,
+   "question": "Which 2023 film brought Mario and Luigi to the big screen?",
+   "answer": "The Super Mario Bros. Movie! 🍄",
+   "reveal": "It made more than $1.3 billion at the box office.",
+   "movie": true
+  },
+  {
+   "n": 7,
+   "question": "In Among Us, what are the sneaky bad guys called?",
+   "answer": "Impostors! 👀",
+   "reveal": "Everyone else is a crewmate trying to finish their tasks."
+  },
+  {
+   "n": 8,
+   "question": "What does Pac-Man eat so he can chase the ghosts?",
+   "answer": "Power pellets! ⚪",
+   "reveal": "For a few seconds the ghosts turn blue and run away."
+  },
+  {
+   "n": 9,
+   "question": "Which racing game has banana peels and shells as weapons?",
+   "answer": "Mario Kart! 🍌",
+   "reveal": "The first one, Super Mario Kart, came out in 1992."
+  },
+  {
+   "n": 10,
+   "question": "Which yellow electric Pokémon is Ash's best friend?",
+   "answer": "Pikachu! ⚡",
+   "reveal": "Its name mixes Japanese sounds for an electric sparkle and a mouse's squeak."
+  },
+  {
+   "n": 11,
+   "question": "In which game do you build a village with Tom Nook?",
+   "answer": "Animal Crossing! 🍃",
+   "reveal": "Tom Nook is a tanuki, a Japanese raccoon dog."
+  },
+  {
+   "n": 12,
+   "question": "Which 2012 Disney film stars an arcade villain who wants to be a hero?",
+   "answer": "Wreck-It Ralph! 👊",
+   "reveal": "Sonic, Pac-Man and Bowser all make cameos.",
+   "movie": true
+  },
+  {
+   "n": 13,
+   "question": "What's the name of Mario's fire-breathing turtle enemy?",
+   "answer": "Bowser! 🐢",
+   "reveal": "He's the King of the Koopas."
+  },
+  {
+   "n": 14,
+   "question": "Which game's in-game money is called Robux?",
+   "answer": "Roblox! 💰",
+   "reveal": "Players build most of its games themselves."
+  },
+  {
+   "n": 15,
+   "question": "Which company makes the PlayStation?",
+   "answer": "Sony! 🎮",
+   "reveal": "The first PlayStation came out in Japan in 1994."
+  },
+  {
+   "n": 16,
+   "question": "Which 2019 film had a Pokémon solving mysteries?",
+   "answer": "Detective Pikachu! 🔍",
+   "reveal": "It was the first live-action Pokémon film.",
+   "movie": true
+  },
+  {
+   "n": 17,
+   "question": "In Pac-Man, how many ghosts chase you?",
+   "answer": "Four! 👻",
+   "reveal": "They're called Blinky, Pinky, Inky and Clyde."
+  },
+  {
+   "n": 18,
+   "question": "What's the name of Sonic's two-tailed fox friend?",
+   "answer": "Tails! 🦊",
+   "reveal": "His real name is Miles Prower, a pun on 'miles per hour'."
+  },
+  {
+   "n": 19,
+   "question": "Which pink puffball swallows enemies to copy their powers?",
+   "answer": "Kirby! 🩷",
+   "reveal": "His first game came out on the Game Boy in 1992."
+  },
+  {
+   "n": 20,
+   "question": "Why was 2020's Sonic the Hedgehog film delayed?",
+   "answer": "To redesign Sonic! 🦔",
+   "reveal": "Fans disliked his first look, so the film was pushed back three months.",
+   "movie": true
+  },
+  {
+   "n": 21,
+   "question": "What's the name of the kingdom in The Legend of Zelda?",
+   "answer": "Hyrule! 🏰",
+   "reveal": "Most Zelda games are set in some version of Hyrule."
+  },
+  {
+   "n": 22,
+   "question": "Which 2025 film is based on the best-selling video game ever?",
+   "answer": "A Minecraft Movie! ⛏️",
+   "reveal": "Minecraft has sold more than 300 million copies.",
+   "movie": true
+  },
+  {
+   "n": 23,
+   "question": "In Mario Kart, which item hunts down the player in first place?",
+   "answer": "The blue shell! 🐢",
+   "reveal": "Its official name is the Spiny Shell."
+  },
+  {
+   "n": 24,
+   "question": "Which yellow-capped rival of Mario has a W on his hat?",
+   "answer": "Wario! 💛",
+   "reveal": "The W is an upside-down M, and 'warui' means 'bad' in Japanese."
+  },
+  {
+   "n": 25,
+   "question": "What's the name of Link's legendary sword?",
+   "answer": "The Master Sword! ⚔️",
+   "reveal": "It's often called 'the blade of evil's bane'."
+  },
+  {
+   "n": 26,
+   "question": "Which company created Mario?",
+   "answer": "Nintendo! 🎮",
+   "reveal": "Nintendo started out in 1889 making playing cards."
+  },
+  {
+   "n": 27,
+   "question": "Which 1982 Disney film trapped a programmer inside a computer?",
+   "answer": "Tron! 💻",
+   "reveal": "It was one of the first films to use lots of computer graphics.",
+   "movie": true
+  },
+  {
+   "n": 28,
+   "question": "In Pac-Man, which fruit is the very first bonus?",
+   "answer": "Cherries! 🍒",
+   "reveal": "Later levels give strawberries, oranges, apples and melons."
+  },
+  {
+   "n": 29,
+   "question": "Which tall Minecraft creature picks up blocks?",
+   "answer": "The Enderman! 🟣",
+   "reveal": "It gets angry if you look it in the eyes."
+  },
+  {
+   "n": 30,
+   "question": "What's Donkey Kong's favourite food?",
+   "answer": "Bananas! 🍌",
+   "reveal": "In Donkey Kong Country he spends whole games getting his banana hoard back."
+  },
+  {
+   "n": 31,
+   "question": "What's Mario's job?",
+   "answer": "He's a plumber! 🔧",
+   "reveal": "That's why he spends so much time in green pipes."
+  },
+  {
+   "n": 32,
+   "question": "Which 2016 film starred Red, Chuck and Bomb?",
+   "answer": "The Angry Birds Movie! 🐦",
+   "reveal": "A sequel followed in 2019.",
+   "movie": true
+  },
+  {
+   "n": 33,
+   "question": "What's the name of the red ghost in Pac-Man?",
+   "answer": "Blinky! 🔴",
+   "reveal": "He chases Pac-Man most directly of all the ghosts."
+  },
+  {
+   "n": 34,
+   "question": "In Super Mario, what do 100 coins give you?",
+   "answer": "An extra life! 🍄",
+   "reveal": "The green 1-Up Mushroom gives you one too."
+  },
+  {
+   "n": 35,
+   "question": "Which farming game is set in Pelican Town?",
+   "answer": "Stardew Valley! 🌾",
+   "reveal": "One person, Eric Barone, made the whole game alone."
+  },
+  {
+   "n": 36,
+   "question": "What was Pac-Man called when he first came out in Japan?",
+   "answer": "Puck Man! 🟡",
+   "reveal": "The name comes from 'paku paku', the Japanese sound of a mouth opening and shutting."
+  },
+  {
+   "n": 37,
+   "question": "Which 2015 film had classic arcade characters attacking Earth?",
+   "answer": "Pixels! 👾",
+   "reveal": "Pac-Man, Donkey Kong and Centipede all turn up.",
+   "movie": true
+  },
+  {
+   "n": 38,
+   "question": "What's the name of Sonic's red echidna rival?",
+   "answer": "Knuckles! 👊",
+   "reveal": "He guards the giant Master Emerald."
+  },
+  {
+   "n": 39,
+   "question": "In Minecraft, what block do you need to build a Nether portal?",
+   "answer": "Obsidian! 🟪",
+   "reveal": "It forms when water meets lava."
+  },
+  {
+   "n": 40,
+   "question": "What's the name of the evil king in The Legend of Zelda?",
+   "answer": "Ganon! 🐗",
+   "reveal": "In human form he's called Ganondorf."
+  },
+  {
+   "n": 41,
+   "question": "Which Nintendo game has squid kids splatting ink?",
+   "answer": "Splatoon! 🦑",
+   "reveal": "The squid kids are called Inklings."
+  },
+  {
+   "n": 42,
+   "question": "What are the mushroom people of Mario's world called?",
+   "answer": "Toads! 🍄",
+   "reveal": "Captain Toad even got his own game."
+  },
+  {
+   "n": 43,
+   "question": "What does Sonic collect as he runs?",
+   "answer": "Gold rings! 💍",
+   "reveal": "Get hit with no rings and you lose a life."
+  },
+  {
+   "n": 44,
+   "question": "In Tetris, what happens when you fill a whole row?",
+   "answer": "It disappears! ✨",
+   "reveal": "Clearing four rows at once is called a Tetris."
+  },
+  {
+   "n": 45,
+   "question": "What's the name of Link's fairy friend in Ocarina of Time?",
+   "answer": "Navi! 🧚",
+   "reveal": "She's famous for shouting 'Hey! Listen!'."
+  },
+  {
+   "n": 46,
+   "question": "Which dog is your helpful assistant in Animal Crossing?",
+   "answer": "Isabelle! 🐶",
+   "reveal": "She's a shih tzu."
+  },
+  {
+   "n": 47,
+   "question": "What colour is Pac-Man?",
+   "answer": "Yellow! 🟡",
+   "reveal": "Guinness World Records named Pac-Man the most successful coin-operated arcade game."
+  },
+  {
+   "n": 48,
+   "question": "What's the name of Sonic's moustached arch-enemy?",
+   "answer": "Dr. Eggman! 🥚",
+   "reveal": "He was called Dr. Robotnik in the West for years."
+  },
+  {
+   "n": 49,
+   "question": "What are the three parts of the Triforce?",
+   "answer": "Power, Wisdom and Courage! 🔺",
+   "reveal": "Ganon, Zelda and Link each hold one of them."
+  },
+  {
+   "n": 50,
+   "question": "In which year did Atari release the arcade hit Pong?",
+   "answer": "1972! 🏓",
+   "reveal": "It was a simple game of electronic table tennis."
+  }
+ ]
+}
