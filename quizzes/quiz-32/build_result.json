@@ -1,9 +1,8 @@
 {
-  "status": "superseded",
-  "superseded_note": "28 Dec 2026 review of run 52251564450 found Q22 showing North Korea's flag (South Korea question) and A32 a real footballer's shirt; GIF picks fixed in e0ee639/19b738d. Rebuild before approving: gh workflow run build-video.yml --ref claude/quiz-32 -f quiz=quiz-32 (once no other build is running).",
-  "release_tag": "quiz-32-preview-87",
-  "source_commit": "59d8a31b5b56135ea1a824c90358054f22433580",
-  "run_id": "52251564450",
+  "status": "success",
+  "release_tag": "quiz-32-preview-89",
+  "source_commit": "e78703d776b72688a6aa9129cc3993acec9ffb82",
+  "run_id": "52307317490",
   "tts": "chatterbox",
   "report": {
     "quiz": "quiz-32",
@@ -685,347 +684,347 @@
       {
         "kind": "A",
         "start": 245.57,
-        "end": 251.6
+        "end": 250.6
       },
       {
         "kind": "Q",
-        "start": 251.6,
-        "end": 262.63
+        "start": 250.6,
+        "end": 261.63
       },
       {
         "kind": "A",
-        "start": 262.63,
-        "end": 270.07
+        "start": 261.63,
+        "end": 269.07
       },
       {
         "kind": "Q",
-        "start": 270.07,
-        "end": 281.1
+        "start": 269.07,
+        "end": 280.1
       },
       {
         "kind": "A",
-        "start": 281.1,
-        "end": 287.1
+        "start": 280.1,
+        "end": 286.1
       },
       {
         "kind": "Q",
-        "start": 287.1,
-        "end": 298.13
+        "start": 286.1,
+        "end": 297.13
       },
       {
         "kind": "A",
-        "start": 298.13,
-        "end": 304.73
+        "start": 297.13,
+        "end": 303.73
       },
       {
         "kind": "Q",
-        "start": 304.73,
-        "end": 315.77
+        "start": 303.73,
+        "end": 314.77
       },
       {
         "kind": "A",
-        "start": 315.77,
-        "end": 320.8
+        "start": 314.77,
+        "end": 319.8
       },
       {
         "kind": "Q",
-        "start": 320.8,
-        "end": 331.83
+        "start": 319.8,
+        "end": 330.83
       },
       {
         "kind": "A",
-        "start": 331.83,
-        "end": 334.03
+        "start": 330.83,
+        "end": 333.03
       },
       {
         "kind": "Q",
-        "start": 334.03,
-        "end": 345.07
+        "start": 333.03,
+        "end": 344.07
       },
       {
         "kind": "A",
-        "start": 345.07,
-        "end": 350.07
+        "start": 344.07,
+        "end": 349.07
       },
       {
         "kind": "Q",
-        "start": 350.07,
-        "end": 361.1
+        "start": 349.07,
+        "end": 360.1
       },
       {
         "kind": "A",
-        "start": 361.1,
-        "end": 364.1
+        "start": 360.1,
+        "end": 363.13
       },
       {
         "kind": "Q",
-        "start": 364.1,
-        "end": 375.13
+        "start": 363.13,
+        "end": 374.17
       },
       {
         "kind": "A",
-        "start": 375.13,
-        "end": 382.03
+        "start": 374.17,
+        "end": 381.03
       },
       {
         "kind": "Q",
-        "start": 382.03,
-        "end": 393.07
+        "start": 381.03,
+        "end": 392.07
       },
       {
         "kind": "A",
-        "start": 393.07,
-        "end": 395.13
+        "start": 392.07,
+        "end": 394.13
       },
       {
         "kind": "Q",
-        "start": 395.13,
-        "end": 406.17
+        "start": 394.13,
+        "end": 405.17
       },
       {
         "kind": "A",
-        "start": 406.17,
-        "end": 411.2
+        "start": 405.17,
+        "end": 410.2
       },
       {
         "kind": "Q",
-        "start": 411.2,
-        "end": 422.23
+        "start": 410.2,
+        "end": 421.23
       },
       {
         "kind": "A",
-        "start": 422.23,
-        "end": 424.53
+        "start": 421.23,
+        "end": 423.53
       },
       {
         "kind": "Q",
-        "start": 424.53,
-        "end": 435.57
+        "start": 423.53,
+        "end": 434.57
       },
       {
         "kind": "A",
-        "start": 435.57,
-        "end": 438.5
+        "start": 434.57,
+        "end": 437.5
       },
       {
         "kind": "Q",
-        "start": 438.5,
-        "end": 449.53
+        "start": 437.5,
+        "end": 448.53
       },
       {
         "kind": "A",
-        "start": 449.53,
-        "end": 454.53
+        "start": 448.53,
+        "end": 453.53
       },
       {
         "kind": "Q",
-        "start": 454.53,
-        "end": 465.57
+        "start": 453.53,
+        "end": 464.57
       },
       {
         "kind": "A",
-        "start": 465.57,
-        "end": 472.73
+        "start": 464.57,
+        "end": 471.73
       },
       {
         "kind": "Q",
-        "start": 472.73,
-        "end": 483.77
+        "start": 471.73,
+        "end": 482.77
       },
       {
         "kind": "A",
-        "start": 483.77,
-        "end": 488.77
+        "start": 482.77,
+        "end": 487.77
       },
       {
         "kind": "Q",
-        "start": 488.77,
-        "end": 500.93
+        "start": 487.77,
+        "end": 499.93
       },
       {
         "kind": "A",
-        "start": 500.93,
-        "end": 503.03
+        "start": 499.93,
+        "end": 504.97
       },
       {
         "kind": "Q",
-        "start": 503.03,
-        "end": 514.07
+        "start": 504.97,
+        "end": 516.0
       },
       {
         "kind": "A",
-        "start": 514.07,
-        "end": 517.27
+        "start": 516.0,
+        "end": 519.2
       },
       {
         "kind": "Q",
-        "start": 517.27,
-        "end": 528.3
+        "start": 519.2,
+        "end": 530.23
       },
       {
         "kind": "A",
-        "start": 528.3,
-        "end": 532.3
+        "start": 530.23,
+        "end": 534.23
       },
       {
         "kind": "Q",
-        "start": 532.3,
-        "end": 543.33
+        "start": 534.23,
+        "end": 545.27
       },
       {
         "kind": "A",
-        "start": 543.33,
-        "end": 550.87
+        "start": 545.27,
+        "end": 552.8
       },
       {
         "kind": "Q",
-        "start": 550.87,
-        "end": 561.9
+        "start": 552.8,
+        "end": 563.83
       },
       {
         "kind": "A",
-        "start": 561.9,
-        "end": 568.4
+        "start": 563.83,
+        "end": 570.33
       },
       {
         "kind": "Q",
-        "start": 568.4,
-        "end": 579.43
+        "start": 570.33,
+        "end": 581.37
       },
       {
         "kind": "A",
-        "start": 579.43,
-        "end": 582.1
+        "start": 581.37,
+        "end": 584.03
       },
       {
         "kind": "Q",
-        "start": 582.1,
-        "end": 593.13
+        "start": 584.03,
+        "end": 595.07
       },
       {
         "kind": "A",
-        "start": 593.13,
-        "end": 596.0
+        "start": 595.07,
+        "end": 597.93
       },
       {
         "kind": "Q",
-        "start": 596.0,
-        "end": 607.03
+        "start": 597.93,
+        "end": 608.97
       },
       {
         "kind": "A",
-        "start": 607.03,
-        "end": 609.3
+        "start": 608.97,
+        "end": 611.23
       },
       {
         "kind": "Q",
-        "start": 609.3,
-        "end": 620.33
+        "start": 611.23,
+        "end": 622.27
       },
       {
         "kind": "A",
-        "start": 620.33,
-        "end": 623.0
+        "start": 622.27,
+        "end": 624.93
       },
       {
         "kind": "Q",
-        "start": 623.0,
-        "end": 634.03
+        "start": 624.93,
+        "end": 635.97
       },
       {
         "kind": "A",
-        "start": 634.03,
-        "end": 638.03
+        "start": 635.97,
+        "end": 639.97
       },
       {
         "kind": "Q",
-        "start": 638.03,
-        "end": 668.03
+        "start": 639.97,
+        "end": 669.97
       },
       {
         "kind": "A",
-        "start": 668.03,
-        "end": 682.27
+        "start": 669.97,
+        "end": 684.2
       },
       {
         "kind": "Q",
-        "start": 682.27,
-        "end": 693.3
+        "start": 684.2,
+        "end": 695.23
       },
       {
         "kind": "A",
-        "start": 693.3,
-        "end": 696.37
+        "start": 695.23,
+        "end": 698.3
       },
       {
         "kind": "Q",
-        "start": 696.37,
-        "end": 707.4
+        "start": 698.3,
+        "end": 709.33
       },
       {
         "kind": "A",
-        "start": 707.4,
-        "end": 716.87
+        "start": 709.33,
+        "end": 718.8
       },
       {
         "kind": "Q",
-        "start": 716.87,
-        "end": 727.9
+        "start": 718.8,
+        "end": 729.83
       },
       {
         "kind": "A",
-        "start": 727.9,
-        "end": 730.9
+        "start": 729.83,
+        "end": 732.83
       },
       {
         "kind": "Q",
-        "start": 730.9,
-        "end": 745.17
+        "start": 732.83,
+        "end": 747.1
       },
       {
         "kind": "A",
-        "start": 745.17,
-        "end": 748.87
+        "start": 747.1,
+        "end": 750.8
       },
       {
         "kind": "Q",
-        "start": 748.87,
-        "end": 760.53
+        "start": 750.8,
+        "end": 762.47
       },
       {
         "kind": "A",
-        "start": 760.53,
-        "end": 765.07
+        "start": 762.47,
+        "end": 767.0
       },
       {
         "kind": "Q",
-        "start": 765.07,
-        "end": 776.1
+        "start": 767.0,
+        "end": 778.03
       },
       {
         "kind": "A",
-        "start": 776.1,
-        "end": 781.1
+        "start": 778.03,
+        "end": 783.03
       },
       {
         "kind": "Q",
-        "start": 781.1,
-        "end": 796.13
+        "start": 783.03,
+        "end": 798.07
       },
       {
         "kind": "A",
-        "start": 796.13,
-        "end": 801.13
+        "start": 798.07,
+        "end": 803.07
       },
       {
         "kind": "Q",
-        "start": 801.13,
-        "end": 812.17
+        "start": 803.07,
+        "end": 814.1
       },
       {
         "kind": "A",
-        "start": 812.17,
-        "end": 872.13
+        "start": 814.1,
+        "end": 874.07
       }
     ],
     "levels_db": {
@@ -1035,5 +1034,5 @@
     },
     "warnings": []
   },
-  "log_tail": "Exported DAHe_yr_dh0 pages 1-2 (horizontal_4k) in 92s\nExported DAHe_8JDHOM pages 1-2 (horizontal_4k) in 72s\nExported DAHe_92Bwkk pages 1-2 (horizontal_4k) in 51s\nExported DAHe_2hE6o8 pages 1-2 (horizontal_4k) in 51s\nExported DAHe_3msKBQ pages 1-2 (horizontal_4k) in 51s\nExported DAHe__C4tWE pages 1-2 (horizontal_4k) in 102s\nExported DAHe_6Jbn5Y pages 1-2 (horizontal_4k) in 51s\nExported DAHe__BWAbE pages 1-2 (horizontal_4k) in 51s\nExported DAHe_3RwH3k pages 1-2 (horizontal_4k) in 51s\nExported DAHe_6R8buw pages 1-2 (horizontal_4k) in 61s\nExported DAHe_7tJJKY pages 1-2 (horizontal_4k) in 51s\nExported DAHe_xHQmno pages 1-2 (horizontal_4k) in 51s\nExported DAHe___v_V0 pages 1-2 (horizontal_4k) in 51s\nExported DAHe_3HXkUY pages 1-2 (horizontal_4k) in 61s\nExported DAHe_wb8dq0 pages 1-2 (horizontal_4k) in 61s\nExported DAHe_73V7SE pages 1-2 (horizontal_4k) in 72s\nExported DAHe_wvExEc pages 1-2 (horizontal_4k) in 51s\nExported DAHe_zBuEpc pages 1-2 (horizontal_4k) in 62s\nExported DAHe__yWGy4 pages 1-2 (horizontal_4k) in 61s\nExported DAHe_1wryUQ pages 1-2 (horizontal_4k) in 41s\nExported DAHe_zHFAdI pages 1-2 (horizontal_4k) in 51s\nExported DAHe_6Q1H6A pages 1-2 (horizontal_4k) in 72s\nExported DAHe_y481W0 pages 1-2 (horizontal_4k) in 83s\nExported DAHe_3p4J8c pages 1-2 (horizontal_4k) in 102s\nslides.mp4 from 50 pairs\nExported DAHfAFIwDH8 pages 1-1 (horizontal_4k) in 31s\nExported DAHfAFIwDH8 pages 2-2 (horizontal_4k) in 31s\nExported DAHfAFIwDH8 pages 3-3 (horizontal_4k) in 41s\nintro/rules/outro from DAHfAFIwDH8\ntotal 417016\ndrwxr-xr-x 3 runner runner      4096 Dec 28 08:14 .\ndrwxr-xr-x 5 runner runner      4096 Dec 28 07:53 ..\n-rw-r--r-- 1 runner runner      8725 Dec 28 08:12 canva_state.json\n-rw-r--r-- 1 runner runner   2343713 Dec 28 08:13 intro.mp4\n-rw-r--r-- 1 runner runner  16068674 Dec 28 08:14 outro.mp4\ndrwxr-xr-x 2 runner runner      4096 Dec 28 08:14 pairs\n-rw-r--r-- 1 runner runner   8324811 Dec 28 08:13 rules.mp4\n-rw-r--r-- 1 runner runner 400240396 Dec 28 08:12 slides.mp4\n-rw-r--r-- 1 runner runner      2550 Dec 28 08:12 slides.txt\n-rw-r--r-- 1 runner runner        17 Dec 28 08:14 source.sha\n-rw-r--r-- 1 runner runner        17 Dec 28 07:53 stored.sha\n== __run_6\n== __run_7\n== __run_8\nScript: 106 lines\nLoading Chatterbox (CPU)…\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.\n  deprecate(\"LoRACompatibleLinear\", \"1.0.0\", deprecation_message)\nloaded PerthNet (Implicit) at step 250,000\nSlides: 100 pages found\nDone: /home/runner/work/_temp/out/quiz-32.mp4 (16.2 min), 0 warning(s)\n== __run_10\nhttps://github.com/gigicolac/quiz-automation/releases/tag/untagged-b3934f29ae3d4357de5c\n== __run_11\n-rw-r--r--+ 1 root root 113328 Dec 28 08:37 /usr/share/fonts/truetype/google-fonts/NunitoSans-Bold.ttf\n-rw-r--r--+ 1 root root 549824 Dec 28 08:37 /usr/share/fonts/truetype/google-fonts/Tinos-Italic.ttf\nthumbnail-a.jpg: 2560x1440, JPEG quality 95, 1.18 MB, band red, layout grid12\nthumbnail-b.jpg: 2560x1440, JPEG quality 95, 0.85 MB, band red, layout grid4\nstudio-thumbnails: quiz-32 unchanged\n"
+  "log_tail": "Exported DAHfBSJ-cnw pages 1-2 (horizontal_4k) in 51s\nExported DAHfBba2yE0 pages 1-2 (horizontal_4k) in 52s\nExported DAHfBd-BDDE pages 1-2 (horizontal_4k) in 51s\nExported DAHfBWo2T6o pages 1-2 (horizontal_4k) in 62s\nExported DAHfBQKaipA pages 1-2 (horizontal_4k) in 61s\nExported DAHfBWwmE3M pages 1-2 (horizontal_4k) in 51s\nExported DAHfBU9wYhE pages 1-2 (horizontal_4k) in 82s\nExported DAHfBXAPvco pages 1-2 (horizontal_4k) in 61s\nExported DAHfBaN9sRU pages 1-2 (horizontal_4k) in 41s\nExported DAHfBQL3aVQ pages 1-2 (horizontal_4k) in 72s\nExported DAHfBYRZ0aU pages 1-2 (horizontal_4k) in 62s\nExported DAHfBYfZasY pages 1-2 (horizontal_4k) in 61s\nExported DAHfBRrMT1E pages 1-2 (horizontal_4k) in 52s\nExported DAHfBZkLUxM pages 1-2 (horizontal_4k) in 51s\nExported DAHfBXH3cGA pages 1-2 (horizontal_4k) in 71s\nExported DAHfBZU7PAE pages 1-2 (horizontal_4k) in 62s\nExported DAHfBcC5cW0 pages 1-2 (horizontal_4k) in 51s\nExported DAHfBUWmZfQ pages 1-2 (horizontal_4k) in 62s\nExported DAHfBVRlSZA pages 1-2 (horizontal_4k) in 61s\nExported DAHfBY9REZM pages 1-2 (horizontal_4k) in 81s\nExported DAHfBau9fIQ pages 1-2 (horizontal_4k) in 61s\nExported DAHfBdVc3kA pages 1-2 (horizontal_4k) in 82s\nExported DAHfBSOA8dU pages 1-2 (horizontal_4k) in 51s\nExported DAHfBZaD6G4 pages 1-2 (horizontal_4k) in 83s\nslides.mp4 from 50 pairs\nExported DAHfBlyplsU pages 1-1 (horizontal_4k) in 31s\nExported DAHfBlyplsU pages 2-2 (horizontal_4k) in 31s\nExported DAHfBlyplsU pages 3-3 (horizontal_4k) in 52s\nintro/rules/outro from DAHfBlyplsU\ntotal 413800\ndrwxr-xr-x 3 runner runner      4096 Dec 28 14:05 .\ndrwxr-xr-x 5 runner runner      4096 Dec 28 13:43 ..\n-rw-r--r-- 1 runner runner      8725 Dec 28 14:03 canva_state.json\n-rw-r--r-- 1 runner runner   2343713 Dec 28 14:04 intro.mp4\n-rw-r--r-- 1 runner runner  16066125 Dec 28 14:05 outro.mp4\ndrwxr-xr-x 2 runner runner      4096 Dec 28 14:05 pairs\n-rw-r--r-- 1 runner runner   8324811 Dec 28 14:04 rules.mp4\n-rw-r--r-- 1 runner runner 396946276 Dec 28 14:03 slides.mp4\n-rw-r--r-- 1 runner runner      2550 Dec 28 14:03 slides.txt\n-rw-r--r-- 1 runner runner        17 Dec 28 14:05 source.sha\n-rw-r--r-- 1 runner runner        17 Dec 28 13:43 stored.sha\n== __run_6\n== __run_7\n== __run_8\nScript: 106 lines\nLoading Chatterbox (CPU)…\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.\n  deprecate(\"LoRACompatibleLinear\", \"1.0.0\", deprecation_message)\nloaded PerthNet (Implicit) at step 250,000\nSlides: 100 pages found\nDone: /home/runner/work/_temp/out/quiz-32.mp4 (16.2 min), 0 warning(s)\n== __run_10\nhttps://github.com/gigicolac/quiz-automation/releases/tag/untagged-2d7d191342bad9e19d68\n== __run_11\n-rw-r--r--+ 1 root root 113328 Dec 28 14:30 /usr/share/fonts/truetype/google-fonts/NunitoSans-Bold.ttf\n-rw-r--r--+ 1 root root 549824 Dec 28 14:30 /usr/share/fonts/truetype/google-fonts/Tinos-Italic.ttf\nthumbnail-a.jpg: 2560x1440, JPEG quality 95, 1.18 MB, band red, layout grid12\nthumbnail-b.jpg: 2560x1440, JPEG quality 95, 0.85 MB, band red, layout grid4\nstudio-thumbnails: quiz-32 unchanged\n"
 }
