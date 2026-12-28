@@ -1,5 +1,6 @@
 {
-  "status": "success",
+  "status": "superseded",
+  "superseded_note": "29 Dec 2026 review of run 52278151865 found real people's faces in Q15 (boy in a games-shop advert), A07 (grinning man meme), Q50 (table-tennis player) and Q06/A09 (person dressed as Mario in a go-kart). Queries changed to cartoon/object picks (A09 pinned to the Mario Kart gameplay clip used for A23). Check the new picks, then rebuild: gh workflow run build-video.yml --ref claude/quiz-33 -f quiz=quiz-33 (once no other build is running).",
   "release_tag": "quiz-33-preview-88",
   "source_commit": "44b5a60b67c0205dc1183a7c9492a69bbe039dad",
   "run_id": "52278151865",

@@ -37,16 +37,15 @@
     },
     {
       "n": 6,
-      "question_query": "mario kart",
+      "question_query": "cinema popcorn cartoon",
       "answer_query": "super mario bros movie",
       "match": []
     },
     {
       "n": 7,
       "question_query": "among us",
-      "answer_query": "among us impostor",
-      "match": [],
-      "answer_pick": "VnswdugEdsKqMZMG3k"
+      "answer_query": "among us crewmate",
+      "match": []
     },
     {
       "n": 8,
@@ -57,9 +56,10 @@
     {
       "n": 9,
       "question_query": "banana peel slip",
-      "answer_query": "mario kart",
+      "answer_query": "mario kart blue shell",
       "match": [],
-      "question_pick": "26Ffj0CO24ASHkAtq"
+      "question_pick": "26Ffj0CO24ASHkAtq",
+      "answer_pick": "gXeipIUD0bn8fXTuRb"
     },
     {
       "n": 10,
@@ -99,7 +99,7 @@
     },
     {
       "n": 15,
-      "question_query": "video game controller",
+      "question_query": "playstation buttons symbols",
       "answer_query": "playstation controller",
       "match": []
     },
@@ -322,7 +322,7 @@
     },
     {
       "n": 50,
-      "question_query": "ping pong",
+      "question_query": "ping pong cartoon",
       "answer_query": "pong game",
       "match": []
     }
