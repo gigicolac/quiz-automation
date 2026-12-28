@@ -1,0 +1,305 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "mermaid cartoon underwater",
+      "answer_query": "little mermaid ariel",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "fish swimming cartoon",
+      "answer_query": "pufferfish puff up",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "starfish",
+      "answer_query": "sea star underwater",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "giant fish ocean",
+      "answer_query": "whale shark",
+      "match": []
+    },
+    {
+      "n": 5,
+      "question_query": "unicorn cartoon",
+      "answer_query": "narwhal",
+      "match": []
+    },
+    {
+      "n": 6,
+      "question_query": "moana ocean",
+      "answer_query": "maui moana",
+      "match": []
+    },
+    {
+      "n": 7,
+      "question_query": "portugal flag",
+      "answer_query": "lisbon tram",
+      "match": []
+    },
+    {
+      "n": 8,
+      "question_query": "sea shell beach",
+      "answer_query": "hermit crab",
+      "match": []
+    },
+    {
+      "n": 9,
+      "question_query": "usa flag waving",
+      "answer_query": "bald eagle",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "toy story toys",
+      "answer_query": "toy story hamm",
+      "match": []
+    },
+    {
+      "n": 11,
+      "question_query": "mexico flag",
+      "answer_query": "hola",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "orca killer whale",
+      "answer_query": "dolphins jumping",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "violin",
+      "answer_query": "violin strings",
+      "match": []
+    },
+    {
+      "n": 14,
+      "question_query": "lion king",
+      "answer_query": "pumbaa",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "seahorse",
+      "answer_query": "seahorse swimming",
+      "match": []
+    },
+    {
+      "n": 16,
+      "question_query": "river aerial",
+      "answer_query": "amazon rainforest river",
+      "match": []
+    },
+    {
+      "n": 17,
+      "question_query": "blood cells animation",
+      "answer_query": "white blood cell",
+      "match": []
+    },
+    {
+      "n": 18,
+      "question_query": "glowing sea creature",
+      "answer_query": "jellyfish",
+      "match": []
+    },
+    {
+      "n": 19,
+      "question_query": "nobel prize medal",
+      "answer_query": "chemistry lab science",
+      "match": []
+    },
+    {
+      "n": 20,
+      "question_query": "sorting hat",
+      "answer_query": "gryffindor",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "dolphin sleeping",
+      "answer_query": "dolphin swimming",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "south korea flag",
+      "answer_query": "seoul city night",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "golf ball",
+      "answer_query": "golf hole in one",
+      "match": []
+    },
+    {
+      "n": 24,
+      "question_query": "ocean waves",
+      "answer_query": "atlantic ocean waves",
+      "match": []
+    },
+    {
+      "n": 25,
+      "question_query": "emotions cartoon",
+      "answer_query": "inside out joy",
+      "match": []
+    },
+    {
+      "n": 26,
+      "question_query": "coins money",
+      "answer_query": "rupee",
+      "match": []
+    },
+    {
+      "n": 27,
+      "question_query": "sea otter",
+      "answer_query": "sea otters holding hands",
+      "match": []
+    },
+    {
+      "n": 28,
+      "question_query": "fish group swimming",
+      "answer_query": "school of fish",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "old sailing ship",
+      "answer_query": "sailing ship ocean",
+      "match": []
+    },
+    {
+      "n": 30,
+      "question_query": "earth spinning",
+      "answer_query": "earth ocean",
+      "match": []
+    },
+    {
+      "n": 31,
+      "question_query": "germany flag",
+      "answer_query": "brandenburg gate",
+      "match": []
+    },
+    {
+      "n": 32,
+      "question_query": "maths calculator",
+      "answer_query": "number 144",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "coral reef",
+      "answer_query": "coral polyps",
+      "match": []
+    },
+    {
+      "n": 34,
+      "question_query": "canyon",
+      "answer_query": "grand canyon",
+      "match": []
+    },
+    {
+      "n": 35,
+      "question_query": "city of animals cartoon",
+      "answer_query": "zootopia judy hopps",
+      "match": []
+    },
+    {
+      "n": 36,
+      "question_query": "floating on water",
+      "answer_query": "dead sea salt",
+      "match": []
+    },
+    {
+      "n": 37,
+      "question_query": "petri dish",
+      "answer_query": "microscope",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "brazil flag",
+      "answer_query": "brasilia",
+      "match": []
+    },
+    {
+      "n": 39,
+      "question_query": "peter pan flying",
+      "answer_query": "tinker bell",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "antarctica ice",
+      "answer_query": "penguins swimming",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "chess board",
+      "answer_query": "chess bishop",
+      "match": []
+    },
+    {
+      "n": 42,
+      "question_query": "periodic table",
+      "answer_query": "hydrogen",
+      "match": []
+    },
+    {
+      "n": 43,
+      "question_query": "sea turtle",
+      "answer_query": "leatherback turtle",
+      "match": []
+    },
+    {
+      "n": 44,
+      "question_query": "paint mixing",
+      "answer_query": "pink paint",
+      "match": []
+    },
+    {
+      "n": 45,
+      "question_query": "calendar pages",
+      "answer_query": "calendar",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "shark swimming",
+      "answer_query": "shark underwater",
+      "match": []
+    },
+    {
+      "n": 47,
+      "question_query": "fruit basket",
+      "answer_query": "apple",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "castle",
+      "answer_query": "shakespeare book",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "ocean map compass",
+      "answer_query": "submarine",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "globe spinning",
+      "answer_query": "ship sailing globe",
+      "match": []
+    }
+  ]
+}
