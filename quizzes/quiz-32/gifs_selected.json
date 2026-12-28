@@ -437,14 +437,12 @@
    "still": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1YXI0cHJzenlvM3lmMzZnajgxNG5ucXAydHBmZmpxZzV5aWpzcm94cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/niq3335IcJDv7U7ZTF/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "VIbjZ22sUUNDoZPR5b",
-   "user": "naturetonurture",
-   "title": "Lion Toothpaste GIF by Nature to Nurture",
-   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bTRpbHE2ZnAzd3V5Y3p0NjlyOTRpNnNyeGloa251N2cxbWF2amdtaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VIbjZ22sUUNDoZPR5b/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/VIbjZ22sUUNDoZPR5b/giphy.mp4",
-   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1bTRpbHE2ZnAzd3V5Y3p0NjlyOTRpNnNyeGloa251N2cxbWF2amdtaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VIbjZ22sUUNDoZPR5b/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "gV2fohnR201hu",
+   "user": "hoppip",
+   "title": "Art Lion GIF by hoppip",
+   "url": "https://media4.giphy.com/media/v1.Y2lkPTJjZWFhODE1bTRpbHE2ZnAzd3V5Y3p0NjlyOTRpNnNyeGloa251N2cxbWF2amdtaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gV2fohnR201hu/giphy_s.gif"
   }
  },
  {
