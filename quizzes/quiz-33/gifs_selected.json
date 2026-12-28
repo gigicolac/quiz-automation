@@ -222,12 +222,12 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "fTnmUs24FN1ifdqciN",
+   "id": "cdX3CMj1FhGOmGC0wD",
    "user": "",
-   "title": "Nintendo Switch GIF",
-   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1a2oybGhpdDhhOGsyeW9sd3pyc3hjMThsZGgzbmNhcTViN3M5ZXhuNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fTnmUs24FN1ifdqciN/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/fTnmUs24FN1ifdqciN/giphy.mp4",
-   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1a2oybGhpdDhhOGsyeW9sd3pyc3hjMThsZGgzbmNhcTViN3M5ZXhuNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fTnmUs24FN1ifdqciN/giphy_s.gif"
+   "title": "New Horizons Switch GIF",
+   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1a2oybGhpdDhhOGsyeW9sd3pyc3hjMThsZGgzbmNhcTViN3M5ZXhuNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cdX3CMj1FhGOmGC0wD/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/cdX3CMj1FhGOmGC0wD/giphy.mp4",
+   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1a2oybGhpdDhhOGsyeW9sd3pyc3hjMThsZGgzbmNhcTViN3M5ZXhuNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cdX3CMj1FhGOmGC0wD/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
@@ -519,14 +519,12 @@
    "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1Ymg0bHMxNmxvbW9rajU4czhxdXp5OWlhMnE5bzlraGFtODE4N3FxMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/uLrvOymPISi8X6T7ib/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "Eak6sn4IInnv05Xur7",
-   "user": "theinnernette",
-   "title": "Lets Go Dancing GIF by the innernette",
-   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Y2Exc2k4ZzZseXMxaG9wanZkc2FpaDU3cWN5MGlvcG5iZHk5azl3byZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Eak6sn4IInnv05Xur7/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/Eak6sn4IInnv05Xur7/giphy.mp4",
-   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1Y2Exc2k4ZzZseXMxaG9wanZkc2FpaDU3cWN5MGlvcG5iZHk5azl3byZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Eak6sn4IInnv05Xur7/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "cZyDYQ9xHzbUrD2gCT",
+   "user": "leoassassin",
+   "title": "Wario Ware Book GIF",
+   "url": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Y2Exc2k4ZzZseXMxaG9wanZkc2FpaDU3cWN5MGlvcG5iZHk5azl3byZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cZyDYQ9xHzbUrD2gCT/giphy_s.gif"
   }
  },
  {
