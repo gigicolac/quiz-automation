@@ -314,7 +314,7 @@
     {
       "n": 48,
       "question_query": "castle",
-      "answer_query": "theatre curtains stage",
+      "answer_query": "cartoon skull",
       "match": [],
       "question_pick": "5zciGdyLq9ERi"
     },
@@ -323,7 +323,8 @@
       "question_query": "ocean map compass",
       "answer_query": "submarine",
       "match": [],
-      "answer_pick": "HS0DVKgO7oehW"
+      "answer_pick": "HS0DVKgO7oehW",
+      "question_pick": "0lpZv5PFXBHlMlzPEK"
     },
     {
       "n": 50,
