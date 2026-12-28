@@ -1063,14 +1063,12 @@
    "url": "https://media0.giphy.com/media/v1.Y2lkPTJjZWFhODE1bmxscWhvYzV3dWc0Zjd2YWxlbW01Y3c3enZrd3M4dWk2a2h2NzZweSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5zciGdyLq9ERi/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "wekQgpyDb45AOV5iad",
-   "user": "datrevorphillips",
-   "title": "Tuff Reset GIF",
-   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1eGRyNDd0dHRtdnhtZWhzZ2hma3kzZzliYWkzdW5wZHE3ZHQzZXJ0ZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wekQgpyDb45AOV5iad/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/wekQgpyDb45AOV5iad/giphy.mp4",
-   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1eGRyNDd0dHRtdnhtZWhzZ2hma3kzZzliYWkzdW5wZHE3ZHQzZXJ0ZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wekQgpyDb45AOV5iad/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "KTIGPDW7TL7IA",
+   "user": "g1ft3d",
+   "title": "Skull Watercolor GIF by G1ft3d",
+   "url": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1eGRyNDd0dHRtdnhtZWhzZ2hma3kzZzliYWkzdW5wZHE3ZHQzZXJ0ZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KTIGPDW7TL7IA/giphy_s.gif"
   }
  },
  {
