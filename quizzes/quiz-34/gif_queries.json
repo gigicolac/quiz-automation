@@ -1,0 +1,305 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "umbrella rain",
+      "answer_query": "umbrella spinning",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "electric guitar",
+      "answer_query": "rock band stage lights",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "tv studio retro",
+      "answer_query": "mickey mouse ears",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "waving goodbye cartoon",
+      "answer_query": "puppet strings",
+      "match": []
+    },
+    {
+      "n": 5,
+      "question_query": "basketball hoop",
+      "answer_query": "high school musical",
+      "match": []
+    },
+    {
+      "n": 6,
+      "question_query": "party confetti",
+      "answer_query": "party dance lights",
+      "match": []
+    },
+    {
+      "n": 7,
+      "question_query": "swamp",
+      "answer_query": "shrek",
+      "match": []
+    },
+    {
+      "n": 8,
+      "question_query": "blonde wig",
+      "answer_query": "microphone sparkle",
+      "match": []
+    },
+    {
+      "n": 9,
+      "question_query": "disco ball",
+      "answer_query": "dance floor lights",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "highway road trip",
+      "answer_query": "lightning mcqueen",
+      "match": []
+    },
+    {
+      "n": 11,
+      "question_query": "crown",
+      "answer_query": "fireworks concert",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "broken heart cartoon",
+      "answer_query": "trophy",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "greek island",
+      "answer_query": "greece island sea",
+      "match": []
+    },
+    {
+      "n": 14,
+      "question_query": "australia flag",
+      "answer_query": "sparkle star",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "three stars",
+      "answer_query": "golden stars",
+      "match": []
+    },
+    {
+      "n": 16,
+      "question_query": "polaroid camera",
+      "answer_query": "polaroid photo shake",
+      "match": []
+    },
+    {
+      "n": 17,
+      "question_query": "spiral",
+      "answer_query": "download progress bar",
+      "match": []
+    },
+    {
+      "n": 18,
+      "question_query": "potion bottle",
+      "answer_query": "green potion",
+      "match": []
+    },
+    {
+      "n": 19,
+      "question_query": "skateboard",
+      "answer_query": "skateboard trick",
+      "match": []
+    },
+    {
+      "n": 20,
+      "question_query": "fairy tale castle",
+      "answer_query": "new york city",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "snowflakes",
+      "answer_query": "night sky stars",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "colombia flag",
+      "answer_query": "maracas",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "sunshine",
+      "answer_query": "ireland flag",
+      "match": []
+    },
+    {
+      "n": 24,
+      "question_query": "dj turntable",
+      "answer_query": "headphones music",
+      "match": []
+    },
+    {
+      "n": 25,
+      "question_query": "penguin dancing",
+      "answer_query": "tap dancing penguin",
+      "match": []
+    },
+    {
+      "n": 26,
+      "question_query": "pocket",
+      "answer_query": "ipod click wheel",
+      "match": []
+    },
+    {
+      "n": 27,
+      "question_query": "football crowd stadium",
+      "answer_query": "red and white stripes",
+      "match": []
+    },
+    {
+      "n": 28,
+      "question_query": "red heart",
+      "answer_query": "heart beating",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "scotland flag",
+      "answer_query": "top hat",
+      "match": []
+    },
+    {
+      "n": 30,
+      "question_query": "piano keys",
+      "answer_query": "piano playing",
+      "match": []
+    },
+    {
+      "n": 31,
+      "question_query": "earphones",
+      "answer_query": "white earbuds",
+      "match": []
+    },
+    {
+      "n": 32,
+      "question_query": "frog",
+      "answer_query": "trumpet jazz",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "acoustic guitar",
+      "answer_query": "white t-shirt",
+      "match": []
+    },
+    {
+      "n": 34,
+      "question_query": "radio",
+      "answer_query": "old radio",
+      "match": []
+    },
+    {
+      "n": 35,
+      "question_query": "spider web",
+      "answer_query": "spiderman cartoon",
+      "match": []
+    },
+    {
+      "n": 36,
+      "question_query": "pink hair",
+      "answer_query": "pink glitter",
+      "match": []
+    },
+    {
+      "n": 37,
+      "question_query": "golden trophy",
+      "answer_query": "record sales gold disc",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "sparkle",
+      "answer_query": "bananas",
+      "match": []
+    },
+    {
+      "n": 39,
+      "question_query": "hawaii beach",
+      "answer_query": "stitch",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "empty street night",
+      "answer_query": "green heart",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "christmas lights",
+      "answer_query": "microphone",
+      "match": []
+    },
+    {
+      "n": 42,
+      "question_query": "monkey",
+      "answer_query": "monkey cartoon",
+      "match": []
+    },
+    {
+      "n": 43,
+      "question_query": "rose",
+      "answer_query": "rose petals",
+      "match": []
+    },
+    {
+      "n": 44,
+      "question_query": "play button",
+      "answer_query": "zoo elephant",
+      "match": []
+    },
+    {
+      "n": 45,
+      "question_query": "music notes",
+      "answer_query": "musical notes",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "dance moves cartoon",
+      "answer_query": "dance floor",
+      "match": []
+    },
+    {
+      "n": 47,
+      "question_query": "campfire",
+      "answer_query": "camping guitar",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "jet plane",
+      "answer_query": "melbourne",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "award trophy",
+      "answer_query": "stage spotlight",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "parachute",
+      "answer_query": "parachute landing",
+      "match": []
+    }
+  ]
+}
