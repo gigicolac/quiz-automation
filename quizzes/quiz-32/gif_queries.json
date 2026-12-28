@@ -58,7 +58,8 @@
       "question_query": "usa flag waving",
       "answer_query": "eagle soaring",
       "match": [],
-      "question_pick": "TJexhI7yg05uy4YtE4"
+      "question_pick": "TJexhI7yg05uy4YtE4",
+      "answer_pick": "8K32zXBZpcouc"
     },
     {
       "n": 10,
@@ -128,8 +129,9 @@
     {
       "n": 20,
       "question_query": "wizard hat magic",
-      "answer_query": "lion crest red gold",
-      "match": []
+      "answer_query": "cartoon lion roar",
+      "match": [],
+      "question_pick": "niq3335IcJDv7U7ZTF"
     },
     {
       "n": 21,
@@ -149,7 +151,8 @@
       "question_query": "golf ball",
       "answer_query": "golf ball rolling into hole",
       "match": [],
-      "question_pick": "fxOkhf5sUiK5ST3gWC"
+      "question_pick": "fxOkhf5sUiK5ST3gWC",
+      "answer_pick": "LUmXhUf4luWis"
     },
     {
       "n": 24,
@@ -187,7 +190,8 @@
       "n": 29,
       "question_query": "old sailing ship",
       "answer_query": "old sailing ship cartoon",
-      "match": []
+      "match": [],
+      "answer_pick": "AOrWQWetparetFdclw"
     },
     {
       "n": 30,
@@ -200,7 +204,8 @@
       "question_query": "germany flag",
       "answer_query": "berlin tv tower",
       "match": [],
-      "question_pick": "vqOJzUnIFkOGcnCB8J"
+      "question_pick": "vqOJzUnIFkOGcnCB8J",
+      "answer_pick": "l0HUiKYLMRdJUZk88"
     },
     {
       "n": 32,
