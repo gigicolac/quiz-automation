@@ -1,0 +1,305 @@
+{
+  "allow_branded": false,
+  "queries": [
+    {
+      "n": 1,
+      "question_query": "mario jump",
+      "answer_query": "super mario",
+      "match": []
+    },
+    {
+      "n": 2,
+      "question_query": "angry birds",
+      "answer_query": "angry birds slingshot",
+      "match": []
+    },
+    {
+      "n": 3,
+      "question_query": "sonic the hedgehog running",
+      "answer_query": "sonic blue",
+      "match": []
+    },
+    {
+      "n": 4,
+      "question_query": "legend of zelda",
+      "answer_query": "link zelda",
+      "match": []
+    },
+    {
+      "n": 5,
+      "question_query": "green dinosaur cartoon",
+      "answer_query": "yoshi",
+      "match": []
+    },
+    {
+      "n": 6,
+      "question_query": "mario kart",
+      "answer_query": "super mario bros movie",
+      "match": []
+    },
+    {
+      "n": 7,
+      "question_query": "among us",
+      "answer_query": "among us impostor",
+      "match": []
+    },
+    {
+      "n": 8,
+      "question_query": "pac man",
+      "answer_query": "pac man ghosts",
+      "match": []
+    },
+    {
+      "n": 9,
+      "question_query": "banana peel slip",
+      "answer_query": "mario kart",
+      "match": []
+    },
+    {
+      "n": 10,
+      "question_query": "electric spark",
+      "answer_query": "pikachu",
+      "match": []
+    },
+    {
+      "n": 11,
+      "question_query": "island village cartoon",
+      "answer_query": "animal crossing",
+      "match": []
+    },
+    {
+      "n": 12,
+      "question_query": "arcade machine",
+      "answer_query": "wreck it ralph",
+      "match": []
+    },
+    {
+      "n": 13,
+      "question_query": "fire breathing dragon cartoon",
+      "answer_query": "bowser",
+      "match": []
+    },
+    {
+      "n": 14,
+      "question_query": "gold coins",
+      "answer_query": "roblox",
+      "match": []
+    },
+    {
+      "n": 15,
+      "question_query": "video game controller",
+      "answer_query": "playstation controller",
+      "match": []
+    },
+    {
+      "n": 16,
+      "question_query": "magnifying glass",
+      "answer_query": "pikachu detective hat",
+      "match": []
+    },
+    {
+      "n": 17,
+      "question_query": "ghost cartoon",
+      "answer_query": "pac man ghosts",
+      "match": []
+    },
+    {
+      "n": 18,
+      "question_query": "fox cartoon",
+      "answer_query": "tails sonic",
+      "match": []
+    },
+    {
+      "n": 19,
+      "question_query": "pink ball bounce",
+      "answer_query": "kirby",
+      "match": []
+    },
+    {
+      "n": 20,
+      "question_query": "drawing redesign",
+      "answer_query": "sonic running",
+      "match": []
+    },
+    {
+      "n": 21,
+      "question_query": "fantasy castle",
+      "answer_query": "hyrule castle",
+      "match": []
+    },
+    {
+      "n": 22,
+      "question_query": "pixel blocks",
+      "answer_query": "minecraft",
+      "match": []
+    },
+    {
+      "n": 23,
+      "question_query": "racing car cartoon",
+      "answer_query": "mario kart blue shell",
+      "match": []
+    },
+    {
+      "n": 24,
+      "question_query": "letter w",
+      "answer_query": "wario",
+      "match": []
+    },
+    {
+      "n": 25,
+      "question_query": "sword in stone",
+      "answer_query": "master sword",
+      "match": []
+    },
+    {
+      "n": 26,
+      "question_query": "playing cards",
+      "answer_query": "nintendo",
+      "match": []
+    },
+    {
+      "n": 27,
+      "question_query": "neon grid",
+      "answer_query": "tron light cycle",
+      "match": []
+    },
+    {
+      "n": 28,
+      "question_query": "cherries",
+      "answer_query": "pac man cherry",
+      "match": []
+    },
+    {
+      "n": 29,
+      "question_query": "minecraft",
+      "answer_query": "minecraft enderman",
+      "match": []
+    },
+    {
+      "n": 30,
+      "question_query": "gorilla cartoon",
+      "answer_query": "bananas",
+      "match": []
+    },
+    {
+      "n": 31,
+      "question_query": "pipe wrench",
+      "answer_query": "mario pipe",
+      "match": []
+    },
+    {
+      "n": 32,
+      "question_query": "red bird cartoon",
+      "answer_query": "angry birds movie",
+      "match": []
+    },
+    {
+      "n": 33,
+      "question_query": "red ghost",
+      "answer_query": "pac man blinky",
+      "match": []
+    },
+    {
+      "n": 34,
+      "question_query": "coin collect",
+      "answer_query": "mario coin",
+      "match": []
+    },
+    {
+      "n": 35,
+      "question_query": "farm cartoon",
+      "answer_query": "stardew valley",
+      "match": []
+    },
+    {
+      "n": 36,
+      "question_query": "pac man",
+      "answer_query": "pac man arcade",
+      "match": []
+    },
+    {
+      "n": 37,
+      "question_query": "space invaders",
+      "answer_query": "pixel art",
+      "match": []
+    },
+    {
+      "n": 38,
+      "question_query": "red echidna",
+      "answer_query": "knuckles sonic",
+      "match": []
+    },
+    {
+      "n": 39,
+      "question_query": "lava",
+      "answer_query": "minecraft nether portal",
+      "match": []
+    },
+    {
+      "n": 40,
+      "question_query": "dark wizard cartoon",
+      "answer_query": "ganon",
+      "match": []
+    },
+    {
+      "n": 41,
+      "question_query": "ink splash",
+      "answer_query": "splatoon",
+      "match": []
+    },
+    {
+      "n": 42,
+      "question_query": "mushroom",
+      "answer_query": "toad mario",
+      "match": []
+    },
+    {
+      "n": 43,
+      "question_query": "gold ring",
+      "answer_query": "sonic rings",
+      "match": []
+    },
+    {
+      "n": 44,
+      "question_query": "tetris",
+      "answer_query": "tetris line clear",
+      "match": []
+    },
+    {
+      "n": 45,
+      "question_query": "fairy glowing",
+      "answer_query": "ocarina of time",
+      "match": []
+    },
+    {
+      "n": 46,
+      "question_query": "shih tzu",
+      "answer_query": "isabelle animal crossing",
+      "match": []
+    },
+    {
+      "n": 47,
+      "question_query": "yellow circle",
+      "answer_query": "pac man",
+      "match": []
+    },
+    {
+      "n": 48,
+      "question_query": "egg cartoon",
+      "answer_query": "dr eggman",
+      "match": []
+    },
+    {
+      "n": 49,
+      "question_query": "golden triangle",
+      "answer_query": "triforce",
+      "match": []
+    },
+    {
+      "n": 50,
+      "question_query": "ping pong",
+      "answer_query": "pong game",
+      "match": []
+    }
+  ]
+}
