@@ -1,8 +1,8 @@
 {
   "status": "success",
-  "release_tag": "quiz-34-preview-92",
-  "source_commit": "5ba559da703385395cfcfac072ea93fd54d6a323",
-  "run_id": "52402359748",
+  "release_tag": "quiz-34-preview-94",
+  "source_commit": "f83ea6ba4aa9cf79816c08264ded5659f81b821c",
+  "run_id": "52428239859",
   "tts": "chatterbox",
   "report": {
     "quiz": "quiz-34",
@@ -844,187 +844,187 @@
       {
         "kind": "A",
         "start": 531.37,
-        "end": 535.27
+        "end": 536.4
       },
       {
         "kind": "Q",
-        "start": 535.27,
-        "end": 546.3
+        "start": 536.4,
+        "end": 547.43
       },
       {
         "kind": "A",
-        "start": 546.3,
-        "end": 551.3
+        "start": 547.43,
+        "end": 552.43
       },
       {
         "kind": "Q",
-        "start": 551.3,
-        "end": 562.33
+        "start": 552.43,
+        "end": 563.47
       },
       {
         "kind": "A",
-        "start": 562.33,
-        "end": 567.33
+        "start": 563.47,
+        "end": 568.47
       },
       {
         "kind": "Q",
-        "start": 567.33,
-        "end": 578.37
+        "start": 568.47,
+        "end": 579.5
       },
       {
         "kind": "A",
-        "start": 578.37,
-        "end": 580.67
+        "start": 579.5,
+        "end": 581.8
       },
       {
         "kind": "Q",
-        "start": 580.67,
-        "end": 591.7
+        "start": 581.8,
+        "end": 592.83
       },
       {
         "kind": "A",
-        "start": 591.7,
-        "end": 606.7
+        "start": 592.83,
+        "end": 607.83
       },
       {
         "kind": "Q",
-        "start": 606.7,
-        "end": 617.73
+        "start": 607.83,
+        "end": 618.87
       },
       {
         "kind": "A",
-        "start": 617.73,
-        "end": 665.97
+        "start": 618.87,
+        "end": 667.1
       },
       {
         "kind": "Q",
-        "start": 665.97,
-        "end": 680.37
+        "start": 667.1,
+        "end": 681.5
       },
       {
         "kind": "A",
-        "start": 680.37,
-        "end": 683.53
+        "start": 681.5,
+        "end": 684.67
       },
       {
         "kind": "Q",
-        "start": 683.53,
-        "end": 694.57
+        "start": 684.67,
+        "end": 695.7
       },
       {
         "kind": "A",
-        "start": 694.57,
-        "end": 696.73
+        "start": 695.7,
+        "end": 697.87
       },
       {
         "kind": "Q",
-        "start": 696.73,
-        "end": 707.77
+        "start": 697.87,
+        "end": 708.9
       },
       {
         "kind": "A",
-        "start": 707.77,
-        "end": 712.77
+        "start": 708.9,
+        "end": 713.9
       },
       {
         "kind": "Q",
-        "start": 712.77,
-        "end": 723.8
+        "start": 713.9,
+        "end": 724.93
       },
       {
         "kind": "A",
-        "start": 723.8,
-        "end": 728.8
+        "start": 724.93,
+        "end": 729.93
       },
       {
         "kind": "Q",
-        "start": 728.8,
-        "end": 739.83
+        "start": 729.93,
+        "end": 740.97
       },
       {
         "kind": "A",
-        "start": 739.83,
-        "end": 742.37
+        "start": 740.97,
+        "end": 743.5
       },
       {
         "kind": "Q",
-        "start": 742.37,
-        "end": 753.4
+        "start": 743.5,
+        "end": 754.53
       },
       {
         "kind": "A",
-        "start": 753.4,
-        "end": 757.53
+        "start": 754.53,
+        "end": 758.67
       },
       {
         "kind": "Q",
-        "start": 757.53,
-        "end": 768.57
+        "start": 758.67,
+        "end": 769.7
       },
       {
         "kind": "A",
-        "start": 768.57,
-        "end": 771.0
+        "start": 769.7,
+        "end": 772.13
       },
       {
         "kind": "Q",
-        "start": 771.0,
-        "end": 782.03
+        "start": 772.13,
+        "end": 783.17
       },
       {
         "kind": "A",
-        "start": 782.03,
-        "end": 787.03
+        "start": 783.17,
+        "end": 788.17
       },
       {
         "kind": "Q",
-        "start": 787.03,
-        "end": 798.07
+        "start": 788.17,
+        "end": 799.2
       },
       {
         "kind": "A",
-        "start": 798.07,
-        "end": 800.67
+        "start": 799.2,
+        "end": 801.8
       },
       {
         "kind": "Q",
-        "start": 800.67,
-        "end": 811.7
+        "start": 801.8,
+        "end": 812.83
       },
       {
         "kind": "A",
-        "start": 811.7,
-        "end": 826.37
+        "start": 812.83,
+        "end": 827.5
       },
       {
         "kind": "Q",
-        "start": 826.37,
-        "end": 837.4
+        "start": 827.5,
+        "end": 838.53
       },
       {
         "kind": "A",
-        "start": 837.4,
-        "end": 840.47
+        "start": 838.53,
+        "end": 841.6
       },
       {
         "kind": "Q",
-        "start": 840.47,
-        "end": 851.5
+        "start": 841.6,
+        "end": 852.63
       },
       {
         "kind": "A",
-        "start": 851.5,
-        "end": 856.5
+        "start": 852.63,
+        "end": 857.63
       },
       {
         "kind": "Q",
-        "start": 856.5,
-        "end": 867.53
+        "start": 857.63,
+        "end": 868.67
       },
       {
         "kind": "A",
-        "start": 867.53,
-        "end": 875.33
+        "start": 868.67,
+        "end": 876.47
       }
     ],
     "levels_db": {
@@ -1049,5 +1049,5 @@
       "q50: no buzzer in the Canva audio; reused q37's"
     ]
   },
-  "log_tail": "pling:  14%|█▍        | 140/1000 [00:14<01:30,  9.46it/s]\rSampling:  14%|█▍        | 141/1000 [00:14<01:30,  9.48it/s]\rSampling:  14%|█▍        | 142/1000 [00:14<01:30,  9.47it/s]\rSampling:  14%|█▍        | 143/1000 [00:14<01:30,  9.51it/s]\rSampling:  14%|█▍        | 144/1000 [00:14<01:29,  9.52it/s]\rSampling:  14%|█▍        | 145/1000 [00:14<01:29,  9.54it/s]\rSampling:  15%|█▍        | 146/1000 [00:14<01:29,  9.52it/s]\rSampling:  15%|█▍        | 147/1000 [00:14<01:29,  9.52it/s]\rSampling:  15%|█▍        | 148/1000 [00:15<01:30,  9.46it/s]\rSampling:  15%|█▍        | 149/1000 [00:15<01:30,  9.45it/s]\rSampling:  15%|█▌        | 150/1000 [00:15<01:29,  9.46it/s]\rSampling:  15%|█▌        | 151/1000 [00:15<01:29,  9.45it/s]\rSampling:  15%|█▌        | 152/1000 [00:15<01:30,  9.40it/s]\rSampling:  15%|█▌        | 153/1000 [00:15<01:30,  9.41it/s]\rSampling:  15%|█▌        | 154/1000 [00:15<01:29,  9.44it/s]\rSampling:  16%|█▌        | 155/1000 [00:15<01:29,  9.43it/s]\rSampling:  16%|█▌        | 155/1000 [00:15<01:26,  9.82it/s]\n  voice 103/106 outro1: And that's the end of the quiz! How did you go?\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n\rSampling:   0%|          | 0/1000 [00:00<?, ?it/s]\rSampling:   0%|          | 2/1000 [00:00<01:35, 10.50it/s]\rSampling:   0%|          | 4/1000 [00:00<01:35, 10.46it/s]\rSampling:   1%|          | 6/1000 [00:00<01:34, 10.47it/s]\rSampling:   1%|          | 8/1000 [00:00<01:34, 10.51it/s]\rSampling:   1%|          | 10/1000 [00:00<01:34, 10.52it/s]\rSampling:   1%|          | 12/1000 [00:01<01:33, 10.52it/s]\rSampling:   1%|▏         | 14/1000 [00:01<01:33, 10.51it/s]\rSampling:   2%|▏         | 16/1000 [00:01<01:33, 10.49it/s]\rSampling:   2%|▏         | 18/1000 [00:01<01:33, 10.48it/s]\rSampling:   2%|▏         | 20/1000 [00:01<01:33, 10.48it/s]\rSampling:   2%|▏         | 22/1000 [00:02<01:33, 10.48it/s]\rSampling:   2%|▏         | 24/1000 [00:02<01:33, 10.44it/s]\rSampling:   3%|▎         | 26/1000 [00:02<01:33, 10.41it/s]\rSampling:   3%|▎         | 28/1000 [00:02<01:33, 10.34it/s]\rSampling:   3%|▎         | 30/1000 [00:02<01:34, 10.28it/s]\rSampling:   3%|▎         | 32/1000 [00:03<01:33, 10.34it/s]\rSampling:   3%|▎         | 34/1000 [00:03<01:33, 10.35it/s]\rSampling:   4%|▎         | 36/1000 [00:03<01:32, 10.37it/s]\rSampling:   4%|▍         | 38/1000 [00:03<01:32, 10.35it/s]\rSampling:   4%|▍         | 40/1000 [00:03<01:32, 10.34it/s]\rSampling:   4%|▍         | 42/1000 [00:04<01:32, 10.32it/s]\rSampling:   4%|▍         | 44/1000 [00:04<01:32, 10.32it/s]\rSampling:   5%|▍         | 46/1000 [00:04<01:32, 10.32it/s]\rSampling:   5%|▍         | 48/1000 [00:04<01:32, 10.29it/s]\rSampling:   5%|▌         | 50/1000 [00:04<01:33, 10.16it/s]\rSampling:   5%|▌         | 52/1000 [00:05<01:33, 10.17it/s]\rSampling:   5%|▌         | 54/1000 [00:05<01:32, 10.18it/s]\rSampling:   6%|▌         | 56/1000 [00:05<01:32, 10.20it/s]\rSampling:   6%|▌         | 58/1000 [00:05<01:32, 10.20it/s]\rSampling:   6%|▌         | 60/1000 [00:05<01:32, 10.18it/s]\rSampling:   6%|▌         | 62/1000 [00:06<01:32, 10.12it/s]\rSampling:   6%|▋         | 64/1000 [00:06<01:32, 10.12it/s]\rSampling:   7%|▋         | 66/1000 [00:06<01:32, 10.08it/s]\rSampling:   7%|▋         | 68/1000 [00:06<01:32, 10.07it/s]\rSampling:   7%|▋         | 70/1000 [00:06<01:32, 10.05it/s]\rSampling:   7%|▋         | 72/1000 [00:07<01:33,  9.90it/s]\rSampling:   7%|▋         | 73/1000 [00:07<01:33,  9.89it/s]\rSampling:   8%|▊         | 75/1000 [00:07<01:32,  9.95it/s]\rSampling:   8%|▊         | 77/1000 [00:07<01:32, 10.01it/s]\rSampling:   8%|▊         | 79/1000 [00:07<01:32, 10.01it/s]\rSampling:   8%|▊         | 81/1000 [00:07<01:31, 10.03it/s]\rSampling:   8%|▊         | 83/1000 [00:08<01:31, 10.00it/s]\rSampling:   8%|▊         | 84/1000 [00:08<01:32,  9.95it/s]\rSampling:   8%|▊         | 85/1000 [00:08<01:32,  9.94it/s]\rSampling:   9%|▊         | 86/1000 [00:08<01:31,  9.94it/s]\rSampling:   9%|▊         | 87/1000 [00:08<01:31,  9.95it/s]\rSampling:   9%|▊         | 87/1000 [00:08<01:29, 10.22it/s]\n  voice 104/106 outro2: Drop your score in the comments below.\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n\rSampling:   0%|          | 0/1000 [00:00<?, ?it/s]\rSampling:   0%|          | 2/1000 [00:00<01:34, 10.55it/s]\rSampling:   0%|          | 4/1000 [00:00<01:33, 10.64it/s]\rSampling:   1%|          | 6/1000 [00:00<01:33, 10.58it/s]\rSampling:   1%|          | 8/1000 [00:00<01:33, 10.60it/s]\rSampling:   1%|          | 10/1000 [00:00<01:33, 10.60it/s]\rSampling:   1%|          | 12/1000 [00:01<01:33, 10.54it/s]\rSampling:   1%|▏         | 14/1000 [00:01<01:33, 10.53it/s]\rSampling:   2%|▏         | 16/1000 [00:01<01:33, 10.50it/s]\rSampling:   2%|▏         | 18/1000 [00:01<01:33, 10.49it/s]\rSampling:   2%|▏         | 20/1000 [00:01<01:33, 10.50it/s]\rSampling:   2%|▏         | 22/1000 [00:02<01:33, 10.44it/s]\rSampling:   2%|▏         | 24/1000 [00:02<01:33, 10.38it/s]\rSampling:   3%|▎         | 26/1000 [00:02<01:33, 10.41it/s]\rSampling:   3%|▎         | 28/1000 [00:02<01:33, 10.42it/s]\rSampling:   3%|▎         | 30/1000 [00:02<01:33, 10.42it/s]\rSampling:   3%|▎         | 32/1000 [00:03<01:33, 10.39it/s]\rSampling:   3%|▎         | 34/1000 [00:03<01:33, 10.38it/s]\rSampling:   4%|▎         | 36/1000 [00:03<01:32, 10.40it/s]\rSampling:   4%|▍         | 38/1000 [00:03<01:32, 10.39it/s]\rSampling:   4%|▍         | 40/1000 [00:03<01:32, 10.41it/s]\rSampling:   4%|▍         | 42/1000 [00:04<01:32, 10.40it/s]\rSampling:   4%|▍         | 44/1000 [00:04<01:32, 10.36it/s]\rSampling:   5%|▍         | 46/1000 [00:04<01:32, 10.34it/s]\rSampling:   5%|▍         | 48/1000 [00:04<01:31, 10.35it/s]\rSampling:   5%|▌         | 50/1000 [00:04<01:31, 10.36it/s]\rSampling:   5%|▌         | 52/1000 [00:04<01:31, 10.36it/s]\rSampling:   5%|▌         | 54/1000 [00:05<01:31, 10.31it/s]\rSampling:   6%|▌         | 56/1000 [00:05<01:31, 10.27it/s]\rSampling:   6%|▌         | 58/1000 [00:05<01:32, 10.20it/s]\rSampling:   6%|▌         | 59/1000 [00:05<01:30, 10.40it/s]\n  voice 105/106 outro3: If you enjoyed it, give this video a like and hit subscribe \n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n\rSampling:   0%|          | 0/1000 [00:00<?, ?it/s]\rSampling:   0%|          | 2/1000 [00:00<01:36, 10.34it/s]\rSampling:   0%|          | 4/1000 [00:00<01:35, 10.40it/s]\rSampling:   1%|          | 6/1000 [00:00<01:35, 10.41it/s]\rSampling:   1%|          | 8/1000 [00:00<01:36, 10.25it/s]\rSampling:   1%|          | 10/1000 [00:00<01:35, 10.33it/s]\rSampling:   1%|          | 12/1000 [00:01<01:35, 10.33it/s]\rSampling:   1%|▏         | 14/1000 [00:01<01:35, 10.31it/s]\rSampling:   2%|▏         | 16/1000 [00:01<01:35, 10.29it/s]\rSampling:   2%|▏         | 18/1000 [00:01<01:35, 10.25it/s]\rSampling:   2%|▏         | 20/1000 [00:01<01:36, 10.18it/s]\rSampling:   2%|▏         | 22/1000 [00:02<01:35, 10.20it/s]\rSampling:   2%|▏         | 24/1000 [00:02<01:35, 10.19it/s]\rSampling:   3%|▎         | 26/1000 [00:02<01:35, 10.18it/s]\rSampling:   3%|▎         | 28/1000 [00:02<01:35, 10.17it/s]\rSampling:   3%|▎         | 30/1000 [00:02<01:36, 10.01it/s]\rSampling:   3%|▎         | 32/1000 [00:03<01:36, 10.06it/s]\rSampling:   3%|▎         | 34/1000 [00:03<01:35, 10.10it/s]\rSampling:   4%|▎         | 36/1000 [00:03<01:35, 10.13it/s]\rSampling:   4%|▍         | 38/1000 [00:03<01:34, 10.13it/s]\rSampling:   4%|▍         | 40/1000 [00:03<01:34, 10.13it/s]\rSampling:   4%|▍         | 42/1000 [00:04<01:34, 10.13it/s]\rSampling:   4%|▍         | 44/1000 [00:04<01:34, 10.13it/s]\rSampling:   5%|▍         | 46/1000 [00:04<01:34, 10.12it/s]\rSampling:   5%|▍         | 48/1000 [00:04<01:34, 10.12it/s]\rSampling:   5%|▌         | 50/1000 [00:04<01:33, 10.11it/s]\rSampling:   5%|▌         | 52/1000 [00:05<01:35,  9.95it/s]\rSampling:   5%|▌         | 54/1000 [00:05<01:34,  9.97it/s]\rSampling:   6%|▌         | 55/1000 [00:05<01:34,  9.96it/s]\rSampling:   6%|▌         | 56/1000 [00:05<01:34,  9.95it/s]\rSampling:   6%|▌         | 57/1000 [00:05<01:34,  9.94it/s]\rSampling:   6%|▌         | 58/1000 [00:05<01:34,  9.93it/s]\rSampling:   6%|▌         | 59/1000 [00:05<01:34,  9.92it/s]\rSampling:   6%|▌         | 60/1000 [00:05<01:34,  9.93it/s]\rSampling:   6%|▌         | 62/1000 [00:06<01:34,  9.97it/s]\rSampling:   6%|▋         | 63/1000 [00:06<01:34,  9.95it/s]\rSampling:   6%|▋         | 64/1000 [00:06<01:34,  9.93it/s]\rSampling:   7%|▋         | 66/1000 [00:06<01:33,  9.97it/s]\rSampling:   7%|▋         | 67/1000 [00:06<01:33,  9.96it/s]\rSampling:   7%|▋         | 68/1000 [00:06<01:33,  9.96it/s]\rSampling:   7%|▋         | 69/1000 [00:06<01:33,  9.95it/s]\rSampling:   7%|▋         | 70/1000 [00:06<01:33,  9.94it/s]\rSampling:   7%|▋         | 71/1000 [00:07<01:33,  9.93it/s]\rSampling:   7%|▋         | 72/1000 [00:07<01:33,  9.89it/s]\rSampling:   7%|▋         | 73/1000 [00:07<01:34,  9.85it/s]\rSampling:   7%|▋         | 74/1000 [00:07<01:34,  9.76it/s]\rSampling:   8%|▊         | 75/1000 [00:07<01:34,  9.80it/s]\rSampling:   8%|▊         | 76/1000 [00:07<01:34,  9.79it/s]\rSampling:   8%|▊         | 77/1000 [00:07<01:33,  9.83it/s]\rSampling:   8%|▊         | 78/1000 [00:07<01:33,  9.81it/s]\rSampling:   8%|▊         | 79/1000 [00:07<01:33,  9.84it/s]\rSampling:   8%|▊         | 81/1000 [00:08<01:32,  9.92it/s]\rSampling:   8%|▊         | 82/1000 [00:08<01:32,  9.92it/s]\rSampling:   8%|▊         | 84/1000 [00:08<01:32,  9.90it/s]\rSampling:   8%|▊         | 85/1000 [00:08<01:32,  9.88it/s]\rSampling:   9%|▊         | 86/1000 [00:08<01:32,  9.89it/s]\rSampling:   9%|▊         | 87/1000 [00:08<01:32,  9.85it/s]\rSampling:   9%|▉         | 88/1000 [00:08<01:32,  9.88it/s]\rSampling:   9%|▉         | 89/1000 [00:08<01:32,  9.85it/s]\rSampling:   9%|▉         | 90/1000 [00:08<01:32,  9.88it/s]\rSampling:   9%|▉         | 91/1000 [00:09<01:31,  9.89it/s]\rSampling:   9%|▉         | 92/1000 [00:09<01:31,  9.90it/s]\rSampling:   9%|▉         | 93/1000 [00:09<01:31,  9.90it/s]\rSampling:   9%|▉         | 94/1000 [00:09<01:31,  9.87it/s]\rSampling:  10%|▉         | 95/1000 [00:09<01:32,  9.79it/s]\rSampling:  10%|▉         | 96/1000 [00:09<01:32,  9.75it/s]\rSampling:  10%|▉         | 97/1000 [00:09<01:32,  9.79it/s]\rSampling:  10%|▉         | 98/1000 [00:09<01:31,  9.83it/s]\rSampling:  10%|▉         | 99/1000 [00:09<01:31,  9.81it/s]\rSampling:  10%|█         | 100/1000 [00:09<01:31,  9.83it/s]\rSampling:  10%|█         | 101/1000 [00:10<01:31,  9.81it/s]\rSampling:  10%|█         | 102/1000 [00:10<01:31,  9.82it/s]\rSampling:  10%|█         | 103/1000 [00:10<01:31,  9.82it/s]\rSampling:  10%|█         | 104/1000 [00:10<01:31,  9.78it/s]\rSampling:  10%|█         | 105/1000 [00:10<01:31,  9.79it/s]\rSampling:  11%|█         | 106/1000 [00:10<01:31,  9.72it/s]\rSampling:  11%|█         | 107/1000 [00:10<01:32,  9.70it/s]\rSampling:  11%|█         | 108/1000 [00:10<01:31,  9.74it/s]\rSampling:  11%|█         | 109/1000 [00:10<01:31,  9.73it/s]\rSampling:  11%|█         | 110/1000 [00:11<01:31,  9.74it/s]\rSampling:  11%|█         | 111/1000 [00:11<01:31,  9.75it/s]\rSampling:  11%|█         | 112/1000 [00:11<01:31,  9.75it/s]\rSampling:  11%|█▏        | 113/1000 [00:11<01:31,  9.73it/s]\rSampling:  11%|█▏        | 114/1000 [00:11<01:31,  9.69it/s]\rSampling:  12%|█▏        | 115/1000 [00:11<01:31,  9.69it/s]\rSampling:  12%|█▏        | 116/1000 [00:11<01:31,  9.69it/s]\rSampling:  12%|█▏        | 117/1000 [00:11<01:31,  9.62it/s]\rSampling:  12%|█▏        | 118/1000 [00:11<01:31,  9.62it/s]\rSampling:  12%|█▏        | 119/1000 [00:11<01:31,  9.61it/s]\rSampling:  12%|█▏        | 120/1000 [00:12<01:31,  9.62it/s]\rSampling:  12%|█▏        | 121/1000 [00:12<01:31,  9.62it/s]\rSampling:  12%|█▏        | 122/1000 [00:12<01:31,  9.62it/s]\rSampling:  12%|█▏        | 123/1000 [00:12<01:31,  9.61it/s]\rSampling:  12%|█▏        | 124/1000 [00:12<01:31,  9.62it/s]\rSampling:  12%|█▎        | 125/1000 [00:12<01:31,  9.59it/s]\rSampling:  13%|█▎        | 126/1000 [00:12<01:31,  9.59it/s]\rSampling:  13%|█▎        | 127/1000 [00:12<01:31,  9.57it/s]\rSampling:  13%|█▎        | 128/1000 [00:12<01:31,  9.52it/s]\rSampling:  13%|█▎        | 129/1000 [00:12<01:30,  9.57it/s]\rSampling:  13%|█▎        | 130/1000 [00:13<01:30,  9.59it/s]\rSampling:  13%|█▎        | 131/1000 [00:13<01:30,  9.58it/s]\rSampling:  13%|█▎        | 132/1000 [00:13<01:30,  9.59it/s]\rSampling:  13%|█▎        | 133/1000 [00:13<01:30,  9.58it/s]\rSampling:  13%|█▎        | 134/1000 [00:13<01:30,  9.59it/s]\rSampling:  14%|█▎        | 135/1000 [00:13<01:30,  9.61it/s]\rSampling:  14%|█▎        | 136/1000 [00:13<01:29,  9.61it/s]\rSampling:  14%|█▎        | 137/1000 [00:13<01:30,  9.58it/s]\rSampling:  14%|█▍        | 138/1000 [00:13<01:30,  9.55it/s]\rSampling:  14%|█▍        | 139/1000 [00:14<01:30,  9.54it/s]\rSampling:  14%|█▍        | 140/1000 [00:14<01:30,  9.52it/s]\rSampling:  14%|█▍        | 141/1000 [00:14<01:30,  9.49it/s]\rSampling:  14%|█▍        | 142/1000 [00:14<01:30,  9.48it/s]\rSampling:  14%|█▍        | 143/1000 [00:14<01:30,  9.50it/s]\rSampling:  14%|█▍        | 144/1000 [00:14<01:29,  9.52it/s]\rSampling:  14%|█▍        | 145/1000 [00:14<01:29,  9.53it/s]\rSampling:  15%|█▍        | 146/1000 [00:14<01:29,  9.56it/s]\rSampling:  15%|█▍        | 147/1000 [00:14<01:29,  9.54it/s]\rSampling:  15%|█▍        | 148/1000 [00:14<01:29,  9.53it/s]\rSampling:  15%|█▍        | 149/1000 [00:15<01:29,  9.48it/s]\rSampling:  15%|█▌        | 150/1000 [00:15<01:29,  9.52it/s]\rSampling:  15%|█▌        | 151/1000 [00:15<01:29,  9.50it/s]\rSampling:  15%|█▌        | 152/1000 [00:15<01:29,  9.52it/s]\rSampling:  15%|█▌        | 153/1000 [00:15<01:29,  9.51it/s]\rSampling:  15%|█▌        | 153/1000 [00:15<01:25,  9.87it/s]\n  voice 106/106 outro4: Want one more quiz? Check out one of our other videos!\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.\n  self.gen = func(*args, **kwds)\n\rSampling:   0%|          | 0/1000 [00:00<?, ?it/s]\rSampling:   0%|          | 2/1000 [00:00<01:35, 10.50it/s]\rSampling:   0%|          | 4/1000 [00:00<01:34, 10.49it/s]\rSampling:   1%|          | 6/1000 [00:00<01:34, 10.54it/s]\rSampling:   1%|          | 8/1000 [00:00<01:33, 10.56it/s]\rSampling:   1%|          | 10/1000 [00:00<01:33, 10.54it/s]\rSampling:   1%|          | 12/1000 [00:01<01:34, 10.46it/s]\rSampling:   1%|▏         | 14/1000 [00:01<01:33, 10.49it/s]\rSampling:   2%|▏         | 16/1000 [00:01<01:33, 10.52it/s]\rSampling:   2%|▏         | 18/1000 [00:01<01:33, 10.50it/s]\rSampling:   2%|▏         | 20/1000 [00:01<01:33, 10.50it/s]\rSampling:   2%|▏         | 22/1000 [00:02<01:33, 10.47it/s]\rSampling:   2%|▏         | 24/1000 [00:02<01:34, 10.37it/s]\rSampling:   3%|▎         | 26/1000 [00:02<01:33, 10.42it/s]\rSampling:   3%|▎         | 28/1000 [00:02<01:33, 10.45it/s]\rSampling:   3%|▎         | 30/1000 [00:02<01:33, 10.41it/s]\rSampling:   3%|▎         | 32/1000 [00:03<01:32, 10.42it/s]\rSampling:   3%|▎         | 34/1000 [00:03<01:33, 10.37it/s]\rSampling:   4%|▎         | 36/1000 [00:03<01:32, 10.37it/s]\rSampling:   4%|▍         | 38/1000 [00:03<01:32, 10.37it/s]\rSampling:   4%|▍         | 40/1000 [00:03<01:32, 10.37it/s]\rSampling:   4%|▍         | 42/1000 [00:04<01:32, 10.38it/s]\rSampling:   4%|▍         | 44/1000 [00:04<01:32, 10.38it/s]\rSampling:   5%|▍         | 46/1000 [00:04<01:32, 10.27it/s]\rSampling:   5%|▍         | 48/1000 [00:04<01:32, 10.29it/s]\rSampling:   5%|▌         | 50/1000 [00:04<01:32, 10.27it/s]\rSampling:   5%|▌         | 52/1000 [00:04<01:32, 10.29it/s]\rSampling:   5%|▌         | 54/1000 [00:05<01:32, 10.28it/s]\rSampling:   6%|▌         | 56/1000 [00:05<01:31, 10.27it/s]\rSampling:   6%|▌         | 58/1000 [00:05<01:32, 10.15it/s]\rSampling:   6%|▌         | 60/1000 [00:05<01:32, 10.19it/s]\rSampling:   6%|▌         | 62/1000 [00:05<01:31, 10.23it/s]\rSampling:   6%|▋         | 64/1000 [00:06<01:31, 10.25it/s]\rSampling:   7%|▋         | 66/1000 [00:06<01:31, 10.18it/s]\rSampling:   7%|▋         | 68/1000 [00:06<01:33, 10.02it/s]\rSampling:   7%|▋         | 70/1000 [00:06<01:32, 10.03it/s]\rSampling:   7%|▋         | 72/1000 [00:06<01:32, 10.08it/s]\rSampling:   7%|▋         | 74/1000 [00:07<01:31, 10.12it/s]\rSampling:   8%|▊         | 76/1000 [00:07<01:31, 10.14it/s]\rSampling:   8%|▊         | 78/1000 [00:07<01:31, 10.12it/s]\rSampling:   8%|▊         | 80/1000 [00:07<01:31, 10.04it/s]\rSampling:   8%|▊         | 82/1000 [00:07<01:31, 10.05it/s]\rSampling:   8%|▊         | 84/1000 [00:08<01:31, 10.03it/s]\rSampling:   9%|▊         | 86/1000 [00:08<01:31, 10.01it/s]\rSampling:   9%|▉         | 88/1000 [00:08<01:31, 10.00it/s]\rSampling:   9%|▉         | 89/1000 [00:08<01:31,  9.98it/s]\rSampling:   9%|▉         | 90/1000 [00:08<01:33,  9.78it/s]\rSampling:   9%|▉         | 91/1000 [00:08<01:33,  9.67it/s]\rSampling:   9%|▉         | 92/1000 [00:08<01:33,  9.73it/s]\rSampling:   9%|▉         | 93/1000 [00:09<01:32,  9.79it/s]\rSampling:   9%|▉         | 94/1000 [00:09<01:32,  9.82it/s]\rSampling:  10%|▉         | 95/1000 [00:09<01:31,  9.85it/s]\rSampling:  10%|▉         | 96/1000 [00:09<01:35,  9.51it/s]\rSampling:  10%|▉         | 96/1000 [00:09<01:28, 10.21it/s]\nSlides: 100 pages found\nDone: /home/runner/work/_temp/out/quiz-34.mp4 (15.7 min), 14 warning(s)\n  ! outro2: starts 0.3 s late (previous line ran long)\n  ! q38: no buzzer in the Canva audio; reused q37's\n  ! q39: no buzzer in the Canva audio; reused q37's\n  ! q40: no buzzer in the Canva audio; reused q37's\n  ! q41: no buzzer in the Canva audio; reused q37's\n  ! q42: no buzzer in the Canva audio; reused q37's\n  ! q43: no buzzer in the Canva audio; reused q37's\n  ! q44: no buzzer in the Canva audio; reused q37's\n  ! q45: no buzzer in the Canva audio; reused q37's\n  ! q46: no buzzer in the Canva audio; reused q37's\n  ! q47: no buzzer in the Canva audio; reused q37's\n  ! q48: no buzzer in the Canva audio; reused q37's\n  ! q49: no buzzer in the Canva audio; reused q37's\n  ! q50: no buzzer in the Canva audio; reused q37's\n== __run_10\nhttps://github.com/gigicolac/quiz-automation/releases/tag/untagged-092d644d1fd132aaf0b6\n== __run_11\n-rw-r--r--+ 1 root root 113328 Dec 29 00:56 /usr/share/fonts/truetype/google-fonts/NunitoSans-Bold.ttf\n-rw-r--r--+ 1 root root 549824 Dec 29 00:56 /usr/share/fonts/truetype/google-fonts/Tinos-Italic.ttf\nthumbnail-a.jpg: 2560x1440, JPEG quality 95, 1.00 MB, band red, layout grid12\nthumbnail-b.jpg: 2560x1440, JPEG quality 95, 0.79 MB, band red, layout grid4\nstudio-thumbnails: quiz-34 published\n"
+  "log_tail": "Exported DAHfEZxWmKA pages 1-2 (horizontal_4k) in 61s\nExported DAHfEd2BBQU pages 1-2 (horizontal_4k) in 61s\nExported DAHfETdQ9nA pages 1-2 (horizontal_4k) in 61s\nExported DAHfERHNJCA pages 1-2 (horizontal_4k) in 71s\nExported DAHfEQQzG48 pages 1-2 (horizontal_4k) in 61s\nExported DAHfERZp09s pages 1-2 (horizontal_4k) in 71s\nExported DAHfEQnGIV8 pages 1-2 (horizontal_4k) in 81s\nExported DAHfERWHTeg pages 1-2 (horizontal_4k) in 82s\nExported DAHfEeJ5cdY pages 1-2 (horizontal_4k) in 71s\nExported DAHfEQVGtZk pages 1-2 (horizontal_4k) in 71s\nslides.mp4 from 50 pairs\nExported DAHfEoqe-W0 pages 1-1 (horizontal_4k) in 41s\nExported DAHfEoqe-W0 pages 2-2 (horizontal_4k) in 41s\nExported DAHfEoqe-W0 pages 3-3 (horizontal_4k) in 41s\nintro/rules/outro from DAHfEoqe-W0\ntotal 418580\ndrwxr-xr-x 3 runner runner      4096 Dec 29 02:12 .\ndrwxr-xr-x 5 runner runner      4096 Dec 29 01:50 ..\n-rw-r--r-- 1 runner runner      8725 Dec 29 02:10 canva_state.json\n-rw-r--r-- 1 runner runner   2339559 Dec 29 02:10 intro.mp4\n-rw-r--r-- 1 runner runner  16067215 Dec 29 02:12 outro.mp4\ndrwxr-xr-x 2 runner runner      4096 Dec 29 02:12 pairs\n-rw-r--r-- 1 runner runner   8324811 Dec 29 02:11 rules.mp4\n-rw-r--r-- 1 runner runner 401849008 Dec 29 02:10 slides.mp4\n-rw-r--r-- 1 runner runner      2550 Dec 29 02:10 slides.txt\n-rw-r--r-- 1 runner runner        17 Dec 29 02:12 source.sha\n-rw-r--r-- 1 runner runner        17 Dec 29 01:50 stored.sha\n== __run_6\n== __run_7\n== __run_8\nScript: 106 lines\nLoading Chatterbox (CPU)…\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.\n  deprecate(\"LoRACompatibleLinear\", \"1.0.0\", deprecation_message)\nloaded PerthNet (Implicit) at step 250,000\nSlides: 100 pages found\nDone: /home/runner/work/_temp/out/quiz-34.mp4 (15.7 min), 14 warning(s)\n  ! outro2: starts 0.3 s late (previous line ran long)\n  ! q38: no buzzer in the Canva audio; reused q37's\n  ! q39: no buzzer in the Canva audio; reused q37's\n  ! q40: no buzzer in the Canva audio; reused q37's\n  ! q41: no buzzer in the Canva audio; reused q37's\n  ! q42: no buzzer in the Canva audio; reused q37's\n  ! q43: no buzzer in the Canva audio; reused q37's\n  ! q44: no buzzer in the Canva audio; reused q37's\n  ! q45: no buzzer in the Canva audio; reused q37's\n  ! q46: no buzzer in the Canva audio; reused q37's\n  ! q47: no buzzer in the Canva audio; reused q37's\n  ! q48: no buzzer in the Canva audio; reused q37's\n  ! q49: no buzzer in the Canva audio; reused q37's\n  ! q50: no buzzer in the Canva audio; reused q37's\n== __run_10\nhttps://github.com/gigicolac/quiz-automation/releases/tag/untagged-402bffa3ac7e3119bfa1\n== __run_11\n-rw-r--r--+ 1 root root 113328 Dec 29 02:29 /usr/share/fonts/truetype/google-fonts/NunitoSans-Bold.ttf\n-rw-r--r--+ 1 root root 549824 Dec 29 02:29 /usr/share/fonts/truetype/google-fonts/Tinos-Italic.ttf\nthumbnail-a.jpg: 2560x1440, JPEG quality 95, 0.97 MB, band red, layout grid12\nthumbnail-b.jpg: 2560x1440, JPEG quality 95, 0.79 MB, band red, layout grid4\nstudio-thumbnails: quiz-34 published\n"
 }
