@@ -1,0 +1,369 @@
+{
+ "id": "quiz-34",
+ "number": 34,
+ "series": "2000s Music",
+ "category": "Music",
+ "topic": "2000s music (pop and rock hits, singers, bands and film songs of 2000-2009)",
+ "difficulty": "medium",
+ "title": "How Well Do You REALLY Know 2000s Music? 🎤 50 2000s Music Trivia Questions | 2000s Music Quiz #34",
+ "title_b_variant": "Think You REALLY Know {series}? 🤔 Prove It in {count} Questions | Quiz #{number}",
+ "description_hook": "🎤 Umbrella, Mr. Brightside, Hey Ya!, Shrek, Hannah Montana and the iPod: 50 questions about the songs, singers and bands of the 2000s. How much do you remember?",
+ "thumbnail_tagline": "Only REAL 2000s kids would know",
+ "thumbnail_question": 3,
+ "thumbnail_tiles": [
+  1,
+  10,
+  7,
+  26,
+  25,
+  13,
+  5,
+  32,
+  39,
+  16,
+  18,
+  19
+ ],
+ "tags": [
+  "2000s music quiz",
+  "2000s music",
+  "2000s songs",
+  "music quiz",
+  "music trivia",
+  "music trivia questions",
+  "2000s quiz",
+  "throwback songs",
+  "pop music quiz",
+  "nostalgia quiz",
+  "guess the singer",
+  "pop culture quiz"
+ ],
+ "tags_research": "28 Dec 2026, vidIQ keyword research: '2000s music' ~301K searches/month (US 36%, competition 35), 'music quiz' ~339K (competition 46), 'music trivia' ~86K (-31%, competition 27), 'guess the music quiz' ~23K (+113%), '2000s music quiz', '2010s music quiz', 'pop music quiz' and 'nostalgia music quiz' under 750 each (long-tail tags). Title A scored 91 with vidIQ score_title (28 Dec). Competitor research: every 1M+ music quiz is 'finish the lyrics' or 'guess the song' (Mind Games 2OumDSrZvb8 1.6M, ELLEQUIZ MZF179cZgU0 1.1M), a format we don't make, so song-title and artist questions with object pictures instead.",
+ "status": "questions_written",
+ "review": {
+  "questions": {
+   "decision": "auto-approved",
+   "note": "Giulia, 6 and 10 Nov 2026: no approval stops; fully automated. Written and fact-checked by Claude 28 Dec 2026 (weekly run). Music (3rd in performance_rank, 28 Dec); no lyrics quoted, only song and album titles. Family-friendly only: songs with explicit lyrics or adult themes left out. Every GIF query is an object, place or animated film so no singer's face appears (Q1 umbrella, Q16 Polaroid, Q18 potion, Q19 skateboard...). Q1-3 follow the first-3 rules (23 Nov): under 12 words, picture-led; Q1 near-certain (Rihanna, 'Umbrella'), Q2 famous with a fun reveal (Mr. Brightside was The Killers' first single), Q3 a 'did you know?' twist (Britney, Justin and Christina were all Mouseketeers). Most recognisable picture at Q10 (Cars' Lightning McQueen). 9 movie questions, all 2000s film songs (Q5, 7, 10, 13, 20, 25, 32, 35, 39). No song or distinctive answer repeats Music #15 or Movie Songs #23 (Adele's '19', Taylor Swift as a 'which singer' answer, Yellow, Shape of You avoided). Weekly report 28 Dec: keep medium; breathers at Q26, Q31, Q44, Q45 and Q47. Fact sources: Official Charts Company (Umbrella 10 weeks, Can't Get You Out of My Head, Crazy first download-only No. 1 2006, Will Young best-selling single of the 2000s and first-week sales, Arctic Monkeys fastest-selling debut, Girls Aloud 2002 Christmas No. 1, I Gotta Feeling first million download), Billboard and Nielsen BDS (Hey Ya! nine weeks, Yeah! 2004 year-end No. 1, How You Remind Me most-played US radio song of the decade, Hollaback Girl first million download), Recording Academy (Beautiful Day three Grammys, Toxic, Boulevard of Broken Dreams), PPL (Chasing Cars most-played of the century), Academy Awards (Happy Feet), Apple (iPod October 2001), Britannica (Mickey Mouse Club cast, Destiny's Child name, Franz Ferdinand, Viva la Vida and Frida Kahlo, Mamma Mia on Skopelos, Lilo & Stitch, 2009 VMAs)."
+  },
+  "video": {
+   "decision": "approved",
+   "by": "Claude (automated, per Giulia)",
+   "date": "2026-12-29",
+   "evidence": "Giulia, 6 and 10 Nov 2026: no approval stops; standing authorisation for quiz-only PRs. Build video run 52428239859 (run 94, source f83ea6b, after the Q11/A32/Q48 face replacements) succeeded: 4K 3840x2160, 944.3 s, 50 question and 50 answer segments plus intro, rules and outro, voice -20.0 dB RMS, music -35.9 dB, peak -0.3 dB; warnings only 'outro2 starts 0.3 s late' and 'reused q37's' buzzer notes for q38-q50. Claude downloaded the video and checked all 100 GIF slots at three points each (start + 1 s, middle, end - 1 s), cropped to the GIF box and tiled into four labelled sheets of 25 segments: objects and cartoons (umbrellas, guitars, cartoon guitarist, NO SIGNAL screen, Mickey Mouse, cartoon otter, basketball emoji, confetti, microphones, disco balls, crowns, trophies, Polaroid cameras, love potion, cartoon witch, Loading bar, New Jersey sign, snowflakes, flags of Australia, Colombia, Ireland and Scotland, cartoon chilli, iPod doodles, AirPods, boombox, cassette player, trumpet, spider web, vinyl records, banana, frog and heart, cartoon baby, roses, YouTube logo, music notes, treble clef, campfire, spotlights, Oscar statuette, palm beach), animation and puppets (Pinocchio puppet, Shrek, Lightning McQueen, Jerry, Stitch, animated kings, Happy Feet penguins, Hammer-style Spider-Man cartoon, cartoon dancer, Santa cats), animals (bulldog on skateboard, cats, Doge, frog, macaque, elephants) and scenes (Greek harbours, Neuschwanstein, highway, starfields, stage lights, festival crowd, jumbo jet, Melbourne tram, night street). Checked closer at larger size with 1 fps strips: Q01 is the Singin' in the Rain splash with a small figure whose face is hidden by the umbrella and spray; A50 is a skydiver landing on a unicycle in helmet and goggles, low resolution, no clear face; Q05 basketball players and Q50 parachutists are tiny distant figures; Q24 and Q30 show hands only; A11 is a distant crowd. No clear real people's faces or unsuitable content in the GIF slots. Spot-checked full frames: intro ('2000s Music Quiz / Quiz # 34'), Q01/A01 ('Rihanna!'), Q25/A25 ('Happy Feet!') and outro (the channel's standard outro); text fits its boxes. Thumbnails: A is the 12-tile grid and B the 4-tile grid with the 50 QUESTIONS badge; heading '2000s Music Quiz #34' and hook 'Only REAL 2000s kids would know' are full width and readable in Nunito Sans Bold / Tinos Italic; no real faces.",
+   "source_commit": "f83ea6b",
+   "duration_s": 944.3,
+   "release_tag": "quiz-34-preview-94"
+  }
+ },
+ "questions": [
+  {
+   "n": 1,
+   "question": "Which singer had a 2007 smash hit called 'Umbrella'?",
+   "answer": "Rihanna! ☂️",
+   "reveal": "It spent 10 weeks at No. 1 in the UK."
+  },
+  {
+   "n": 2,
+   "question": "Which band released 'Mr. Brightside' in 2003?",
+   "answer": "The Killers! 🎸",
+   "reveal": "It was their very first single."
+  },
+  {
+   "n": 3,
+   "question": "Britney, Justin and Christina all started on which kids' show?",
+   "answer": "The Mickey Mouse Club! 🐭",
+   "reveal": "They were all Mouseketeers together in the early 1990s."
+  },
+  {
+   "n": 4,
+   "question": "Which boy band sang 'Bye Bye Bye' in 2000?",
+   "answer": "NSYNC! 👋",
+   "reveal": "Justin Timberlake was one of its five members."
+  },
+  {
+   "n": 5,
+   "question": "In High School Musical, who does Troy fall for?",
+   "answer": "Gabriella! 🏀",
+   "reveal": "The film premiered on Disney Channel in 2006.",
+   "movie": true
+  },
+  {
+   "n": 6,
+   "question": "Which group released 'I Gotta Feeling' in 2009?",
+   "answer": "The Black Eyed Peas! 🎉",
+   "reveal": "It was the first song to sell a million downloads in the UK."
+  },
+  {
+   "n": 7,
+   "question": "Which 2001 film made 'All Star' and 'I'm a Believer' famous again?",
+   "answer": "Shrek! 🧅",
+   "reveal": "Smash Mouth sang both songs on the soundtrack.",
+   "movie": true
+  },
+  {
+   "n": 8,
+   "question": "Who starred as Hannah Montana on Disney Channel?",
+   "answer": "Miley Cyrus! 🎤",
+   "reveal": "Her real dad, Billy Ray Cyrus, played her TV dad too."
+  },
+  {
+   "n": 9,
+   "question": "Which singer's 2008 debut single was 'Just Dance'?",
+   "answer": "Lady Gaga! 💃",
+   "reveal": "Her real name is Stefani Germanotta."
+  },
+  {
+   "n": 10,
+   "question": "Which 2006 Pixar film features 'Life Is a Highway'?",
+   "answer": "Cars! 🚗",
+   "reveal": "Rascal Flatts recorded their cover of it for the film.",
+   "movie": true
+  },
+  {
+   "n": 11,
+   "question": "Which band released 'Viva la Vida' in 2008?",
+   "answer": "Coldplay! 👑",
+   "reveal": "The title comes from a painting by Frida Kahlo."
+  },
+  {
+   "n": 12,
+   "question": "Who sang 'Since U Been Gone' in 2004?",
+   "answer": "Kelly Clarkson! 🎙️",
+   "reveal": "She was the very first winner of a big US TV talent show in 2002."
+  },
+  {
+   "n": 13,
+   "question": "Which 2008 film is built around ABBA's songs?",
+   "answer": "Mamma Mia! 🇬🇷",
+   "reveal": "It was filmed mostly on the Greek island of Skopelos.",
+   "movie": true
+  },
+  {
+   "n": 14,
+   "question": "Which Australian sang 'Can't Get You Out of My Head'?",
+   "answer": "Kylie Minogue! 🇦🇺",
+   "reveal": "It was a No. 1 in both the UK and Australia in 2001."
+  },
+  {
+   "n": 15,
+   "question": "Which girl group was Beyoncé part of?",
+   "answer": "Destiny's Child! 👯",
+   "reveal": "Their name came from a passage in the Book of Isaiah."
+  },
+  {
+   "n": 16,
+   "question": "Which duo had a 2004 US No. 1 with 'Hey Ya!'?",
+   "answer": "OutKast! 📸",
+   "reveal": "It stayed at No. 1 in the US for nine weeks."
+  },
+  {
+   "n": 17,
+   "question": "Which duo topped the UK charts with 'Crazy' in 2006?",
+   "answer": "Gnarls Barkley! 🌀",
+   "reveal": "It was the first UK No. 1 based on downloads alone."
+  },
+  {
+   "n": 18,
+   "question": "Which singer released 'Toxic' in 2004?",
+   "answer": "Britney Spears! 🧪",
+   "reveal": "It won her first Grammy."
+  },
+  {
+   "n": 19,
+   "question": "Which Canadian skater-girl sang 'Complicated' in 2002?",
+   "answer": "Avril Lavigne! 🛹",
+   "reveal": "It was her debut single."
+  },
+  {
+   "n": 20,
+   "question": "Which 2007 Disney film has the song 'That's How You Know'?",
+   "answer": "Enchanted! 👸",
+   "reveal": "Its princess, Giselle, steps out of a cartoon into New York.",
+   "movie": true
+  },
+  {
+   "n": 21,
+   "question": "Which band released 'Chasing Cars' in 2006?",
+   "answer": "Snow Patrol! ⭐",
+   "reveal": "It was named the most-played song of the 21st century on UK radio."
+  },
+  {
+   "n": 22,
+   "question": "Which singer released 'Hips Don't Lie' in 2006?",
+   "answer": "Shakira! 💃",
+   "reveal": "She's from Barranquilla in Colombia."
+  },
+  {
+   "n": 23,
+   "question": "Which Irish band released 'Beautiful Day' in 2000?",
+   "answer": "U2! ☀️",
+   "reveal": "It won three Grammys, including Song of the Year."
+  },
+  {
+   "n": 24,
+   "question": "Which former Take That member sang 'Rock DJ'?",
+   "answer": "Robbie Williams! 🎧",
+   "reveal": "He left Take That in 1995 and went solo."
+  },
+  {
+   "n": 25,
+   "question": "Which 2006 animated film is about a penguin who can't sing but can dance?",
+   "answer": "Happy Feet! 🐧",
+   "reveal": "It won the Oscar for Best Animated Feature.",
+   "movie": true
+  },
+  {
+   "n": 26,
+   "question": "Which Apple gadget promised '1,000 songs in your pocket' in 2001?",
+   "answer": "The iPod! 🎧",
+   "reveal": "It went on sale in October 2001."
+  },
+  {
+   "n": 27,
+   "question": "Which duo released 'Seven Nation Army' in 2003?",
+   "answer": "The White Stripes! ⚪",
+   "reveal": "Its riff is chanted by football crowds all over the world."
+  },
+  {
+   "n": 28,
+   "question": "Which singer had a worldwide hit with 'Bleeding Love' in 2007?",
+   "answer": "Leona Lewis! ❤️",
+   "reveal": "She won The X Factor in 2006."
+  },
+  {
+   "n": 29,
+   "question": "Which Scottish band is named after an Austrian archduke?",
+   "answer": "Franz Ferdinand! 🎩",
+   "reveal": "Their breakthrough hit was 'Take Me Out' in 2004."
+  },
+  {
+   "n": 30,
+   "question": "Which singer-pianist's debut single was 'Fallin'' in 2001?",
+   "answer": "Alicia Keys! 🎹",
+   "reveal": "She plays the piano on many of her songs."
+  },
+  {
+   "n": 31,
+   "question": "What colour were the first iPod's earbuds?",
+   "answer": "White! ⚪",
+   "reveal": "They became so famous that Apple's adverts showed them on black silhouettes."
+  },
+  {
+   "n": 32,
+   "question": "Which 2009 Disney film has a frog prince in New Orleans?",
+   "answer": "The Princess and the Frog! 🐸",
+   "reveal": "It's set in 1920s New Orleans, the home of jazz.",
+   "movie": true
+  },
+  {
+   "n": 33,
+   "question": "Which band sang 'Hey There Delilah' in 2006?",
+   "answer": "Plain White T's! 🎸",
+   "reveal": "It's about a real person, the runner Delilah DiCrescenzo."
+  },
+  {
+   "n": 34,
+   "question": "Which Canadian band had the most-played US radio song of the 2000s?",
+   "answer": "Nickelback! 🎸",
+   "reveal": "'How You Remind Me' (2001) was played more than any other song on US radio that decade."
+  },
+  {
+   "n": 35,
+   "question": "Which 2002 film's theme 'Hero' was sung by Nickelback's lead singer?",
+   "answer": "Spider-Man! 🕷️",
+   "reveal": "Chad Kroeger recorded it for the film's soundtrack.",
+   "movie": true
+  },
+  {
+   "n": 36,
+   "question": "Which pop star's real name is Alecia Moore?",
+   "answer": "P!nk! 💗",
+   "reveal": "Her stage name swaps the 'i' for an exclamation mark."
+  },
+  {
+   "n": 37,
+   "question": "Which Pop Idol winner had the UK's best-selling single of the 2000s?",
+   "answer": "Will Young! 🏆",
+   "reveal": "'Anything Is Possible'/'Evergreen' sold over a million copies in its first week."
+  },
+  {
+   "n": 38,
+   "question": "Which band was Gwen Stefani the lead singer of?",
+   "answer": "No Doubt! ✨",
+   "reveal": "Her solo hit 'Hollaback Girl' was the first US download to sell a million."
+  },
+  {
+   "n": 39,
+   "question": "Whose songs fill Disney's Lilo & Stitch?",
+   "answer": "Elvis Presley's! 🌺",
+   "reveal": "Lilo is Elvis's biggest fan.",
+   "movie": true
+  },
+  {
+   "n": 40,
+   "question": "Which band released 'Boulevard of Broken Dreams' in 2004?",
+   "answer": "Green Day! 💚",
+   "reveal": "It won the Grammy for Record of the Year."
+  },
+  {
+   "n": 41,
+   "question": "Which girl group was formed on TV's Popstars: The Rivals?",
+   "answer": "Girls Aloud! 🎤",
+   "reveal": "Their debut, 'Sound of the Underground', was the 2002 Christmas No. 1."
+  },
+  {
+   "n": 42,
+   "question": "Which Sheffield band had the UK's fastest-selling debut album in 2006?",
+   "answer": "Arctic Monkeys! 🐒",
+   "reveal": "It was called 'Whatever People Say I Am, That's What I'm Not'."
+  },
+  {
+   "n": 43,
+   "question": "Which singer released the 2002 ballad 'Beautiful'?",
+   "answer": "Christina Aguilera! 🌹",
+   "reveal": "It was written by Linda Perry of 4 Non Blondes."
+  },
+  {
+   "n": 44,
+   "question": "Which video website launched in 2005?",
+   "answer": "YouTube! ▶️",
+   "reveal": "Its first video, 'Me at the zoo', is just 19 seconds long."
+  },
+  {
+   "n": 45,
+   "question": "What does R&B stand for?",
+   "answer": "Rhythm and blues! 🎶",
+   "reveal": "The name was first used for a music chart in 1949."
+  },
+  {
+   "n": 46,
+   "question": "Whose 2004 song 'Yeah!' was the year's biggest US hit?",
+   "answer": "Usher's! 🕺",
+   "reveal": "It topped Billboard's year-end chart for 2004."
+  },
+  {
+   "n": 47,
+   "question": "Which brothers starred in Disney's Camp Rock in 2008?",
+   "answer": "The Jonas Brothers! 🎸",
+   "reveal": "There are three of them: Kevin, Joe and Nick."
+  },
+  {
+   "n": 48,
+   "question": "Which Australian band's 'Are You Gonna Be My Girl' starred in an iPod advert?",
+   "answer": "Jet! ✈️",
+   "reveal": "The band came from Melbourne."
+  },
+  {
+   "n": 49,
+   "question": "At the 2009 VMAs, who was interrupted while accepting her award?",
+   "answer": "Taylor Swift! 🎤",
+   "reveal": "She'd just won Best Female Video for 'You Belong with Me'."
+  },
+  {
+   "n": 50,
+   "question": "What was Coldplay's debut album called?",
+   "answer": "Parachutes! 🪂",
+   "reveal": "It came out in 2000 and includes 'Yellow'."
+  }
+ ]
+}
