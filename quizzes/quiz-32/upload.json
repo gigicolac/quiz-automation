@@ -1,0 +1,52 @@
+{
+  "quiz": "quiz-32",
+  "channel": {
+    "id": "UCbP3HMh1h7XAWUruf_M8n7g",
+    "title": "One More Quiz!"
+  },
+  "status": "scheduled",
+  "started_at": "2026-12-29T03:29:02.397186+00:00",
+  "title": "How Well Do You REALLY Know General Knowledge? 🐠 50 Questions Everyone Should Know | Quiz #32",
+  "intended_publish_at": "2027-01-02T18:00:00Z",
+  "publish_at_local": {
+    "US Eastern": "Sat 02 Jan 2027 13:00 EST",
+    "Sydney": "Sun 03 Jan 2027 05:00 AEDT"
+  },
+  "release_tag": "quiz-32-preview-90",
+  "playlist": "General Knowledge Quizzes",
+  "problems": "0:28 Which Disney mermaid dreams of living on land?\n0:48 Which fish puffs up into a spiky ball?\n1:07 Is a starfish actually a fish?\n1:28 What's the biggest fish in the sea?\n1:46 Which sea animal is nicknamed the 'unicorn of the sea'?\n2:04 In Moana, which shape-shifting demigod helps Moana?\n2:23 What's the capital of Portugal?\n2:40 Which sea creature moves into bigger shells as it grows?\n2:59 Which bird is the national symbol of the USA?\n3:18 In Toy Story, what kind of animal is Hamm?\n3:36 What's the main language spoken in Mexico?\n3:54 Orcas are actually the biggest kind of which animal?\n4:11 How many strings does a standard violin have?\n4:28 In The Lion King, what kind of animal is Pumbaa?\n4:46 In seahorses, which parent gives birth?\n5:04 What's the longest river in South America?\n5:23 Which blood cells help fight off infections?\n5:39 Which sea creature has no brain, heart or bones?\n5:58 Who was the first woman to win a Nobel Prize?\n6:17 In Harry Potter, which house is Harry sorted into?\n6:34 How much of its brain does a sleeping dolphin keep awake?\n6:53 What's the capital of South Korea?\n7:10 How many holes are on a standard golf course?\n7:31 Which is the second-largest ocean?\n7:49 Which Pixar film takes place inside a girl's mind?\n8:09 What's the currency of India?\n8:28 Which sea animal holds paws with others while it sleeps?\n8:46 What's a group of fish called?\n9:04 Which explorer sailed the Santa María to the Americas in 1492?\n9:21 About how much of Earth's surface is covered by ocean?\n9:39 What's the capital of Germany?\n9:56 What's 12 times 12?\n10:14 Is coral a plant, an animal or a rock?\n10:32 Which US state is the Grand Canyon in?\n10:51 Which 2016 Disney film is set in a city run by animals?\n11:09 Which salty lake is so salty you float with ease?\n11:28 Who discovered penicillin in 1928?\n11:46 What's the capital of Brazil?\n12:05 What's the name of Peter Pan's fairy friend?\n12:22 Which ocean surrounds Antarctica?\n12:41 In chess, which piece can only move diagonally?\n13:00 Which element has atomic number 1?\n13:16 What's the world's biggest turtle?\n13:34 Which colour do you get by mixing red and white?\n13:54 How many weeks are in a year?\n14:12 What are sharks' skeletons made of?\n14:29 Which fruit is said to keep the doctor away?\n14:48 Which Shakespeare play is about a prince of Denmark?\n15:03 Point Nemo, the ocean's remotest spot, is named after which captain?\n15:24 Whose expedition first sailed all the way around the world?",
+  "steps": {
+    "captions": "uploaded",
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+      "title": "General Knowledge Quizzes",
+      "created": false
+    }
+  },
+  "video_id": "qIy3XD-8pwk",
+  "url": "https://youtu.be/qIy3XD-8pwk",
+  "upload_completed_at": "2026-12-29T03:29:08Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: General Knowledge Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know General Knowledge? 🐠 50 Questions Everyone Should Know | Quiz #32 + thumbnail A | Think You REALLY Know General Knowledge? 🤔 Prove It in 50 Questions | Quiz #32 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2027-01-02T18:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-02T18:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-29T03:31:13Z"
+}
