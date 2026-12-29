@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-32",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-32-short-1.jpg",
+        "playlist": {
+          "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+          "title": "General Knowledge Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-26T00:00:00Z",
+      "problems": "0:00 Which Disney mermaid dreams of living on land?\n0:19 In Moana, which shape-shifting demigod helps Moana?\n0:39 In Toy Story, what kind of animal is Hamm?\n0:56 In The Lion King, what kind of animal is Pumbaa?\n1:17 In Harry Potter, which house is Harry sorted into?\n1:34 Which Pixar film takes place inside a girl's mind?\n1:55 Which 2016 Disney film is set in a city run by animals?",
+      "video_id": "cNSVeEBEEmw",
+      "url": "https://youtube.com/shorts/cNSVeEBEEmw",
+      "title": "7 questions, 5 seconds each. Can you keep up? ⏱️ General Knowledge Quiz #32",
+      "description": "Sneak peek 👀 7 questions, five seconds each, no warm-up. Can you keep up?\n\nThis is just a taste of this week's General Knowledge Quiz #32, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/qIy3XD-8pwk\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #generalknowledge #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-29T04:25:54Z",
+      "questions": [
+        1,
+        6,
+        10,
+        14,
+        20,
+        25,
+        35
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/qIy3XD-8pwk.",
+        "Playlist: check it is in 'General Knowledge Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2027-01-01T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Fri 01 Jan 2027 18:00 EST",
+        "Sydney": "Sat 02 Jan 2027 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-32-short-2.jpg",
+        "playlist": {
+          "id": "PL2ijqZth2mEDrfRkon0zcRDgGIV_ONmzx",
+          "title": "General Knowledge Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-26T00:00:00Z",
+      "problems": "0:00 Which Disney mermaid dreams of living on land?\n0:19 Which fish puffs up into a spiky ball?\n0:38 Is a starfish actually a fish?\n0:58 What's the biggest fish in the sea?\n1:15 Which sea animal is nicknamed the 'unicorn of the sea'?\n1:34 In Moana, which shape-shifting demigod helps Moana?\n1:54 What's the capital of Portugal?",
+      "video_id": "sscWG4CSIZo",
+      "url": "https://youtube.com/shorts/sscWG4CSIZo",
+      "title": "Smart enough for a perfect 7/7? 👀 General Knowledge Quiz #32",
+      "description": "Sneak peek 👀 Smart enough for a perfect 7/7?\n\nThis is just a taste of this week's General Knowledge Quiz #32, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/qIy3XD-8pwk\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #generalknowledge #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-29T04:26:00Z",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/qIy3XD-8pwk.",
+        "Playlist: check it is in 'General Knowledge Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2027-01-02T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Sat 02 Jan 2027 18:00 EST",
+        "Sydney": "Sun 03 Jan 2027 10:00 AEDT"
+      }
+    }
+  }
+}
