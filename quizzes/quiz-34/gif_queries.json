@@ -75,7 +75,8 @@
       "question_query": "crown",
       "answer_query": "fireworks concert",
       "match": [],
-      "answer_pick": "YrMfzb1tQqWPIAHL6n"
+      "answer_pick": "YrMfzb1tQqWPIAHL6n",
+      "question_pick": "1QbCbYdNIO40y3bzii"
     },
     {
       "n": 12,
@@ -216,7 +217,8 @@
       "question_query": "frog",
       "answer_query": "trumpet jazz",
       "match": [],
-      "question_pick": "mXnu6HiBvOckU"
+      "question_pick": "mXnu6HiBvOckU",
+      "answer_pick": "l0Hlyd1KmFiAduCFq"
     },
     {
       "n": 33,
@@ -324,7 +326,8 @@
       "n": 48,
       "question_query": "jet plane",
       "answer_query": "melbourne",
-      "match": []
+      "match": [],
+      "question_pick": "ZdxuAjdm6yzpm"
     },
     {
       "n": 49,
