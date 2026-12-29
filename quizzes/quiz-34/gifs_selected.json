@@ -222,12 +222,12 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "Pcj3Zovdd6Afe",
-   "user": "",
-   "title": "Crown GIF",
-   "mp4": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjNzNnQ0bXUybjV3eHFhN3E4NHVicTV4MG5tcWludXdvNmh6NXA5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Pcj3Zovdd6Afe/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/Pcj3Zovdd6Afe/giphy.mp4",
-   "still": "https://media2.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjNzNnQ0bXUybjV3eHFhN3E4NHVicTV4MG5tcWludXdvNmh6NXA5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Pcj3Zovdd6Afe/giphy_s.gif"
+   "id": "1QbCbYdNIO40y3bzii",
+   "user": "joypixels",
+   "title": "Queen Win GIF by JoyPixels",
+   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjNzNnQ0bXUybjV3eHFhN3E4NHVicTV4MG5tcWludXdvNmh6NXA5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1QbCbYdNIO40y3bzii/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/1QbCbYdNIO40y3bzii/giphy.mp4",
+   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1NjNzNnQ0bXUybjV3eHFhN3E4NHVicTV4MG5tcWludXdvNmh6NXA5NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1QbCbYdNIO40y3bzii/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
@@ -701,14 +701,12 @@
    "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1Z3htYXpheGxidWN5ejRpaDdzbjdvYjJ4OTJmdHFzY20zMW9tZnYxeCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mXnu6HiBvOckU/giphy_s.gif"
   },
   "answer_gif": {
-   "source": "giphy",
-   "type": "gif",
-   "id": "zzixqmWrKQJHI7AQmW",
-   "user": "jukeboxsaints",
-   "title": "Jazz Music Band GIF by Jukebox Saints",
-   "mp4": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cm9ra3k0cmJzN2ZiNDA3b2xhajhpaTlmZ2g5MGE1c2poYmtybGEyaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zzixqmWrKQJHI7AQmW/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/zzixqmWrKQJHI7AQmW/giphy.mp4",
-   "still": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cm9ra3k0cmJzN2ZiNDA3b2xhajhpaTlmZ2g5MGE1c2poYmtybGEyaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zzixqmWrKQJHI7AQmW/giphy_s.gif"
+   "source": "giphy_still",
+   "type": "image",
+   "id": "l0Hlyd1KmFiAduCFq",
+   "user": "cosmicmonocle",
+   "title": "Animation Illustration GIF by Cosmic Monocle",
+   "url": "https://media3.giphy.com/media/v1.Y2lkPTJjZWFhODE1cm9ra3k0cmJzN2ZiNDA3b2xhajhpaTlmZ2g5MGE1c2poYmtybGEyaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0Hlyd1KmFiAduCFq/giphy_s.gif"
   }
  },
  {
@@ -1041,12 +1039,12 @@
   "question_gif": {
    "source": "giphy",
    "type": "gif",
-   "id": "Btn42lfKKrOzS",
+   "id": "ZdxuAjdm6yzpm",
    "user": "",
-   "title": "Plane Airplane GIF",
-   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OGYwZ3J4dzZ5OW9zOGFzejl5ZGk3bHMwYnlrNTB4cWsxNzZ1NDVuZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Btn42lfKKrOzS/giphy.mp4",
-   "clean_mp4": "https://media.giphy.com/media/Btn42lfKKrOzS/giphy.mp4",
-   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OGYwZ3J4dzZ5OW9zOGFzejl5ZGk3bHMwYnlrNTB4cWsxNzZ1NDVuZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Btn42lfKKrOzS/giphy_s.gif"
+   "title": "Plane Airplane Landing GIF",
+   "mp4": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OGYwZ3J4dzZ5OW9zOGFzejl5ZGk3bHMwYnlrNTB4cWsxNzZ1NDVuZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZdxuAjdm6yzpm/giphy.mp4",
+   "clean_mp4": "https://media.giphy.com/media/ZdxuAjdm6yzpm/giphy.mp4",
+   "still": "https://media1.giphy.com/media/v1.Y2lkPTJjZWFhODE1OGYwZ3J4dzZ5OW9zOGFzejl5ZGk3bHMwYnlrNTB4cWsxNzZ1NDVuZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZdxuAjdm6yzpm/giphy_s.gif"
   },
   "answer_gif": {
    "source": "giphy",
