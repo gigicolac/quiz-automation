@@ -1,0 +1,53 @@
+{
+  "quiz": "quiz-33",
+  "channel": {
+    "id": "UCbP3HMh1h7XAWUruf_M8n7g",
+    "title": "One More Quiz!"
+  },
+  "status": "scheduled",
+  "started_at": "2026-12-30T01:46:50.674547+00:00",
+  "title": "How Well Do You REALLY Know Video Games? 🎮 50 Video Game Trivia Questions | Video Games Quiz #33",
+  "intended_publish_at": "2027-01-03T18:00:00Z",
+  "publish_at_local": {
+    "US Eastern": "Sun 03 Jan 2027 13:00 EST",
+    "Sydney": "Mon 04 Jan 2027 05:00 AEDT"
+  },
+  "release_tag": "quiz-33-preview-91",
+  "playlist": "Video Games Quizzes",
+  "problems": "0:30 Which plumber in a red cap rescues Princess Peach?\n0:46 What do the Angry Birds launch themselves from?\n1:03 Why is Sonic the Hedgehog blue?\n1:23 In The Legend of Zelda, what's the hero called?\n1:41 What's the name of Mario's green dinosaur friend?\n1:59 Which 2023 film brought Mario and Luigi to the big screen?\n2:18 In Among Us, what are the sneaky bad guys called?\n2:35 What does Pac-Man eat so he can chase the ghosts?\n2:53 Which racing game has banana peels and shells as weapons?\n3:12 Which yellow electric Pokémon is Ash's best friend?\n3:32 In which game do you build a village with Tom Nook?\n3:50 Which 2012 Disney film stars an arcade villain who wants to be a hero?\n4:09 What's the name of Mario's fire-breathing turtle enemy?\n4:25 Which game's in-game money is called Robux?\n4:42 Which company makes the PlayStation?\n5:00 Which 2019 film had a Pokémon solving mysteries?\n5:17 In Pac-Man, how many ghosts chase you?\n5:35 What's the name of Sonic's two-tailed fox friend?\n5:53 Which pink puffball swallows enemies to copy their powers?\n6:12 Why was 2020's Sonic the Hedgehog film delayed?\n6:32 What's the name of the kingdom in The Legend of Zelda?\n6:49 Which 2025 film is based on the best-selling video game ever?\n7:07 In Mario Kart, which item hunts down the player in first place?\n7:25 Which yellow-capped rival of Mario has a W on his hat?\n7:44 What's the name of Link's legendary sword?\n8:01 Which company created Mario?\n8:20 Which 1982 Disney film trapped a programmer inside a computer?\n8:38 In Pac-Man, which fruit is the very first bonus?\n8:56 Which tall Minecraft creature picks up blocks?\n9:13 What's Donkey Kong's favourite food?\n9:32 What's Mario's job?\n9:49 Which 2016 film starred Red, Chuck and Bomb?\n10:07 What's the name of the red ghost in Pac-Man?\n10:24 In Super Mario, what do 100 coins give you?\n10:42 Which farming game is set in Pelican Town?\n11:01 What was Pac-Man called when he first came out in Japan?\n11:21 Which 2015 film had classic arcade characters attacking Earth?\n11:38 What's the name of Sonic's red echidna rival?\n11:54 In Minecraft, what block do you need to build a Nether portal?\n12:11 What's the name of the evil king in The Legend of Zelda?\n12:27 Which Nintendo game has squid kids splatting ink?\n12:44 What are the mushroom people of Mario's world called?\n13:00 What does Sonic collect as he runs?\n13:18 In Tetris, what happens when you fill a whole row?\n13:36 What's the name of Link's fairy friend in Ocarina of Time?\n13:52 Which dog is your helpful assistant in Animal Crossing?\n14:08 What colour is Pac-Man?\n14:27 What's the name of Sonic's moustached arch-enemy?\n14:44 What are the three parts of the Triforce?\n15:03 In which year did Atari release the arcade hit Pong?",
+  "steps": {
+    "captions": "uploaded",
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PLUyPQE4ibWpc",
+      "title": "Video Games Quizzes",
+      "created": true,
+      "already_in_playlist": true
+    }
+  },
+  "video_id": "yWGPrJQts3E",
+  "url": "https://youtu.be/yWGPrJQts3E",
+  "upload_completed_at": "2026-12-30T01:47:01Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: Video Games Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know Video Games? 🎮 50 Video Game Trivia Questions | Video Games Quiz #33 + thumbnail A | Think You REALLY Know Video Games? 🤔 Prove It in 50 Questions | Quiz #33 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2027-01-03T18:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-03T18:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-30T01:48:37Z"
+}
