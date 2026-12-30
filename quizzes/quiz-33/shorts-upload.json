@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-33",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-33-short-1.jpg",
+        "playlist": {
+          "id": "PLUyPQE4ibWpc",
+          "title": "Video Games Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-25T00:00:00Z",
+      "problems": "0:00 Which 2023 film brought Mario and Luigi to the big screen?\n0:20 Which 2012 Disney film stars an arcade villain who wants to be a hero?\n0:41 Which 2019 film had a Pokémon solving mysteries?\n0:59 Why was 2020's Sonic the Hedgehog film delayed?\n1:19 Which 2025 film is based on the best-selling video game ever?\n1:40 Which 1982 Disney film trapped a programmer inside a computer?\n1:59 Which 2016 film starred Red, Chuck and Bomb?",
+      "video_id": "-Y0IEJBeNfE",
+      "url": "https://youtube.com/shorts/-Y0IEJBeNfE",
+      "title": "Smart enough for a perfect 7/7? 👀 Video Games Quiz #33",
+      "description": "Sneak peek 👀 Smart enough for a perfect 7/7?\n\nThis is just a taste of this week's Video Games Quiz #33, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/yWGPrJQts3E\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #videogames #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-30T02:59:31Z",
+      "questions": [
+        6,
+        12,
+        16,
+        20,
+        22,
+        27,
+        32
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/yWGPrJQts3E.",
+        "Playlist: check it is in 'Video Games Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2027-01-03T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Sun 03 Jan 2027 18:00 EST",
+        "Sydney": "Mon 04 Jan 2027 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-33-short-2.jpg",
+        "playlist": {
+          "id": "PLUyPQE4ibWpc",
+          "title": "Video Games Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-24T00:00:00Z",
+      "problems": "0:00 Which company makes the PlayStation?\n0:16 Which 2019 film had a Pokémon solving mysteries?\n0:35 In Pac-Man, how many ghosts chase you?\n0:52 What's the name of Sonic's two-tailed fox friend?\n1:11 Which pink puffball swallows enemies to copy their powers?\n1:31 Why was 2020's Sonic the Hedgehog film delayed?\n1:51 What's the name of the kingdom in The Legend of Zelda?",
+      "video_id": "qwN2iroLoXk",
+      "url": "https://youtube.com/shorts/qwN2iroLoXk",
+      "title": "Most people get these WRONG 😬 Video Games Quiz #33",
+      "description": "Sneak peek 👀 Most people get at least one of these wrong. Will you?\n\nThis is just a taste of this week's Video Games Quiz #33, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/yWGPrJQts3E\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #videogames #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-30T02:59:38Z",
+      "questions": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/yWGPrJQts3E.",
+        "Playlist: check it is in 'Video Games Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2027-01-04T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Mon 04 Jan 2027 18:00 EST",
+        "Sydney": "Tue 05 Jan 2027 10:00 AEDT"
+      }
+    }
+  }
+}
