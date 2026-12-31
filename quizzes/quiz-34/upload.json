@@ -1,0 +1,53 @@
+{
+  "quiz": "quiz-34",
+  "channel": {
+    "id": "UCbP3HMh1h7XAWUruf_M8n7g",
+    "title": "One More Quiz!"
+  },
+  "status": "scheduled",
+  "started_at": "2026-12-31T01:30:18.276786+00:00",
+  "title": "How Well Do You REALLY Know 2000s Music? 🎤 50 2000s Music Trivia Questions | 2000s Music Quiz #34",
+  "intended_publish_at": "2027-01-07T20:00:00Z",
+  "publish_at_local": {
+    "US Eastern": "Thu 07 Jan 2027 15:00 EST",
+    "Sydney": "Fri 08 Jan 2027 07:00 AEDT"
+  },
+  "release_tag": "quiz-34-preview-94",
+  "playlist": "2000s Music Quizzes",
+  "problems": "0:31 Which singer had a 2007 smash hit called 'Umbrella'?\n0:47 Which band released 'Mr. Brightside' in 2003?\n1:03 Britney, Justin and Christina all started on which kids' show?\n1:21 Which boy band sang 'Bye Bye Bye' in 2000?\n1:38 In High School Musical, who does Troy fall for?\n1:56 Which group released 'I Gotta Feeling' in 2009?\n2:14 Which 2001 film made 'All Star' and 'I'm a Believer' famous again?\n2:30 Who starred as Hannah Montana on Disney Channel?\n2:48 Which singer's 2008 debut single was 'Just Dance'?\n3:06 Which 2006 Pixar film features 'Life Is a Highway'?\n3:23 Which band released 'Viva la Vida' in 2008?\n3:40 Who sang 'Since U Been Gone' in 2004?\n4:00 Which 2008 film is built around ABBA's songs?\n4:17 Which Australian sang 'Can't Get You Out of My Head'?\n4:35 Which girl group was Beyoncé part of?\n4:53 Which duo had a 2004 US No. 1 with 'Hey Ya!'?\n5:10 Which duo topped the UK charts with 'Crazy' in 2006?\n5:28 Which singer released 'Toxic' in 2004?\n5:44 Which Canadian skater-girl sang 'Complicated' in 2002?\n6:00 Which 2007 Disney film has the song 'That's How You Know'?\n6:19 Which band released 'Chasing Cars' in 2006?\n6:37 Which singer released 'Hips Don't Lie' in 2006?\n6:53 Which Irish band released 'Beautiful Day' in 2000?\n7:11 Which former Take That member sang 'Rock DJ'?\n7:28 Which 2006 animated film is about a penguin who can't sing but can dance?\n7:45 Which Apple gadget promised '1,000 songs in your pocket' in 2001?\n8:02 Which duo released 'Seven Nation Army' in 2003?\n8:20 Which singer had a worldwide hit with 'Bleeding Love' in 2007?\n8:38 Which Scottish band is named after an Austrian archduke?\n8:57 Which singer-pianist's debut single was 'Fallin'' in 2001?\n9:15 What colour were the first iPod's earbuds?\n9:33 Which 2009 Disney film has a frog prince in New Orleans?\n9:51 Which band sang 'Hey There Delilah' in 2006?\n10:10 Which Canadian band had the most-played US radio song of the 2000s?\n10:31 Which 2002 film's theme 'Hero' was sung by Nickelback's lead singer?\n10:48 Which pop star's real name is Alecia Moore?\n11:07 Which Pop Idol winner had the UK's best-selling single of the 2000s?\n11:26 Which band was Gwen Stefani the lead singer of?\n11:45 Whose songs fill Disney's Lilo & Stitch?\n12:02 Which band released 'Boulevard of Broken Dreams' in 2004?\n12:18 Which girl group was formed on TV's Popstars: The Rivals?\n12:38 Which Sheffield band had the UK's fastest-selling debut album in 2006?\n12:57 Which singer released the 2002 ballad 'Beautiful'?\n13:15 Which video website launched in 2005?\n13:33 What does R&B stand for?\n13:52 Whose 2004 song 'Yeah!' was the year's biggest US hit?\n14:09 Which brothers starred in Disney's Camp Rock in 2008?\n14:27 Which Australian band's 'Are You Gonna Be My Girl' starred in an iPod advert?\n14:42 At the 2009 VMAs, who was interrupted while accepting her award?\n15:00 What was Coldplay's debut album called?",
+  "steps": {
+    "captions": "uploaded",
+    "thumbnail": "thumbnail-a.jpg",
+    "playlist": {
+      "id": "PLejr4oiMVmBQ",
+      "title": "2000s Music Quizzes",
+      "created": true,
+      "already_in_playlist": true
+    }
+  },
+  "video_id": "yrmD-l0nAJo",
+  "url": "https://youtu.be/yrmD-l0nAJo",
+  "upload_completed_at": "2026-12-31T01:30:26Z",
+  "studio_tasks": [
+    "End screen: Import the existing end screen from the previous quiz, then set the two elements. Left = Video: Most recent upload; right = Playlist: 2000s Music Quizzes.",
+    "Test & Compare (A/B), Title and thumbnail, always running on every quiz (Giulia, 16 Nov; never title-only): How Well Do You REALLY Know 2000s Music? 🎤 50 2000s Music Trivia Questions | 2000s Music Quiz #34 + thumbnail A | Think You REALLY Know 2000s Music? 🤔 Prove It in 50 Questions | Quiz #34 + thumbnail B. Thumbnails A and B are thumbnail-a.jpg and thumbnail-b.jpg on the GitHub release named in upload.json release_tag.",
+    "Video location: Melbourne, VIC.",
+    "Category Education: Type = Activity; Problems = the 'problems' list in upload.json; Level = the option closest to 'medium'.",
+    "Caption certification: This content has never aired on television in the U.S.",
+    "Shorts remixing: allowed.",
+    "Pin the score comment once it is posted (every release)."
+  ],
+  "processing": "succeeded",
+  "publish_at": "2027-01-07T20:00:00Z",
+  "youtube_status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-07T20:00:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  },
+  "finished_at": "2026-12-31T01:31:32Z"
+}
