@@ -1,0 +1,99 @@
+{
+  "quiz": "quiz-34",
+  "shorts": {
+    "1": {
+      "short": 1,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-34-short-1.jpg",
+        "playlist": {
+          "id": "PLejr4oiMVmBQ",
+          "title": "2000s Music Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-27T00:00:00Z",
+      "problems": "0:00 In High School Musical, who does Troy fall for?\n0:17 Which 2001 film made 'All Star' and 'I'm a Believer' famous again?\n0:36 Which 2006 Pixar film features 'Life Is a Highway'?\n0:56 Which 2008 film is built around ABBA's songs?\n1:15 Which 2007 Disney film has the song 'That's How You Know'?\n1:35 Which 2006 animated film is about a penguin who can't sing but can dance?\n1:55 Which 2009 Disney film has a frog prince in New Orleans?",
+      "video_id": "UBbQRi-hboQ",
+      "url": "https://youtube.com/shorts/UBbQRi-hboQ",
+      "title": "Most people get these WRONG 😬 2000s Music Quiz #34",
+      "description": "Sneak peek 👀 Most people get at least one of these wrong. Will you?\n\nThis is just a taste of this week's 2000s Music Quiz #34, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/yrmD-l0nAJo\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #2000smusic #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-31T03:01:39Z",
+      "questions": [
+        5,
+        7,
+        10,
+        13,
+        20,
+        25,
+        32
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/yrmD-l0nAJo.",
+        "Playlist: check it is in '2000s Music Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2027-01-05T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Tue 05 Jan 2027 18:00 EST",
+        "Sydney": "Wed 06 Jan 2027 10:00 AEDT"
+      }
+    },
+    "2": {
+      "short": 2,
+      "status": "scheduled",
+      "steps": {
+        "paid_promotion": "no",
+        "captions": "uploaded",
+        "thumbnail": "quiz-34-short-2.jpg",
+        "playlist": {
+          "id": "PLejr4oiMVmBQ",
+          "title": "2000s Music Quizzes",
+          "created": false
+        }
+      },
+      "recording_date": "2026-12-27T00:00:00Z",
+      "problems": "0:00 Which singer had a 2007 smash hit called 'Umbrella'?\n0:18 Which band released 'Mr. Brightside' in 2003?\n0:34 Britney, Justin and Christina all started on which kids' show?\n0:53 Which boy band sang 'Bye Bye Bye' in 2000?\n1:12 In High School Musical, who does Troy fall for?\n1:29 Which group released 'I Gotta Feeling' in 2009?\n1:49 Which 2001 film made 'All Star' and 'I'm a Believer' famous again?",
+      "video_id": "cHyff9A90Ms",
+      "url": "https://youtube.com/shorts/cHyff9A90Ms",
+      "title": "How much do you REALLY know? 🤔 2000s Music Quiz #34",
+      "description": "Sneak peek 👀 7 questions, five seconds each. How much do you REALLY know?\n\nThis is just a taste of this week's 2000s Music Quiz #34, with 50 questions everyone should know. No multiple choice, just pure memory. 🧠\n\n👉 Watch the full quiz here: https://youtu.be/yrmD-l0nAJo\n\nDrop your score in the comments and challenge a friend to beat it! New quizzes every Thursday, Saturday and Sunday, so subscribe and you won't miss one.\n\n#shorts #quiz #2000smusic #trivia #quiztime #brainteaser #justonemorequiz",
+      "upload_completed_at": "2026-12-31T03:01:46Z",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "countdown_seconds": 5.0,
+      "studio_tasks": [
+        "Related video: link to the full quiz https://youtu.be/yrmD-l0nAJo.",
+        "Playlist: check it is in '2000s Music Quizzes'.",
+        "Paid promotion: 'No, my video doesn't include paid promotion'.",
+        "Video location: Melbourne, VIC.",
+        "Recording date: check it is set (see recording_date in this record).",
+        "Category Education: Type = Activity; Problems = the 'problems' in this record; Level = Intermediate.",
+        "Altered or synthetic content: No (it's Giulia's own voice).",
+        "Pin the score comment once it is posted."
+      ],
+      "processing": "succeeded",
+      "publish_at": "2027-01-06T23:00:00Z",
+      "publish_at_local": {
+        "US Eastern": "Wed 06 Jan 2027 18:00 EST",
+        "Sydney": "Thu 07 Jan 2027 10:00 AEDT"
+      }
+    }
+  }
+}
